@@ -1,0 +1,479 @@
+Welcome to the my_note wiki!
+
++ [Deep learning 深度學習必讀 - Keras 大神帶你用 Python 實作 (Deep Learning with Python)](
+https://www.tenlong.com.tw/products/9789863125501)
++ [Raspbian Mirrors yzu](ftp.yzu.edu.tw/Linux/raspbian/raspbian/pool/main/)
++ [Raspbian Mirrors](http://www.raspbian.org/RaspbianMirrors)
+
+
+
++ [State Machine Design in C](https://www.codeproject.com/Articles/1275479/State-Machine-Design-in-C)
++ [Big Number](https://openhome.cc/Gossip/AlgorithmGossip/BigNumber.htm)
++ [如何設定Code::Blocks遠端除錯Raspberry Pi](http://c8631506.blogspot.com/2017/10/codeblocksraspberry-pi.html)
++ [伺服器BMC技術調研](https://www.itread01.com/hkeyqpq.html)
++ [BMC是什麼? 能吃嗎?](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwiTn4v0q8bpAhVAgXIEHRfhAo4QFjAAegQIBBAB&url=https%3A%2F%2Fmedium.com%2F%40lioukiki1%2Fbmc%25E6%2598%25AF%25E4%25BB%2580%25E9%25BA%25BC-%25E8%2583%25BD%25E5%2590%2583%25E5%2597%258E-bee457ea5c37&usg=AOvVaw1eeS6AvBp7ykQHXaW1IX0j)
++ [ser2net和socat](https://blog.csdn.net/u012963417/article/details/50767498)
++ [ser2net and socat](https://www.lucid-control.com/accessing-usb-io-module-network-linux-socat/)
++ [樹莓派3b+搭建gdb和gdbserver教程](https://www.itread01.com/content/1545495126.html)
++ [使用树莓派构建嵌入式C++调试环境](https://my.oschina.net/u/4259099/blog/3229240)
++ [OPTEE学习笔记 - CA调用TA流程](https://blog.csdn.net/orlando19860122/article/details/85331926)
++ [Cortex-M3和Cortex-M4 Fault異常應用之基礎知識](http://mcu.eetrend.com/content/2016/100002536.html)
++ [repo start master --all 和repo start --all master區別](https://blog.csdn.net/u010164190/article/details/102863833)
++ [Markdown table Generator](https://www.tablesgenerator.com/)
++ [先進圖表小工具](https://tw.tradingview.com/widget/advanced-chart/)
++ [解決github項目體積過大的問題](https://codertw.com/%E7%A8%8B%E5%BC%8F%E8%AA%9E%E8%A8%80/684259/)
+
+## eMMC
++ [Linux和Uboot下eMMC boot分區讀寫](https://blog.csdn.net/z1026544682/article/details/99965642)
++ [eMMC分區詳解](http://blog.sina.com.cn/s/blog_5c401a150101jcos.html)
++ [Linux MMC原理及框架詳解](https://my.oschina.net/u/4399347/blog/3275069)
++ [三星公司uboot模式下更改分區（EMMC）大小fdisk命令](https://topic.alibabacloud.com/tc/a/samsung-company-uboot-mode-change-partition-emmc-size-fdisk-command_8_8_10262641.html)
++ [***emmc 分區管理](https://blog.csdn.net/u014645605/article/details/52212622?utm_medium=distribute.pc_relevant.none-task-blog-BlogCommendFromMachineLearnPai2-1.nonecase&depth_1-utm_source=distribute.pc_relevant.none-task-blog-BlogCommendFromMachineLearnPai2-1.nonecase)
++ [Linux和Uboot下eMMC boot分區讀寫](https://www.cnblogs.com/arnoldlu/p/10762009.html)
++ [eMMC基礎技術7：Bus Speed Modes](https://www.cnblogs.com/smartjourneys/p/6663539.html)
++ [eMMC Read-Write Performance](https://technolinchpin.wordpress.com/2018/09/11/emmc-read-write-performance/)
+
++ eMMC chipset configuration
+    > boot partition * 2 + rpmb * 1 + UDA * 1
+
+    - check eMMC H/w partition and max blocks
+
+        ```
+        for i in 0 1 2 3 4; do
+            echo === switch H/w partition $i ====;
+            mmc dev 0 $i;
+            mmc read 0x80000000 0x7fffffff 1;
+        done;
+        ```
+
+# ARM
++ [ARM Cortex-M33 (ARMv8-M) Keil Simulator Demo](https://www.freertos.org/RTOS-Cortex-M33-Keil-Simulator.html)
++ [arm-trusted-firmware (ATF介紹)](https://blog.csdn.net/yiyueming/article/details/72897362)
++ [ARM Cortex-A7中斷系統基礎知識](https://www.cnblogs.com/Cqlismy/p/12549087.html)
++ [使用QEMU調試ARM Trust Firmware, UEFI和Linux kernel](http://joyxu.github.io/2018/10/08/%E4%BD%BF%E7%94%A8QEMU%E8%B0%83%E8%AF%95ARM-Trust-Firmware-UEFI%E5%92%8CLinux-kernel/)
++ [ARM_Cortex-M4F_Instruction_Summary](https://www.cse.scu.edu/~dlewis/book3/docs/ARM_Cortex-M4F_Instruction_Summary.pdf)
+
+# Qemu
++ [qemu模擬arm系統vexpress-a9—uboot+uImage](https://www.twblogs.net/a/5b8d8bff2b717718833ed5f2)
++ [QEMU模擬arm64 virt u-boot/linux](https://jgsun.github.io/2018/12/17/qemu-virt-arm64/)
++ [用Qemu搭建aarch64學習環境](https://www.cnblogs.com/pengdonglin137/p/6431234.html)
++ [利用 buildroot 與 Qemu 建構簡易 Embedded Linux 環境](https://hackmd.io/@VIRqdo35SvekIiH4p76B7g/Skj9UCo2?type=view)
++ [用QEMU模擬運行uboot從SD卡啟動Linux](https://www.cnblogs.com/pengdonglin137/p/12194548.html)
++ [qemu實踐一：arm + linux + u-boot + NFS](https://www.twblogs.net/a/5b85bf122b71775d1cd3e42d)
++ [QEMU 運行uboot，動態加載內核與文件系統](https://www.cnblogs.com/schips/p/12347820.html)
++ [用buildroot編譯整個系統，用qemu仿真vexpressa9](https://www.jianshu.com/p/a0d166bfe21f)
++ [基於 QEMU進行 arm 仿真開發 (以 vexpress-a9 為例)](https://www.cnblogs.com/schips/archive/2004/01/13/12345431.html)
+
+```shell
+# -append "root=/dev/mmcblk0 console=ttyAMA0 loglevel=8"
+$ qemu-system-arm -M vexpress-a9 -smp 4 -m 256M \
+    -kernel output/images/zImage \
+    -append "root=/dev/mmcblk0 console=ttyAMA0 loglevel=8" \
+    -dtb output/images/vexpress-v2p-ca9.dtb \
+    -sd output/images/rootfs.ext2 \
+    -nographic \
+    -net nic,model=lan9118 \
+    -net user
+```
+
+```shell
+killall qemu-system-arm
+```
+# FreeRTOS
++ [freertos-kernel-dg.pdf](https://docs.aws.amazon.com/zh_tw/freertos-kernel/latest/dg/freertos-kernel-dg.pdf)
++ [uxTaskGetStackHighWaterMark](https://www.freertos.org/uxTaskGetStackHighWaterMark.html)
++ [FreeRTOS的檢測棧溢出一種方法](https://blog.csdn.net/qq_40062917/article/details/78864752)
++ FreeRTOS 監測 stack
+
+    ```c
+    /* enable options At FreeRTOSconfig.h */
+    #define configUSE_TRACE_FACILITY                1
+    #define configUSE_STATS_FORMATTING_FUNCTIONS    1
+
+    /* instance */
+    void task_sys_monitor(void *arg)
+    {
+        char pWriteBuffer[2048];
+        for(;;)
+        {
+            sys_msleep(10000);
+
+            /* show task info */
+            vTaskList((char *)&pWriteBuffer);
+            printf("task_name   task_state  priority   stack  tasK_num\n");
+            printf("%s\n", pWriteBuffer);
+        }
+        vTaskDelete(NULL);
+        return;
+    }
+
+    /**
+     *  output:
+     *  task_name      task_state  priority   stack  tasK_num
+     *  TASK_LIST             R       4       341     20
+     *  LOGUART_T             B       5       457     1
+     *  
+     *  'R' 代表準備態 ready
+     *  'B' 代表阻塞態 blocked
+     */
+    ```
+
+# u-boot
++ [U-Boot啟動過程--詳細版的完全分析](https://www.itdaan.com/tw/96a200ddc9f6c329b27db6ff0f3d9ef9)
++ [uboot啟動分析第一階段(start.S)](https://www.itread01.com/content/1549027992.html)
++ [uboot啟動第二階段分析](https://zhuanlan.zhihu.com/p/68627765)
++ [用QEMU模擬運行uboot從SD卡啟動Linux](https://www.cnblogs.com/pengdonglin137/p/12194548.html)
++ [在家學習嵌入式2--在qemu環境下使用uboot啟動linux](https://wowothink.com/1b0d21a9/)
++ [iMX_Working_with_Linux_and_uboot](iMX_Working_with_Linux_and_uboot)
++ [DfuSe file format](https://github.com/yeyus/md380-webtools/wiki/DfuSe-file-format)
++ [uboot sf 命令用法](https://blog.csdn.net/kickxxx/article/details/56012456)
++ [uboot 與系統內核中 MTD分區的關係](https://blog.csdn.net/yless/article/details/7551171)
++ [u-boot SPL啟動流程](https://wowothink.com/1e031f74/)
++ [圖解U-Boot(沒有SPL的uboot早期版本)](https://blog.csdn.net/wxh0000mm/article/details/80221849)
++ [uboot 下更改NAND的分區 fdisk](https://blog.csdn.net/xubin341719/article/details/7706904)
++ uboot script
+    ```
+    "for i in 1 2 3 4 5 6 7 ; do " \
+        "echo count ${i};" \
+        "if run loadbootscript; then " \
+            "run bootscript; " \
+        "else " \
+           "run mmcboot; " \
+        "fi; "            
+    "done;" \
+    ```
+
+# linux
++ [Kconfig/kbuild 的祕密](https://www.chainnews.com/zh-hant/articles/294153646376.htm)
++ [嵌入式Linux根文件系統製作](https://blog.csdn.net/sxw1002/article/details/53646731)
++ [linux啟動時掛載rootfs的幾種方式](https://coctec.com/docs/linux/show-post-122281.html)
++ [online_linux_source](https://elixir.bootlin.com/linux/v4.16.18/source)
++ [Linux內核的5個子系統](https://blog.csdn.net/u012564690/article/details/21189189)
++ [linux kernel source](http://ftp.ntu.edu.tw/linux/kernel/v4.x/)
++ [Linux 核心設計: 中斷處理和現代架構考量](https://hackmd.io/@sysprog/linux-interrupt)
++ [Linux 中斷（interrupt）子系統之一 子系統之一_中斷系統基本原理](https://blog.csdn.net/DroidPhone/article/details/7445825)
++ [Linux kernel的中斷子系統之（一）：綜述](http://www.wowotech.net/irq_subsystem/interrupt_subsystem_architecture.html)
++ [Linux內核同步之RCU](https://l2h.site/2019/01/19/linux-rcu-zz-1/)
++ [Linux內核同步之RCU(2)](https://l2h.site/2019/01/19/linux-e5-86-85-e6-a0-b8-e5-90-8c-e6-ad-a5-e4-b9-8brcu-ef-bc-882-ef-bc-89/)
++ [Linux下如何訪問和修改u-boot環境變量？](https://blog.csdn.net/zzsfqiuyigui/article/details/45582827)
+
+![linux performance tool](https://github.com/ribalda/perf-tools/blob/master/images/perf-tools_2016.png)
+
++ kernel ramdisk
+
+    ```
+    kernel預設ramdisk大小是4096KB
+    如果我們要更改ramdisk大小可以在grub的menu.lst裡更改開機參數
+    root (hd0, 0)
+    kernel /boot/vmlinuz-2.4.34 rw root=/dev/ram0 init=/linuxrc vga=0x314 ramdisk=10240(10MB的意思)
+
+    #ro代表read-only
+    #如果想要可以在rootfs裡執行寫入的動作可以改成rw(read-write)
+    #vga是設定支援framebuffer的參數0x314是代表800x600的解析度(網路上有表可以查詢)
+
+    這樣我們就可以在ramdisk裡裝更多東西啦~
+    ```
+
+## kernel debug
++ [Linux Kernel BUG_ON 傾印訊息分析及案例分享](https://blog.jaycetyle.com/2019/12/linux-bug-on-case-study/)
++ [移植 Linux Kernel 造成無法開機之解決方案以及除錯工具](https://szlin.me/2017/05/17/unable-to-boot-with-linux-kernel/)
+
+## device driver
++ [Linux下的 DebugFs (基礎)](https://cuteparrot.pixnet.net/blog/post/206885452-linux%E4%B8%8B%E7%9A%84-debugfs-%28%E5%9F%BA%E7%A4%8E%29)
++ [Linux驅動調試中的Debugfs的使用簡介](https://www.twblogs.net/a/5c08b26cbd9eee6fb212d2e7)
+
+## device tree
++ [Linux設備樹語法詳解](https://www.twblogs.net/a/5c893af2bd9eee35cd6a7749)
++ [Linux內核 設備樹操作常用API](https://www.cnblogs.com/xiaojiang1025/p/6368260.html)
+
+
+
+## skb
++ [skbuff基礎結構](http://chenchun.github.io/network/2020/01/07/skbuff)
++ [The Socket Buffer: sk_buff Structure](http://www.embeddedlinux.org.cn/linux_net/0596002556/understandlni-CHP-2-SECT-1.html)
++ [Linux 核心網路協議棧 ------sk_buff 結構體 以及 完全解釋](https://www.itread01.com/content/1547335981.html)
++ [sk_buff详解](http://abcdxyzk.github.io/download/kernel/sk_buff%E8%AF%A6%E8%A7%A3.pdf)
++ [Linux套接口緩存——sk_buff](https://www.jianshu.com/p/97541d414d5f)
++ [Linux 核心網路協議棧 ------sk_buff 結構體 以及 完全解釋 2.6.16](https://www.itread01.com/content/1547335981.html)
++ [sk_buff 結構分析](https://www.cnblogs.com/CasonChan/p/4835512.html)
++ [Linux網絡內核數據結構之sk_buff](http://vinllen.com/linuxwang-luo-nei-he-shu-ju-jie-gou-zhi-sk_buff/)
++ [sk_buff封裝和解封裝網絡數據包的過程詳解](https://blog.csdn.net/dog250/article/details/43637053)
+
+# NET
++ [區域網路與高速網路 ethernet](http://www.cs.nthu.edu.tw/~nfhuang/contents.htm#chap4)
++ [TCP/IP 協定與 Internet 網路](http://www.tsnien.idv.tw/Internet_WebBook/Internet.html)
++ [ethernet-mac-phy](http://blog.gitdns.org/2016/06/17/ethernet-mac-phy/)
++ [UIP移植](https://blog.csdn.net/lpdpzc/article/details/8804262)
++ [ARP](http://www.cnblogs.com/emouse/archive/2012/03/28/2421912.html)
++ [Save Python raw TCP/IP packet into pcap file](https://www.bitforestinfo.com/2018/01/save-python-raw-tcpip-packet-into-pcap-files.html)
++ [關於Wireshark 分析出現的各種顏色意義](https://blog.csdn.net/lubing20044793/article/details/39495265)
++ [Wirelessr notes 2014/12/30](https://wirelessr.gitbooks.io/working-life/content/index.html)
++ [MII / RMII / GMII / SGMII / XGMII 介紹](https://blog.xuite.net/lesly895/blog/64022876-MII+%2F+RMII+%2F+GMII+%2F+SGMII+%2F+XGMII+%E4%BB%8B%E7%B4%B9)
++ [乙太網路.pdf](http://opencourse.ncyu.edu.tw/ncyu/file.php/15/week03/%E4%B9%99%E5%A4%AA%E7%B6%B2%E8%B7%AF.pdf)
++ [IEEE 802.3 CSMA/CD網路](http://www.cs.nthu.edu.tw/~nfhuang/chap04.htm)
++ [5.5 Ethernet(乙太網路): Frame, CSMA/CD](https://sls.weco.net/node/10698)
++ [IEEE Standard for Ethernet: IEEE Std 802.3-2015](https://www.pdfdrive.com/ieee-standard-for-ethernet-ieee-std-8023-2015-revision-of-ieee-std-8023-2012-e176337848.html)
++ [Linux網絡子系統學習筆記](http://docs.ifjy.me/contents/linux/003/linux%E5%86%85%E6%A0%B8%E7%BD%91%E7%BB%9C%E5%AD%90%E7%B3%BB%E7%BB%9F%E5%88%86%E6%9E%90.html)
++ [NAPI(New API)的一些淺見](https://www.jianshu.com/p/6292b3f4c5c0)
++ [從socket應用到網卡驅動：Linux網絡子系統分析概述](https://freemandealer.github.io/2016/03/08/tcp-ip-internal/)
++ [NAPI機制分析](http://abcdxyzk.github.io/blog/2015/08/27/kernel-net-napi/)
++ [第一章 網絡子系統初始化--基於Linux3.10](https://blog.csdn.net/shichaog/article/details/44497861?utm_medium=distribute.pc_relevant.none-task-blog-BlogCommendFromMachineLearnPai2-1.nonecase&depth_1-utm_source=distribute.pc_relevant.none-task-blog-BlogCommendFromMachineLearnPai2-1.nonecase)
++ [套介面層之socket系統呼叫實現](https://www.itread01.com/content/1544929381.html)
++ [淺析Linux網絡子系統（一）](https://www.cnblogs.com/fire909090/p/8493954.html)
++ [淺析Linux網絡子系統（二）](https://www.cnblogs.com/fire909090/p/8494272.html)
++ [淺析Linux網絡子系統（三）](https://www.cnblogs.com/fire909090/p/8494411.html)
++ [Linux網絡子系統之---- PHY 配置](https://blog.csdn.net/JK198310/article/details/12909341)
++ [(譯) Linux 網絡棧監控和調優:發送數據(2017)](http://arthurchiao.art/blog/tuning-stack-tx-zh/)
++ [Linux網絡 – 數據包的發送過程](http://blog.zhangliangdong.com/?p=1007)
+
++ [ESP-MESH Programming Guide](https://espressif-esp-idf.readthedocs-hosted.com/zh_CN/release-v3.2/api-reference/mesh/esp_mesh.html)
+
++[IPv6鄰居發現協議](https://cshihong.github.io/2018/01/29/IPv6%E9%82%BB%E5%B1%85%E5%8F%91%E7%8E%B0%E5%8D%8F%E8%AE%AE/)
+
++ [tftp boot 1](https://chromium.googlesource.com/chromiumos/platform/depthcharge/+/refs/heads/master/)
++ [tftp boot 2](https://chromium.googlesource.com/chromiumos/third_party/coreboot/+/ecec80e062f7efe32a9a17479dcf8cb678a4a98b/payloads/libpayload/include/endian.h)
+
+## lwip
++ [Lwip之IP/MAC地址衝突檢測](https://blog.csdn.net/tianjueyiyi/article/details/51097447)
++ [TCP/IP協議棧之LwIP（三）---網際尋址與路由(IPv4 + ARP + IPv6)](https://blog.csdn.net/m0_37621078/article/details/94646591)
++ [使用 LwIP TCP/IP 栈，在 STM32Cube 上开发应用](https://www.st.com/resource/zh/user_manual/dm00103685-developing-applications-on-stm32cube-with-lwip-tcpip-stack-stmicroelectronics.pdf)
+
+## BLE
++ [BlueZ](http://www.bluez.org/download/)
++ [Bluetooth 基本架構，使用BlueZ介紹](http://smlie-blog.blogspot.com/2014/06/bluetooth-bluetooth-bluez.html)
++ [ARM平臺上藍芽協議棧Bluez的移植使用和配置](https://www.itread01.com/content/1541092863.html)
++ [zephyr](https://github.com/zephyrproject-rtos/zephyr)
+    - [(Zephyr)1、在linux上安裝Zephyr-OS並跑DEMO](https://www.itread01.com/lpce.html)
++ [Telink_825X_SDK](https://github.com/Ai-Thinker-Open/Telink_825X_SDK)
++ [mesh-core-on-nrf](https://github.com/blxble/mesh-core-on-nrf)
++ [gattlib](https://github.com/labapart/gattlib)
++ [在linux上安装Zephyr-OS并跑DEMO](https://www.cnblogs.com/zjutlitao/p/9644346.html)
++ [Zephyr Project 學習文檔](https://zephyr-doc.readthedocs.io/zh_CN/latest/index.html)
+    - [子系統](https://zephyr-doc.readthedocs.io/zh_CN/latest/subsystems/subsystems.html)
++ [愛洋蔥- BLE](https://blog.csdn.net/zhoutaopower/category_9083143.html)
++ [[Bluetooth] Bluetooth 基本架構，使用BlueZ介紹](http://smlie-blog.blogspot.com/2014/06/bluetooth-bluetooth-bluez.html)
++ [ARM平台上藍牙協議棧Bluez的移植使用和配置](https://blog.csdn.net/myxmu/article/details/11833869)
++ [Getting Started with Zephyr RTOS on Nordic nRF52832 hackaBLE](https://electronut.in/getting-started-with-zephyr-rtos-on-nordic-nrf52832-hackable/)
++ [Using NRF52 DK as BLE Controller on an older kernel host](https://devzone.nordicsemi.com/f/nordic-q-a/23463/using-nrf52-dk-as-ble-controller-on-an-older-kernel-host)
+    - [nRF5x support within the Zephyr Project RTOS](https://devzone.nordicsemi.com/nordic/nordic-blog/b/blog/posts/nrf5x-support-within-the-zephyr-project-rtos)
+    - [nRF5 SDK](https://www.nordicsemi.com/Software-and-tools/Software/nRF5-SDK/Download#infotabs)
+    - [nRF5 SDK for Mesh](https://www.nordicsemi.com/Software-and-tools/Software/nRF5-SDK-for-Mesh/Download#infotabs)
+    - [Zephyr Project](https://github.com/zephyrproject-rtos?page=2)
++ [NimBLE - portable Bluetooth stack from Apache Mynewt](http://summit.riot-os.org/2018/wp-content/uploads/sites/10/2018/09/1_1-Szymon-Janc-NimBLE.pdf)
+    - [mynewt-nimble](https://github.com/wlshiu/mynewt-nimble)
++ [mbed-BlueNRG_MS](https://github.com/ARMmbed/mbed-os/tree/master/components/BLE/COMPONENT_BlueNRG_MS)
++ [Packet Sniffers & Protocol Analyzers for Bluetooth](http://www.fte.com/)
++ [zephyr學習藍牙部分](https://blog.csdn.net/xsophiax/category_8868738.html)
++ [Bluetooth Low Energy Controller in Zephyr OS](https://elinux.org/images/3/32/Bluetooth-Low-Energy-Controller-in-Zephyr-OS-Vinayak-Kariappa-Chettimada-Nordic-Semiconductor-ASA.pdf)
++ [一分鐘讀懂低功耗藍芽（BLE)連線資料包](https://www.itread01.com/content/1541742187.html)
++ [蝸窩科技 BLE](http://www.wowotech.net/sort/bluetooth/page/2)
+    - [藍牙協議分析(5)_BLE廣播通信相關的技術分析](http://www.wowotech.net/bluetooth/ble_broadcast.html)
+    - [藍牙協議分析(7)_BLE連接有關的技術分析](http://www.wowotech.net/bluetooth/ble_connection.html)
+
+## NS3
++ [使用vscode開發ns3項目（代碼高亮、自動補全支持）](https://blog.csdn.net/fwhdzh/article/details/106292166)
+
+# Optimization and Tuning
++ [使用者程式跟蹤工具gprof調研資料](https://www.itread01.com/p/168437.html)
++ [使用 GNU profiler 來提高代碼運行速度](https://www.ibm.com/developerworks/cn/linux/l-gnuprof.html)
++ [Linux下程式碼覆蓋率工具：gcov](https://www.itread01.com/content/1550210791.html)
++ [Tutorial: Using GNU Profiling (gprof) with ARM Cortex-M](https://mcuoneclipse.com/2015/08/23/tutorial-using-gnu-profiling-gprof-with-arm-cortex-m/)
++ [gprof 代碼效率測量](https://www.cnblogs.com/wangkangluo1/archive/2011/07/11/2102832.html)
++ [C++ Profiler工具之初體驗](http://os.is-programmer.com/categories/9456/posts)
++ [gprof Profiling ](https://hackmd.io/@qqMMSyj8SpeDLlB4jjxvPA/HyFU355EQ?type=view)
++ [Perf -- Linux下的系統性能調優工具，第 1 部分](https://www.ibm.com/developerworks/cn/linux/l-cn-perf1/)
++ [Linux 效能分析工具: Perf](http://wiki.csie.ncku.edu.tw/embedded/perf-tutorial)
++ [Cycle Counting on ARM Cortex-M with DWT](https://mcuoneclipse.com/2017/01/30/cycle-counting-on-arm-cortex-m-with-dwt/)
++ [Software optimization resources](https://www.agner.org/optimize/)
++ [彙編效率優化：指令處理機制](https://www.cnblogs.com/TaigaCon/p/7455443.html)
++ [彙編效率優化：打破依賴鏈](https://www.cnblogs.com/TaigaCon/p/7471002.html)
++ [llvm-mca命令詳解](https://llvm.zcopy.site/docs/man/llvm-mca.html)
++ [你所不知道的 C 語言：編譯器與最佳化原理篇](https://hackmd.io/@posutsai/H1LPG_Fs7/https%3A%2F%2Fhackmd.io%2Fs%2Fry8eAgqom?type=book)
+
+# build system
++ [Buildroot vs Yocto](http://lucaceresoli.net/wp-content/uploads/buildroot-yocto-daily.pdf)
++ [bitbake 使用指南](https://blog.csdn.net/luckydarcy/article/details/80634368)
++ [BitBake 構建引擎](http://kcmetercec.top/2018/09/16/linux_bitbake_build_engine/)
++ [BitBake helloWorld](https://blog.csdn.net/liliaq/article/details/82592010)
++ [yocto 编译流程分析](https://blog.csdn.net/shishiqiushia/article/details/45056221)
++ [kconfig-frontends 簡介](http://sunyongfeng.com/201811/programmer/tools/kconfig-frontends)
+
+# C++
++ [C++ STL 容器(一) - 基本介紹, vecor, queue, stack, set, map](https://larry850806.github.io/2016/06/06/STL1/)
++ [map/unordered_map原理和使用整理](https://blog.csdn.net/Blues1021/article/details/45054159?utm_medium=distribute.pc_relevant_t0.none-task-blog-BlogCommendFromMachineLearnPai2-1.nonecase&depth_1-utm_source=distribute.pc_relevant_t0.none-task-blog-BlogCommendFromMachineLearnPai2-1.nonecase)
++ [C++ map](https://sites.google.com/site/zsgititit/home/jin-jiec-cheng-shi-she-ji/stl/map)
++ [Learning C++ eBook (PDF)](https://riptutorial.com/ebook/cplusplus)
+
+# Compiler
++ [C編譯器入門～想懂低階系統從自幹編譯器開始](https://koshizuow.gitbook.io/compilerbook/intoduction)
+
+## toolchain
++ [在 Gentoo Linux 下使用 crossdev 建立自己的 toolchain](https://coldnew.github.io/3f0d4d16/)
+
+## GCC
++ [編織出個好程式--GCC參數篇(一)](https://magicjackting.pixnet.net/blog/post/72822288)
++ [編織出個好程式--GCC參數篇(二)](https://magicjackting.pixnet.net/blog/post/72822762)
++ [gcc 展開前置處理的技巧](https://medium.com/fcamels-notes/gcc-%E5%B1%95%E9%96%8B%E5%89%8D%E7%BD%AE%E8%99%95%E7%90%86%E7%9A%84%E6%8A%80%E5%B7%A7-9f15ca40ea71)
+
+    ```
+    CFLAGS += -save-temps=obj # 保留中繼檔案, 包括展開前處理及 assembly
+    ```
+
+
+
+## LLVM
++ [Better Firmware with LLVM/Clang](https://interrupt.memfault.com/blog/arm-cortexm-with-llvm-clang)
+
+
+# VIM
++ [vimdiff，哪裡不同找哪裡，合併衝突也可以](https://zhuanlan.zhihu.com/p/67690508)
++ [vim8 C/C++ IDE开发环境配置](http://oenhan.com/vim8-c-ide-plugin-vimrc)
++ [使用Vim作为Git mergetool的高效方法](https://www.ctolib.com/samoshkin-vim-mergetool.html)
+    > 如果提示 merge 有衝突，才用 `git mergetool` 來merge
++ [VIM配置:Grep插件安裝與配置](https://blog.csdn.net/the_victory/article/details/50640282)
++ vimdiff
+    ```
+    ]c  跳到下一個差異點
+    [c  跳到前一個差異點
+
+    按下 esc 以後可輸入指令
+
+    do  將另一個檔案的不同內容複製過來
+    dp  將目前游標所在檔案的不同內容, 複製到另一個檔案
+    zo  顯示隱藏 / 折疊的文字區塊
+    zc  將目前游標所在位置文字區塊隱藏 / 折疊
+    zr  將兩份文件都完全折
+
+    :diffupdate    強制更新頁面
+    ```
+
+# GIT
++ [Git 進階應用 Submodule 與 Subtree](https://blog.puckwang.com/post/2020/git-submodule-vs-subtree/)
+
+
+# MISC
++ [終端共享神器tmate簡明教程](https://www.cnblogs.com/idorax/p/12380758.html)
++ [Kaitai Web IDE on Windows and Linux](https://gettocode.com/2017/09/22/kaitai-web-ide-on-windows-and-linux/)
++ [從0開始的 Tmux 教學 (一)](https://medium.com/@laudaihe/%E5%BE%9E0%E9%96%8B%E5%A7%8B%E7%9A%84-tmux-%E6%95%99%E5%AD%B8-%E4%B8%80-717bd668c729)
++ [Vivaldi](https://vivaldi.com/zh-hant/)
++ [Opera](https://www.opera.com/zh-tw?utm_campaign=%2300%20-%20WW%20-%20Search%20-%20EN%20-%20Branded&gclid=EAIaIQobChMIgu-qgqq26QIVVcEWBR1_aQt4EAAYASAAEgI88fD_BwE)
++ [股市](https://www.money.com.tw/invest/article/180035)
++ [floating-point](http://www.cs.yale.edu/homes/aspnes/pinewiki/attachments/C(2f)FloatingPoint/float.c)
+
++ [FreeRTOS在event_groups](https://www.itread01.com/content/1549840706.html)
++ [(分享)濱野純訪談：為什麼 Google 接管開發 Git 2.0 了？](http://jdev.tw/blog/5359/hamano-interview-git-2-0)
++ [ctrlp-py-matcher](https://github.com/FelikZ/ctrlp-py-matcher)
++ [the Guide of Insider To The STM32 ARM®Based Microcontroller (PDF)](http://www.emcu.it/InsideCORTEX-1221142709.pdf)
+
+
+
+## Putting bash script in C program   
++ [1](https://www.unix.com/programming/216190-putting-bash-script-c-program.html)
++ [2](https://stackoverflow.com/questions/46631592/running-bash-command-via-c-program/46631879)
++ [3](https://stackoverflow.com/questions/)
+
+# File system
+
++ [Understanding FAT32 Filesystems](https://www.pjrc.com/tech/8051/ide/fat32.html)
++ [MBR- Primary and Extended Partition](https://gyires.inf.unideb.hu/GyBITT/20/ch02.html)
++ [Struktur-harddisk-MBR](https://id.wikipedia.org/wiki/Berkas:Struktur-harddisk-MBR.png)
++ [Understanding Master Boot Record (MBR)](https://knowitlikepro.com/understanding-master-boot-record-mbr/)
++ [Master Boot Record](https://flylib.com/books/en/2.901.1.11/1/)
+
+# RISC-V
++ [freedom-e-sdk](https://github.com/sifive/freedom-e-sdk)
++ [Spike 模擬器](https://risc-v.ibugone.com/toolchain/spike/)
++ [Prebuilt RISC‑V GCC Toolchain and Emulator](https://www.sifive.com/software)
++ [riscv-none-embed-gcc-xpack](https://github.com/xpack-dev-tools/riscv-none-embed-gcc-xpack/releases)
++ [riscv各種版本gcc工具鏈編譯與安裝](https://www.twblogs.net/a/5c77fb01bd9eee3399184b73)
++ [riscv-probe](https://github.com/michaeljclark/riscv-probe)
++ [RISC-V 手册](http://crva.ict.ac.cn/documents/RISC-V-Reader-Chinese-v2p1.pdf)
++ [RISC-V](https://tclin914.github.io/categories/RISC-V/)
++ [Freedom E SDK](https://sifive.github.io/freedom-e-sdk-docs/index.html)
++ [riscv-relocation issue](https://www.francisz.cn/2020/04/13/riscv-relocation/)
++ [*riscv分類 blog](https://www.francisz.cn/categories/riscv/)
++ [RISC-V：__global_pointer$](https://www.twblogs.net/a/5d7e6cb9bd9eee5327ffd279)
++ [**快速移植ARM程序至RISC-V](https://www.riscv-mcu.com/site/RV_STAR_ARMTORV/)
++ [nuclei-sdk](https://github.com/Nuclei-Software/nuclei-sdk)
++ [2018 iT 邦幫忙鐵人賽-系統架構秘辛：瞭解RISC-V 架構底層除錯器的秘密](https://ithelp.ithome.com.tw/users/20107327/ironman/1359)
++ [OS 和 trap: RISC-V 視角](https://zhuanlan.zhihu.com/p/150571417)
++ [*Nuclei_N級別指令架構手冊](https://www.riscv-mcu.com/site/Nuclei_N_INSTRUCTIONS/)
+
+## RISC misc
+
++ `.option`
+    > 局部 enable 特殊指令集
+
+    ```asm
+    /* 在 .option rvc; 和 .option pop; 之間便可以使用 RVC 指令集.
+     * 而之外的部分, 則會只能使用正常指令集 
+     */
+    .option push;
+    .option rvc; 
+        c.addi a0, 1;
+        c.slli a0, 1;
+    .option pop
+    ```
+
+# Andes
++ [把 nds32 送進 Linux mainline 的經驗分享](https://docs.google.com/document/d/1JStjNWGY6NBLGcU5XPB-IugzpK0a2seRXWw-dxZ2iNk/edit#heading=h.fo6qa7qna09w)
++ [NDS32 Programming Guide](https://docsplayer.com/173555221-Microsoft-powerpoint-nds32-programming-guide-244-244-244-345-ppt-254-333-256e-274-322-246-241.html)
++ [uboot/.travis.yml-> nds32](https://lxr.missinglinkelectronics.com/uboot/.travis.yml)
++ [http://osdk.andestech.com/pre-release.html](http://osdk.andestech.com/pre-release.html)
++ [5_AndeStarArchitecture](https://www.google.com/search?client=firefox-b-d&q=5_AndeStarArchitecture)
++ [ILM DLM的example code (N8)](http://forum.andestech.com/viewtopic.php?f=23&t=210)
+
+
+# state machine
+```c
+typedef struct state_node {
+    uint32_t    state_id;
+
+    void    *argv;
+    int (*method)(void *argv);
+
+    struct state_node   *next;
+} state_node_t;
+```
+
+# ERP
++ [11 Best Open Source ERP Solution for Small & Medium Enterprises](https://wperp.com/68181/best-open-source-erp-solution/)
+
+
+# camera
+
++ [Index of /SDK](https://backers.openipc.org/SDK)
++ [Hi3518重生記(一)openipc下的minihttp服務](https://blog.csdn.net/qq_34917736/article/details/105821938)
++ [SoC (System on a Chip)](https://openwrt.org/docs/techref/hardware/soc)
+    - [Hisilicon hi35xx](https://openwrt.org/docs/techref/hardware/soc/soc.hisilicon.hi35xx)
+
+
+# MISC
+
++ QCSG (中国南方电网有限责任公司)
++ SGCC (国家电网)
+
+```
+sw rs2, offset(rs1)     // *(rs1 + sign(offset)) = *rs2
+lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
+```
+
++ [AnyDesk教學](https://www.kjnotes.com/freeware/98)
++ `tmate` tool
++ [Zadig - USB driver installation made easy](https://zadig.akeo.ie/)
++ [RV32I基礎整數指令集](https://www.cnblogs.com/mikewolf2002/p/11196680.html)
++ putty
+    - [在Linux與Windows間傳送檔案](https://loveamberbird.wordpress.com/2013/08/21/%E3%80%90%E7%AD%86%E8%A8%98%E3%80%91%E5%9C%A8linux%E8%88%87windows%E9%96%93%E5%82%B3%E9%80%81%E6%AA%94%E6%A1%88%E6%AD%A5%E9%A9%9F%E6%95%99%E5%AD%B8/amp/)
+    - [Putty/Vim/Tmux 256色愛恨情愁](https://blog.laszlo.tw/?p=1057)
+    - [Copying commands with PuTTY and tmux](https://unix.stackexchange.com/questions/316751/copying-commands-with-putty-and-tmux)
+
++ tmux
+    - [Linux tmux 終端機管理工具使用教學](https://blog.gtwang.org/linux/linux-tmux-terminal-multiplexer-tutorial/)
+    - [進化版 screen - tmux](https://josephj.com/entry.php?id=373)
+    - [終端機 session 管理神器 — tmux](https://larrylu.blog/tmux-33a24e595fbc)
+    - [Tmux使用手冊](https://iter01.com/76932.html)
+    - [tmux 快速入門筆記](https://andyyou.github.io/2017/11/27/tmux-notes/)
+
+# RTK
++ [RTK Ameba](https://www.amebaiot.com/zh/news/)
+

@@ -1,0 +1,207 @@
+C99
+---
+
++ structure alignment
+
+    ```c
+    #pragma pack(1)
+    typedef struct sSampleStruct
+    {
+         char Data1;
+         int Data2;
+         unsigned short Data3;
+         char Data4;
+    }__attribute__((packed)) sSampleStruct_t;
+    #pragma pack()
+    ```
+
++ flexible array member
+
+    ```c
+    struct test
+    {
+        int a;    // It MUST exist a member in this structure.
+        char c[]; // flexible array, it MUST put at the last member.
+                  // Some compiler support 'char c[0]'
+    };
+    struct test *p = (struct test*)malloc(sizeof(struct test) + 100*sizeof(char));
+    ```
+
+    - It not occupies the size when sizeof().
+    - It must be the last member of a structure.
+
++ function point
+
+    ```c
+    int foo(int a, int b)
+    { return a + b; }
+
+    int main()
+    {
+        int (*fp_func)(int, int);
+        fp_func = foo;
+        fp_func(3, 5);
+    }
+    ```
+
++ macro return
+
+    ```c
+    #include <stdio.h>
+
+    #define DBG(s, b...)                                                   \
+        {                                                                  \
+            printf(__FILE__ "@%d, %s(): " s, __LINE__, __FUNCTION__, ##b); \
+            fflush(stdout);                                                \
+        }
+
+    #define round_down(f)      \
+        ({                     \
+            int __ret = 0;     \
+            __ret = (int)f;    \
+            __ret;             \
+        })
+
+    int main(int argc, char *argv[])
+    {
+        DBG("This is a debug message\n");
+        printf("round_down(%f) = %d\n", 4.5, round_down(4.5));
+        printf("round_down(%f) = %d\n", 9.5, round_down(9.5));
+        return 0;
+    }
+    ```
+
+# Cortex-M
++ get PC register
+
+```c
+#define __GET_PC(pAddr)           __asm volatile ("MOV %0, PC\n" : "=r" (*pAddr))
+
+{
+    uint32_t    addr = 0;
+    __GET_PC(&addr);
+    printf("@ %x\n", addr);
+}
+```
+
+
+# __attribute__
+
++ constructor/destructor
+    - 在執行 main()前, 先 call 有 __attribute__((constructor))修飾的 function
+    - 在結束 main()後, 再 call 有 __attribute__((destructor))修飾的 function
+
+    ```c
+    static  __attribute__((constructor)) void before()
+    {
+        printf("before...\n");
+    }
+ 
+    static  __attribute__((destructor)) void after()
+    {
+        printf("after...\n");
+    }
+    ```
+
+    - constructor(PRIORITY)/destructor(PRIORITY)
+        > In constructor, PRIORITY小的先執行. In destructor, PRIORITY大的先執行
+        >> constructor 和 destructor 的 PRIORITY順序相反
+
+
++ replace function
+
+    - `__attribute__ (alias)`
+
+        ```c
+        /* 所有調用到 malloc() 的地方都將調用 my_malloc(), 即使是 gcc 內建的 malloc() 也不再可用 */
+
+        void *malloc(size_t) __attribute__((alias("my_malloc")));
+        void *my_malloc(size_t size)
+        {
+            printf("Try to malloc %ld bytes\n", size);
+            return __libc_malloc(size);
+        }
+        ```
+
+    - `-Wl,--wrap=[symbol]`
+
+        ```makefile
+        # linker 會將 malloc() 替換為 __wrap_malloc()
+        LDFLAGS += -Wl,--wrap=malloc
+        ```
+
+        ```c
+        extern void *__real_malloc(size_t size); // 真正的 funciton
+        void *__wrap_malloc(size_t size)
+        {
+            fprintf(stdout, "===> malloc %d\n", size);
+            return __real_malloc(size);
+        }
+        
+        int main(void)
+        {
+            char    *pbuf = 0;
+            pbuf = malloc(10);
+            if( pbuf )  free(pbuf);
+            return 0;
+        }
+        ```
+
++ condition
+
+    ````c
+    (so_size > size) ? (stream[0].size = so_size) : (stream[0].size = size);
+    ````
+
++ vmlinux.lds
+    > arch/arm/kernel/compressed/vmlinux.lds是由arch/arm/kernel/compressed/vmlinux.lds.S生成的
+
+    - 生成規則
+
+    ```makefile
+
+    # path: scripts/Makefile.build
+    # Linker scripts preprocessor (.lds.S -> .lds)
+    # ---------------------------------------------------------------------------
+    quiet_cmd_cpp_lds_S = LDS     $@
+          cmd_cpp_lds_S = $(CPP) $(cpp_flags) -P -C -U$(ARCH) \
+                             -D__ASSEMBLY__ -DLINKER_SCRIPT -o $@ $<
+
+    $(obj)/%.lds: $(src)/%.lds.S FORCE
+        $(call if_changed_dep,cpp_lds_S)
+    ```
+
+    - 擴展命令
+
+    ```bash
+
+    $ arm-none-eabi-gcc -E -Wp,-MD,arch/arm/boot/compressed/.vmlinux.lds.d
+        -nostdinc -isystem /home/liminghao/bin/bin/arm-none-eabi-4.7.3/bin/../lib/gcc/arm-none-eabi/4.7.3/include
+        -I./arch/arm/include
+        -Iarch/arm/include/generated/uapi
+        -Iarch/arm/include/generated
+        -Iinclude
+        -I./arch/arm/include/uapi
+        -Iarch/arm/include/generated/uapi
+        -I./include/uapi
+        -Iinclude/generated/uapi
+        -include ./include/linux/kconfig.h
+        -D__KERNEL__ -DTEXT_START="0" -DBSS_START="ALIGN(8)"
+        -mlittle-endian -P -C -Uarm -D__ASSEMBLY__ -DLINKER_SCRIPT
+        -o arch/arm/boot/compressed/vmlinux.lds
+        arch/arm/boot/compressed/vmlinux.lds.S
+
+    生成命令中的參數-E，它並不編譯，而只是進行預處理。它的格式與源文件格式是一致的。
+    ```
+
+    ```bash
+
+    $ arm-linux-gcc -E -Wp,-MD,arch/arm/kernel/.vmlinux.lds.d -nostdinc ...... -D__KERNEL__ -mlittle-endian ......
+    -DTEXT_OFFSET=0x00008000 -P -C -Uarm -D__ASSEMBLY__ -o arch/arm/kernel/vmlinux.lds     arch/arm/kernel/vmlinux.lds.S
+    ```
+
++ get current function
+
+```
+#define GET_CALLER_ADDR()     __builtin_return_address(0) // the caller of this function (backtrace frame)
+```
