@@ -83,6 +83,7 @@ killall qemu-system-arm
 + [freertos-kernel-dg.pdf](https://docs.aws.amazon.com/zh_tw/freertos-kernel/latest/dg/freertos-kernel-dg.pdf)
 + [uxTaskGetStackHighWaterMark](https://www.freertos.org/uxTaskGetStackHighWaterMark.html)
 + [FreeRTOS的檢測棧溢出一種方法](https://blog.csdn.net/qq_40062917/article/details/78864752)
++ [Memory Protection Unit (MPU) Support](https://www.freertos.org/FreeRTOS-MPU-memory-protection-unit.html)
 + FreeRTOS 監測 stack
 
     ```c
