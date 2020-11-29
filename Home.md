@@ -84,6 +84,8 @@ killall qemu-system-arm
 + [uxTaskGetStackHighWaterMark](https://www.freertos.org/uxTaskGetStackHighWaterMark.html)
 + [FreeRTOS的檢測棧溢出一種方法](https://blog.csdn.net/qq_40062917/article/details/78864752)
 + [Memory Protection Unit (MPU) Support](https://www.freertos.org/FreeRTOS-MPU-memory-protection-unit.html)
++ [內存保護單元(Memory Protection Unit)](https://www.bookstack.cn/read/freeRTOS_Document/%E8%BF%9B%E9%98%B6-%E9%AB%98%E7%BA%A7-%E5%86%85%E5%AD%98%E4%BF%9D%E6%8A%A4.md)
++ [freeRTOS中文文檔 V0.0.1](https://www.bookstack.cn/read/freeRTOS_Document/readme.md)
 + FreeRTOS 監測 stack
 
     ```c
