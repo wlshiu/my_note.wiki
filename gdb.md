@@ -96,3 +96,7 @@ Will give you results that look like this:
 => 0x000002d0 <ResetISR+4>: 00 af   add r7, sp, #0
 ```
 
+# show structure friendly
+```
+(gdb) set print pretty on
+```
