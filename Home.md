@@ -301,6 +301,9 @@ killall qemu-system-arm
 + [yocto 编译流程分析](https://blog.csdn.net/shishiqiushia/article/details/45056221)
 + [kconfig-frontends 簡介](http://sunyongfeng.com/201811/programmer/tools/kconfig-frontends)
 
+# GDB
++ [步步學GDB-基本命令簡寫](https://blog.csdn.net/cy_cai/article/details/9449949)
+
 # C++
 + [C++ STL 容器(一) - 基本介紹, vecor, queue, stack, set, map](https://larry850806.github.io/2016/06/06/STL1/)
 + [map/unordered_map原理和使用整理](https://blog.csdn.net/Blues1021/article/details/45054159?utm_medium=distribute.pc_relevant_t0.none-task-blog-BlogCommendFromMachineLearnPai2-1.nonecase&depth_1-utm_source=distribute.pc_relevant_t0.none-task-blog-BlogCommendFromMachineLearnPai2-1.nonecase)
