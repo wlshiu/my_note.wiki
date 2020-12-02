@@ -321,7 +321,7 @@ killall qemu-system-arm
     ```
     CFLAGS += -save-temps=obj # 保留中繼檔案, 包括展開前處理及 assembly
     ```
-
++ [objdump](http://redmilk525study.blogspot.com/2014/11/objdump.html)
 
 
 ## LLVM
