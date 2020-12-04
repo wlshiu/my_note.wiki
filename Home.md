@@ -487,3 +487,7 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
 
 # SVN
 + [SVN 基本指令教學](https://blog.longwin.com.tw/2007/07/svn_tutorial_2007/)
+
+# Assembly
+
++ [Assembly 基本語法](http://tw.gitbook.net/html/assembly/2013/0812118.html)
