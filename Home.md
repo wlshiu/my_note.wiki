@@ -308,7 +308,7 @@ killall qemu-system-arm
 + [gdb-dashboard](https://aben20807.blogspot.com/2018/06/1070618-gdb-gdb-dashboard.html)
 + [Ubuntu 建立 gdb cross-complier 開發環境](https://tsaiyuyan.github.io/2019/05/17/ubuntu-jian-li-gdb-cross-complier-kai-fa-huan-jing/)
 + [Building GDB and GDBserver for cross debugging](https://sourceware.org/gdb/wiki/BuildingCrossGDBandGDBserver)
-
++ [How to build GDB on Windows](https://stackoverflow.com/questions/42566868/how-to-build-gdb-on-windows)
 
 # C++
 + [C++ STL 容器(一) - 基本介紹, vecor, queue, stack, set, map](https://larry850806.github.io/2016/06/06/STL1/)
