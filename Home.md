@@ -430,7 +430,7 @@ killall qemu-system-arm
 + [http://osdk.andestech.com/pre-release.html](http://osdk.andestech.com/pre-release.html)
 + [5_AndeStarArchitecture](https://www.google.com/search?client=firefox-b-d&q=5_AndeStarArchitecture)
 + [ILM DLM的example code (N8)](http://forum.andestech.com/viewtopic.php?f=23&t=210)
-
++ [科技難.不難 - Andes](http://science-boy-not-difficult.blogspot.com/search/label/Andes)
 
 # state machine
 ```c
