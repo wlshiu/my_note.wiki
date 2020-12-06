@@ -305,6 +305,7 @@ killall qemu-system-arm
 
 # GDB
 + [步步學GDB-基本命令簡寫](https://blog.csdn.net/cy_cai/article/details/9449949)
++ [gdb-dashboard](https://aben20807.blogspot.com/2018/06/1070618-gdb-gdb-dashboard.html)
 
 # C++
 + [C++ STL 容器(一) - 基本介紹, vecor, queue, stack, set, map](https://larry850806.github.io/2016/06/06/STL1/)
