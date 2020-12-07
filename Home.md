@@ -339,7 +339,7 @@ killall qemu-system-arm
 ## Keil-C
 + [Keil uVision5 MDK V5.27 官方最新版](https://www.cr173.com/soft/33775.html)
 + [MDK5 Software Packs](https://www.keil.com/dd2/Pack/)
-+ []
++ [Keil uVision5 V5.26 中文免費版](https://www.xingguxiazai.com/snetwork/6674.html)
 
 # VIM
 + [vimdiff，哪裡不同找哪裡，合併衝突也可以](https://zhuanlan.zhihu.com/p/67690508)
