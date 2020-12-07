@@ -1,1 +1,1 @@
- 
+ /usr/local/bin:/usr/bin:/usr/bin:/cygdrive/c/Andestech/BSPv424/utils:/cygdrive/c/Andestech/BSPv424/toolchains/nds32le-elf-mculib-v3s/bin:/cygdrive/c/Program Files (x86)/Common Files/Oracle/Java/javapath:/cygdrive/c/Windows/system32:/cygdrive/c/Windows:/cygdrive/c/Windows/System32/Wbem:/cygdrive/c/Windows/System32/WindowsPowerShell/v1.0:/cygdrive/c/Program Files/Intel/WiFi/bin:/cygdrive/c/Program Files/Common Files/Intel/WirelessCommon:/cygdrive/c/Program Files (x86)/Common Files/Acronis/SnapAPI:/cygdrive/c/Program Files/TortoiseSVN/bin:/cygdrive/d/tool/Git/cmd
