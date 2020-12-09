@@ -13,3 +13,9 @@
     ```
     $ zip -re filename.zip filename
     ```
+
++ 解壓 deb file
+
+    ```
+    $ dpkg -x xxx.deb <target dir>
+    ```
