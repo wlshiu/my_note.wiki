@@ -491,10 +491,26 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
     - [終端機 session 管理神器 — tmux](https://larrylu.blog/tmux-33a24e595fbc)
     - [Tmux使用手冊](https://iter01.com/76932.html)
     - [tmux 快速入門筆記](https://andyyou.github.io/2017/11/27/tmux-notes/)
-+ [C 語言的呼叫慣例]
++ C 語言的呼叫慣例
+    > 函數呼叫慣例, 也稱為函數參數傳遞慣例.
+    這個慣例描述了編譯器如何在一個函數呼叫另一個函數時傳遞參數.
+    為了使組合語言函數能被C語言函數成功呼叫；
+    反之亦然；組合語言函數必須截取參數,
+    然後將參數發送到由函數呼叫慣例定義的硬體資源上,
+    通常為暫存器或堆疊記憶體.
+
+    > 這些慣例將硬體暫存器分成被呼叫者保存(callee-saved or caller-used)
+    以及被呼叫者使用(callee-used or caller-saved)暫存器.
+
+    > 編譯器假設被呼叫者保存暫存器在函數呼叫過程中保持不變的值,
+    若組合語言程式設計人員希望使用這種暫存器, 他們必須先將暫存器的值備份,
+    然後在返回到C語言程式碼之前恢復這些暫存器的內容；
+    相反的, 被呼叫者使用暫存器被認為在函式呼叫過程中不會保持一定的值.
+    這意味著組合語言程式設計人員使用這些暫存器之前無需進行備份
+
     - [Calling Convention (呼叫慣例)](http://daydreamman.blogspot.com/2007/01/calling-convention.html)
     - [呼叫慣例 calling convention- 紅塵萬丈](http://wthung2.blogspot.com/2010/03/calling-convention.html)
-    - *[呼叫慣例](https://github.com/MicrosoftDocs/cpp-docs.zh-tw/blob/live/docs/cpp/calling-conventions.md)
+    - [*呼叫慣例](https://github.com/MicrosoftDocs/cpp-docs.zh-tw/blob/live/docs/cpp/calling-conventions.md)
     - [Calling Convention](http://redbug0314.blogspot.com/2007/06/calling-convention.html)
 
 # RTK
