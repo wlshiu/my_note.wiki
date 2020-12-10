@@ -491,6 +491,11 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
     - [終端機 session 管理神器 — tmux](https://larrylu.blog/tmux-33a24e595fbc)
     - [Tmux使用手冊](https://iter01.com/76932.html)
     - [tmux 快速入門筆記](https://andyyou.github.io/2017/11/27/tmux-notes/)
++ [C 語言的呼叫慣例]
+    - [Calling Convention (呼叫慣例)](http://daydreamman.blogspot.com/2007/01/calling-convention.html)
+    - [呼叫慣例 calling convention- 紅塵萬丈](http://wthung2.blogspot.com/2010/03/calling-convention.html)
+    - *[呼叫慣例](https://github.com/MicrosoftDocs/cpp-docs.zh-tw/blob/live/docs/cpp/calling-conventions.md)
+    - [Calling Convention](http://redbug0314.blogspot.com/2007/06/calling-convention.html)
 
 # RTK
 + [RTK Ameba](https://www.amebaiot.com/zh/news/)
