@@ -91,6 +91,50 @@ _hexdump(unsigned char *data, int cnt)
 }
 ```
 
+```c
+void
+dump_mem(
+    char                *prefix,
+    uint8_t             *pAddr,
+    int                 bytes,
+    unsigned int        has_out_u32le)
+{
+    if( has_out_u32le ) {
+        uintptr_t   addr = (uintptr_t)pAddr;
+        uint32_t    cnt = (bytes + 0x3) >> 2;
+        uint32_t    *pCur = (uint32_t*)pAddr;
+
+        for(int i = 0; i < cnt; i++) {
+            if( (i & 0x3) == 2 )
+                printf(" -");
+            else if( !(i & 0x3) ) {
+                printf("\n%s%08X |", prefix, addr);
+                addr += 16;
+            }
+
+            printf(" %08X", pCur[i]);
+        }
+        printf("\n\n");
+    } else {
+        uintptr_t   addr = (uintptr_t)pAddr;
+        uint8_t     *pCur = pAddr;
+
+        for(int i = 0; i < bytes; i++) {
+            if( (i & 0xF) == 8 )
+                printf(" -");
+            else if( !(i & 0xF) ) {
+                printf("\n%s%08X |", prefix, addr);
+                addr += 16;
+            }
+
+            printf(" %02X", pCur[i]);
+        }
+        printf("\n\n");
+    }
+    return;
+}
+```
+
 ```shell
 $ grep -A 1 '^[a-fA-F0-9]* | ' ./data_patt.txt | awk -F'|' '{print $2}' | sed -e :x -e 'N; s/\n//; tx'
 ```
