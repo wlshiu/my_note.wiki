@@ -529,3 +529,4 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
 
 + [Assembly 基本語法](http://tw.gitbook.net/html/assembly/2013/0812118.html)
 + [Inline Assembly & Memory Barrier](https://ithelp.ithome.com.tw/articles/10213500)
++ [GCC在C語言中內嵌彙編 asm __volatile__](https://codertw.com/%E7%A8%8B%E5%BC%8F%E8%AA%9E%E8%A8%80/595250/)
