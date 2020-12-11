@@ -381,7 +381,8 @@ killall qemu-system-arm
 + [(分享)濱野純訪談：為什麼 Google 接管開發 Git 2.0 了？](http://jdev.tw/blog/5359/hamano-interview-git-2-0)
 + [ctrlp-py-matcher](https://github.com/FelikZ/ctrlp-py-matcher)
 + [the Guide of Insider To The STM32 ARM®Based Microcontroller (PDF)](http://www.emcu.it/InsideCORTEX-1221142709.pdf)
-
++ 系統記憶體優化工具
+    - [WiseMemoryOptimizerr](http://blog.just-cool.net/wise-memory-optimizer/)
 
 
 ## Putting bash script in C program   
