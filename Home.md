@@ -528,3 +528,4 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
 # Assembly
 
 + [Assembly 基本語法](http://tw.gitbook.net/html/assembly/2013/0812118.html)
++ [Inline Assembly & Memory Barrier](https://ithelp.ithome.com.tw/articles/10213500)
