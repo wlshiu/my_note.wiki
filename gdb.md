@@ -1,3 +1,8 @@
+```
+# delete '/*!' to line end
+$ sed -i 's/\/\*\!.*$//' $FILENAME
+```
+
 [gdb常用指令](https://www.cntofu.com/book/46/gdb/gdbchang_yong_zhi_ling.md)  
 
 # fast get the line of source code of `Disassemble <main+65>`
