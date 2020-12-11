@@ -53,6 +53,11 @@ https://www.tenlong.com.tw/products/9789863125501)
 + [使用QEMU調試ARM Trust Firmware, UEFI和Linux kernel](http://joyxu.github.io/2018/10/08/%E4%BD%BF%E7%94%A8QEMU%E8%B0%83%E8%AF%95ARM-Trust-Firmware-UEFI%E5%92%8CLinux-kernel/)
 + [ARM_Cortex-M4F_Instruction_Summary](https://www.cse.scu.edu/~dlewis/book3/docs/ARM_Cortex-M4F_Instruction_Summary.pdf)
 
+# Cache
++ [Cache研究](https://nieyong.github.io/wiki_cpu/CPU%E4%BD%93%E7%B3%BB%E6%9E%B6%E6%9E%84-Cache.html)
++ [Cache 原理和實際影響](https://hackmd.io/@sysprog/HkW3Dr1Rb?type=view)
+
+
 # Qemu
 + [qemu模擬arm系統vexpress-a9—uboot+uImage](https://www.twblogs.net/a/5b8d8bff2b717718833ed5f2)
 + [QEMU模擬arm64 virt u-boot/linux](https://jgsun.github.io/2018/12/17/qemu-virt-arm64/)
