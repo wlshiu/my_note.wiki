@@ -390,10 +390,9 @@ killall qemu-system-arm
     - [WiseMemoryOptimizerr](http://blog.just-cool.net/wise-memory-optimizer/)
 
 
-## Putting bash script in C program   
-+ [1](https://www.unix.com/programming/216190-putting-bash-script-c-program.html)
-+ [2](https://stackoverflow.com/questions/46631592/running-bash-command-via-c-program/46631879)
-+ [3](https://stackoverflow.com/questions/)
+## bash  
++ [Bash中陣列的操作教程](https://www.itread01.com/article/1482722741.html)
++ [Bash 如何使用陣列 Array](https://www.playworld.com.tw/%E3%80%8Ebash-shell%E3%80%8F%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8%E9%99%A3%E5%88%97-array-%E7%B4%A2%E5%BC%95%E5%BC%8F-indexed-%E9%97%9C%E8%81%AF%E5%BC%8F-associative-%E7%A8%8B%E5%BC%8F%E7%AF%84/)
 
 # File system
 
