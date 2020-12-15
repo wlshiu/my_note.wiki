@@ -402,6 +402,9 @@ killall qemu-system-arm
 + [Struktur-harddisk-MBR](https://id.wikipedia.org/wiki/Berkas:Struktur-harddisk-MBR.png)
 + [Understanding Master Boot Record (MBR)](https://knowitlikepro.com/understanding-master-boot-record-mbr/)
 + [Master Boot Record](https://flylib.com/books/en/2.901.1.11/1/)
++ [RTOS文件系統對比：LittleFS Vs. SPIFFS](https://codingnote.cc/zh-tw/p/78625/)
+
+
 
 # RISC-V
 + [freedom-e-sdk](https://github.com/sifive/freedom-e-sdk)
