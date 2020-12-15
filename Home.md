@@ -490,6 +490,9 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
     - [在Linux與Windows間傳送檔案](https://loveamberbird.wordpress.com/2013/08/21/%E3%80%90%E7%AD%86%E8%A8%98%E3%80%91%E5%9C%A8linux%E8%88%87windows%E9%96%93%E5%82%B3%E9%80%81%E6%AA%94%E6%A1%88%E6%AD%A5%E9%A9%9F%E6%95%99%E5%AD%B8/amp/)
     - [Putty/Vim/Tmux 256色愛恨情愁](https://blog.laszlo.tw/?p=1057)
     - [Copying commands with PuTTY and tmux](https://unix.stackexchange.com/questions/316751/copying-commands-with-putty-and-tmux)
+    - [bindable commands (keypad)](http://web.mit.edu/gnu/doc/html/features_7.html#SEC51)
+
+
 
 + tmux
     - [Linux tmux 終端機管理工具使用教學](https://blog.gtwang.org/linux/linux-tmux-terminal-multiplexer-tutorial/)
