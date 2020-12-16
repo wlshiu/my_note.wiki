@@ -56,7 +56,7 @@ https://www.tenlong.com.tw/products/9789863125501)
 # Cache
 + [Cache研究](https://nieyong.github.io/wiki_cpu/CPU%E4%BD%93%E7%B3%BB%E6%9E%B6%E6%9E%84-Cache.html)
 + [Cache 原理和實際影響](https://hackmd.io/@sysprog/HkW3Dr1Rb?type=view)
-
++ [記憶體管理 (Memory Management Strategies)](https://kim85326.github.io/2018/01/09/CH8-%E8%A8%98%E6%86%B6%E9%AB%94%E7%AE%A1%E7%90%86-(Memory-Management-Strategies)/)
 
 # Qemu
 + [qemu模擬arm系統vexpress-a9—uboot+uImage](https://www.twblogs.net/a/5b8d8bff2b717718833ed5f2)
