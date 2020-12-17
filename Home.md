@@ -315,6 +315,16 @@ killall qemu-system-arm
 + [Building GDB and GDBserver for cross debugging](https://sourceware.org/gdb/wiki/BuildingCrossGDBandGDBserver)
 + [How to build GDB on Windows](https://stackoverflow.com/questions/42566868/how-to-build-gdb-on-windows)
 + [MSYS2下gdb-8.2編譯安裝](https://www.itread01.com/content/1543864628.html)
++ [windows下編譯gdb源碼](https://blog.csdn.net/pfysw/article/details/105451883)
+
+
+```
+```
+$ CC=gcc ./configure --enable-tui --with-curses --build=i686-w64-mingw32 --host=x86_64-w64-mingw32
+x86_64-pc-msys
+$ make
+```
+```
 
 
 # C++
