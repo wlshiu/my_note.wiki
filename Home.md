@@ -348,7 +348,7 @@ $ make
     CFLAGS += -save-temps=obj # 保留中繼檔案, 包括展開前處理及 assembly
     ```
 + [objdump](http://redmilk525study.blogspot.com/2014/11/objdump.html)
-
++ [那些真心煩人的GCC error/warning](https://apc999blog.wordpress.com/2012/05/31/linux%E9%82%A3%E4%BA%9B%E7%9C%9F%E5%BF%83%E7%83%A6%E4%BA%BA%E7%9A%84gcc-errorwarning/)
 
 ## LLVM
 + [Better Firmware with LLVM/Clang](https://interrupt.memfault.com/blog/arm-cortexm-with-llvm-clang)
