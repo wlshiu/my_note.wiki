@@ -343,6 +343,7 @@ $ make
 + [newlib](https://sourceware.org/newlib/)
     - [關於newlib中的libgloss和libnosys](https://www.itread01.com/content/1544581291.html)
     - [newlib And FreeRTOS](http://www.nadler.com/embedded/newlibAndFreeRTOS.html)
+        1. [Freertos- heap_useNewlib_ST](https://github.com/DRNadler/FreeRTOS_helpers)
 
 # Compiler
 + [C編譯器入門～想懂低階系統從自幹編譯器開始](https://koshizuow.gitbook.io/compilerbook/intoduction)
