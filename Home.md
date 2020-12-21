@@ -338,7 +338,7 @@ $ make
 + [那些 libc 們](https://wdv4758h-notes.readthedocs.io/zh_TW/latest/libc.html)
 + [musl libc](https://www.musl-libc.org)
 + [klibc](https://mirrors.edge.kernel.org/pub/linux/libs/klibc/)
-
++ [newlib](https://sourceware.org/newlib/)
 
 
 # Compiler
