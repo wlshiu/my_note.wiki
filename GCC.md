@@ -70,6 +70,9 @@ C99
         return 0;
     }
     ```
+# Toolchain
++ `_write v.s _write_r`
+    > `_write_r` is the Reentrant version of `_write`
 
 # Cortex-M
 + get PC register
