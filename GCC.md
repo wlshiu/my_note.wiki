@@ -71,8 +71,29 @@ C99
     }
     ```
 # Toolchain
+
 + `_write v.s _write_r`
     > `_write_r` is the Reentrant version of `_write`
+
++ `_sbrk`    改變堆的配置(對 malloc而言)
++ `_open`    開啟檔案(基於控點的)
++ `_close`   關閉檔案
++ `_write`   寫檔案
++ `_read`    讀檔案
++ `_lseek`   重新定向檔案中的位置
++ `_fcntl`   執行一個檔案說明符的作業
++ `_fstat`   得到檔案狀態的控點
++ `_stat`   按名稱得到檔案狀態
++ `_link`   生成一個檔案鏈結(檔案命名)
++ `_unlink` 移除目錄項
++ `_times`  讀取時間資訊
++ `_gettimeofday` 得到時間日期
++ `_execve` 執行一個檔案
++ `_kill`   殺死一個程式
++ `_getpid` 得到程式識別
++ `_fork`   建立一個新的程式
++ `_wait`   等待子程式的終止
+
 
 # Cortex-M
 + get PC register
