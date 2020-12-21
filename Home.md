@@ -342,6 +342,7 @@ $ make
 + [klibc](https://mirrors.edge.kernel.org/pub/linux/libs/klibc/)
 + [newlib](https://sourceware.org/newlib/)
     - [關於newlib中的libgloss和libnosys](https://www.itread01.com/content/1544581291.html)
+    - [newlib And FreeRTOS](http://www.nadler.com/embedded/newlibAndFreeRTOS.html)
 
 # Compiler
 + [C編譯器入門～想懂低階系統從自幹編譯器開始](https://koshizuow.gitbook.io/compilerbook/intoduction)
