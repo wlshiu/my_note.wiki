@@ -333,6 +333,14 @@ $ make
 + [C++ map](https://sites.google.com/site/zsgititit/home/jin-jiec-cheng-shi-she-ji/stl/map)
 + [Learning C++ eBook (PDF)](https://riptutorial.com/ebook/cplusplus)
 
+
+# C
++ [那些 libc 們](https://wdv4758h-notes.readthedocs.io/zh_TW/latest/libc.html)
++ [musl libc](https://www.musl-libc.org)
++ [klibc](https://mirrors.edge.kernel.org/pub/linux/libs/klibc/)
+
+
+
 # Compiler
 + [C編譯器入門～想懂低階系統從自幹編譯器開始](https://koshizuow.gitbook.io/compilerbook/intoduction)
 
