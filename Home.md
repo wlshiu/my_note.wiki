@@ -335,11 +335,13 @@ $ make
 
 
 # C
++ what is a stub function?
+    > 系統開發中，可能程序S想要完成某個操作（比如讀取某個文件），但其本身沒有這個權限, 所以S必須調用一個模塊X。X的作用是調用操作系統內核中用來讀取文件的模塊。所以編程語言中的系統調用也可以理解為一種stub
 + [那些 libc 們](https://wdv4758h-notes.readthedocs.io/zh_TW/latest/libc.html)
 + [musl libc](https://www.musl-libc.org)
 + [klibc](https://mirrors.edge.kernel.org/pub/linux/libs/klibc/)
 + [newlib](https://sourceware.org/newlib/)
-
+    - [關於newlib中的libgloss和libnosys](https://www.itread01.com/content/1544581291.html)
 
 # Compiler
 + [C編譯器入門～想懂低階系統從自幹編譯器開始](https://koshizuow.gitbook.io/compilerbook/intoduction)
