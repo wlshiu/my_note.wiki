@@ -567,3 +567,8 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
 # Python
 + [picotui](https://github.com/pfalcon/picotui)
 + [termdiff](http://furius.ca/xxdiff/bin/termdiff)
+
+# Word
+
++ [讓 Word 幫你論文排版：自動生成文件目錄，也能自動更新](https://www.techbang.com/posts/12376-let-word-help-you-automatically-generate-the-file-directory)
++ [如何讓Word自動產生目錄](https://blog.lib.ksu.edu.tw/blog/1911/%E5%A6%82%E4%BD%95%E8%AE%93word%E8%87%AA%E5%8B%95%E7%94%A2%E7%94%9F%E7%9B%AE%E9%8C%84)
