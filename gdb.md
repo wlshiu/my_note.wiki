@@ -1,5 +1,8 @@
 [gdb常用指令](https://www.cntofu.com/book/46/gdb/gdbchang_yong_zhi_ling.md)  
 
+[100個gdb小技巧](https://wizardforcel.gitbooks.io/100-gdb-tips/content/index.html)
+
+
 # fast get the line of source code of `Disassemble <main+65>`
 
 ```
@@ -99,4 +102,72 @@ Will give you results that look like this:
 # show structure friendly
 ```
 (gdb) set print pretty on
+```
+
+# Script
+
+## FreeRTOS
+
+```
+
+# arg0: List_t  pointer
+define dump_list
+
+	set $pHeadListItem=((List_t*)$arg0)->pxIndex
+	set $pCurListItem=$pHeadListItem
+
+	printf "Number of Tasks: %d\n\n", ((List_t*)$arg0)->uxNumberOfItems
+
+	if ((List_t*)$arg0)->uxNumberOfItems != 0
+		while 1
+
+			set $pTCB=((ListItem_t *)$pCurListItem)->pvOwner
+
+			printf "TASK: %s at 0x%08x\n", ((TCB_t*)$pTCB)->pcTaskName, $pTCB
+			printf "\n"
+
+			set $pCurListItem=$pCurListItem->pxNext
+
+			# get head item
+			if ((List_t*)$pCurListItem) == $pHeadListItem
+				loop_break
+			end
+		end
+	end
+end
+
+define dump_all_list
+
+	set $i=(sizeof(pxReadyTasksLists)/sizeof(pxReadyTasksLists[0]))-1
+
+	while $i >= 0
+
+		printf "\n---- ReadyTasksLists Prior %d \n", $i
+		dump_list &pxReadyTasksLists[$i]
+
+		set $i-=1
+	end
+
+	printf "\n---- DelayedTaskList1 \n"
+	dump_list &xDelayedTaskList1
+
+	printf "\n---- DelayedTaskList2 \n"
+	dump_list &xDelayedTaskList2
+
+	pxOverflowDelayedTaskList
+
+	# Pending
+	printf "\n---- PendingReadyList \n"
+	dump_list &xPendingReadyList
+
+	# Suspended
+	printf "\n---- SuspendedTaskList \n"
+	dump_list &xSuspendedTaskList
+
+
+	printf "\n---- OverflowDelayedTaskList \n"
+	dump_list pxOverflowDelayedTaskList
+
+end
+
 ```
