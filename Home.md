@@ -129,7 +129,7 @@ killall qemu-system-arm
     ```
 
 + [FreeRTOS事件組之事件組等待位（xEventGroupWaitBits）](https://blog.csdn.net/wojiaodaier/article/details/71712094)
-
++ [FreeRTOS源碼探析之——事件標誌組(Even Group)](https://zhuanlan.zhihu.com/p/320664678)
 
 # u-boot
 + [U-Boot啟動過程--詳細版的完全分析](https://www.itdaan.com/tw/96a200ddc9f6c329b27db6ff0f3d9ef9)
