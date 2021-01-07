@@ -418,7 +418,7 @@ $ make
 + [the Guide of Insider To The STM32 ARM®Based Microcontroller (PDF)](http://www.emcu.it/InsideCORTEX-1221142709.pdf)
 + 系統記憶體優化工具
     - [WiseMemoryOptimizerr](http://blog.just-cool.net/wise-memory-optimizer/)
-
++ [alios](https://code.aliyun.com/MXCHIP_FAE/feiyan_sdk_for_alios/tree/d17fe8ac36c9cbe33ccb44e661c8db4ece732b30/platform/mcu)
 
 ## bash  
 + [Bash中陣列的操作教程](https://www.itread01.com/article/1482722741.html)
