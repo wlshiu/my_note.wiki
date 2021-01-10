@@ -136,6 +136,7 @@ killall qemu-system-arm
 + [ARM存儲：存儲保護單元MPU](https://blog.csdn.net/u010961173/article/details/102380900)
 + [講講Cortex-M內核的MPU內存保護單元](https://strongerhuang.blog.csdn.net/article/details/99827102)
 + [深入理解MPU](https://blog.csdn.net/qq_20334947/article/details/86603530)
++ [MPU (Memory Protection Unit)](http://wiki.csie.ncku.edu.tw/embedded/f9-kernel#mpu-memory-protection-unit)
 
 # u-boot
 + [U-Boot啟動過程--詳細版的完全分析](https://www.itdaan.com/tw/96a200ddc9f6c329b27db6ff0f3d9ef9)
