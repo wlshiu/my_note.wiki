@@ -566,6 +566,8 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
 + [Espressif ESP32-DevKitC 和 ESP-WROVER-KIT 入門](https://docs.aws.amazon.com/zh_tw/freertos/latest/userguide/getting_started_espressif.html)
 + [Building an AWS IoT Core device using AWS Serverless and an ESP32](https://aws.amazon.com/tw/blogs/compute/building-an-aws-iot-core-device-using-aws-serverless-and-an-esp32/)
 + [esp-aws-iot](https://github.com/espressif/esp-aws-iot)
++ [如何為工業 IoT 應用選擇並使用合適的 ESP32 Wi-Fi／藍牙模組](https://www.digikey.tw/zh/articles/how-to-select-and-use-the-right-esp32-wi-fi-bluetooth-module)
+
 
 # SVN
 + [SVN 基本指令教學](https://blog.longwin.com.tw/2007/07/svn_tutorial_2007/)
