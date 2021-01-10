@@ -563,6 +563,8 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
 # ESP
 + [通過樂鑫原生 SDK-ESP IDF 連接 AWS IoT 平台](https://aws.amazon.com/cn/blogs/china/sdk-esp-idf-aws-iot-connection/)
 + [ESP-IDF 編程指南](https://docs.espressif.com/projects/esp-idf/zh_CN/latest/esp32/index.html)
++ [Espressif ESP32-DevKitC 和 ESP-WROVER-KIT 入門](https://docs.aws.amazon.com/zh_tw/freertos/latest/userguide/getting_started_espressif.html)
++ [Building an AWS IoT Core device using AWS Serverless and an ESP32](https://aws.amazon.com/tw/blogs/compute/building-an-aws-iot-core-device-using-aws-serverless-and-an-esp32/)
 
 
 # SVN
