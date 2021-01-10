@@ -132,6 +132,10 @@ killall qemu-system-arm
 + [FreeRTOS源碼探析之——事件標誌組(Even Group)](https://zhuanlan.zhihu.com/p/320664678)
 + [freertos之task淺析](https://www.itread01.com/content/1546076942.html)
 
+# MPU
++ [ARM存儲：存儲保護單元MPU](https://blog.csdn.net/u010961173/article/details/102380900)
++ [講講Cortex-M內核的MPU內存保護單元](https://strongerhuang.blog.csdn.net/article/details/99827102)
++ [深入理解MPU](https://blog.csdn.net/qq_20334947/article/details/86603530)
 
 # u-boot
 + [U-Boot啟動過程--詳細版的完全分析](https://www.itdaan.com/tw/96a200ddc9f6c329b27db6ff0f3d9ef9)
