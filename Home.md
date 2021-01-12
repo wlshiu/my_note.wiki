@@ -573,6 +573,9 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
 + [esp-aws-iot](https://github.com/espressif/esp-aws-iot)
 + [如何為工業 IoT 應用選擇並使用合適的 ESP32 Wi-Fi／藍牙模組](https://www.digikey.tw/zh/articles/how-to-select-and-use-the-right-esp32-wi-fi-bluetooth-module)
 
+# minicom
++ [ubuntu 下串列埠除錯工具 minicom安裝與配置](https://www.itread01.com/content/1550431117.html)
++ [如何優雅地使用minicom](https://www.itread01.com/content/1539522131.html)
 
 # SVN
 + [SVN 基本指令教學](https://blog.longwin.com.tw/2007/07/svn_tutorial_2007/)
