@@ -572,6 +572,10 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
 + [Building an AWS IoT Core device using AWS Serverless and an ESP32](https://aws.amazon.com/tw/blogs/compute/building-an-aws-iot-core-device-using-aws-serverless-and-an-esp32/)
 + [esp-aws-iot](https://github.com/espressif/esp-aws-iot)
 + [如何為工業 IoT 應用選擇並使用合適的 ESP32 Wi-Fi／藍牙模組](https://www.digikey.tw/zh/articles/how-to-select-and-use-the-right-esp32-wi-fi-bluetooth-module)
++ [MicroPython on ESP32 學習筆記 (一) : 燒錄韌體](http://yhhuang1966.blogspot.com/2019/06/esp32-micropython.html)
+
+
+
 
 # minicom
 + [ubuntu 下串列埠除錯工具 minicom安裝與配置](https://www.itread01.com/content/1550431117.html)
