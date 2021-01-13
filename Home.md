@@ -573,7 +573,11 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
 + [esp-aws-iot](https://github.com/espressif/esp-aws-iot)
 + [如何為工業 IoT 應用選擇並使用合適的 ESP32 Wi-Fi／藍牙模組](https://www.digikey.tw/zh/articles/how-to-select-and-use-the-right-esp32-wi-fi-bluetooth-module)
 + [MicroPython on ESP32 學習筆記 (一) : 燒錄韌體](http://yhhuang1966.blogspot.com/2019/06/esp32-micropython.html)
-
++ [樂鑫音頻開發板](https://www.espressif.com/zh-hans/products/devkits/esp-audio-devkits)
+    - ESP32-LyraT-Mini 是基於 ESP32-WROVER-E 模組的輕量級音頻開發板，支持語音喚醒和前端語音處理功能，如回聲消除 (AEC)、音頻自動增益 (AGC) 和降噪 (NS)。
++ [ESP32 開發筆記（三）ESP32 連接 AWS IOT](https://blog.csdn.net/qq_27114397/article/details/79042659)
++ [啟明雲端esp32開發板直連亞馬遜AWS IOT平台實例控制燈泡演示](https://blog.csdn.net/ami82/article/details/107605571)
++ [亞馬遜雲物聯網AWS IoT初體驗](https://blog.csdn.net/jo_joe/article/details/77975319)
 
 
 
