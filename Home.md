@@ -584,6 +584,8 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
     - [更多的樂鑫產品獲得了亞馬遜 FreeRTOS 接入資格](https://www.espressif.com/zh-hans/news/aFreeRTOS_qualified_ESP)
     - [ESP32-Azure IoT 套件獲微軟即插即用程序認證](https://www.espressif.com/zh-hans/news/Microsoft_Plug-and-Play_with_ESP32-Azure_IoT_Kit)
     - [Google Cloud SDK 合作](https://cloud.google.com/blog/products/iot-devices/introducing-cloud-iot-device-sdk-a-new-way-for-embedded-iot-devices-to-connect-to-google-cloud-iot-core)
+    - [樂鑫 ESP32-C3 功能介紹](https://www.espressif.com/zh-hans/news/ESP32_C3)
+    - [樂鑫新芯片 ESP32-S2 正式發佈！](https://www.espressif.com/zh-hans/news/espressif-announces-%E2%80%A8esp32-s2-secure-wi-fi-mcu?position=1&list=Bl-gsIGg9zhUFxeio8j_Ge9QEmP_4oLUyneUGS2f72Q)
 
 
 
