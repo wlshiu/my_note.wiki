@@ -587,6 +587,7 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
     - [樂鑫 ESP32-C3 功能介紹](https://www.espressif.com/zh-hans/news/ESP32_C3)
     - [樂鑫新芯片 ESP32-S2 正式發佈！](https://www.espressif.com/zh-hans/news/espressif-announces-%E2%80%A8esp32-s2-secure-wi-fi-mcu?position=1&list=Bl-gsIGg9zhUFxeio8j_Ge9QEmP_4oLUyneUGS2f72Q)
 
++ [ESP32物聯網開發框架ESP-IDF版本推薦](https://libooogo.gitbook.io/esplane/esp32-kai-fa-bi-ji/esp32-wu-lian-wang-kai-fa-kuang-jia-espidf-ban-ben-tui-jian)
 
 
 
