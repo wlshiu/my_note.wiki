@@ -566,6 +566,7 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
 + [RTK Ameba](https://www.amebaiot.com/zh/news/)
 
 # ESP
++ [ESP32系列芯片](https://www.espressif.com/sites/default/files/documentation/esp32_datasheet_cn.pdf)
 + [通過樂鑫原生 SDK-ESP IDF 連接 AWS IoT 平台](https://aws.amazon.com/cn/blogs/china/sdk-esp-idf-aws-iot-connection/)
 + [ESP-IDF 編程指南](https://docs.espressif.com/projects/esp-idf/zh_CN/latest/esp32/index.html)
 + [Espressif ESP32-DevKitC 和 ESP-WROVER-KIT 入門](https://docs.aws.amazon.com/zh_tw/freertos/latest/userguide/getting_started_espressif.html)
