@@ -198,6 +198,9 @@ killall qemu-system-arm
 + [Linux Kernel BUG_ON 傾印訊息分析及案例分享](https://blog.jaycetyle.com/2019/12/linux-bug-on-case-study/)
 + [移植 Linux Kernel 造成無法開機之解決方案以及除錯工具](https://szlin.me/2017/05/17/unable-to-boot-with-linux-kernel/)
 
+## Core dump
++ [gdb調試coredump(使用篇)](https://kknews.cc/digital/3b5p638.html)
+
 ## device driver
 + [Linux下的 DebugFs (基礎)](https://cuteparrot.pixnet.net/blog/post/206885452-linux%E4%B8%8B%E7%9A%84-debugfs-%28%E5%9F%BA%E7%A4%8E%29)
 + [Linux驅動調試中的Debugfs的使用簡介](https://www.twblogs.net/a/5c08b26cbd9eee6fb212d2e7)
