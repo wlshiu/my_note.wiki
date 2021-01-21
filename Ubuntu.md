@@ -36,3 +36,10 @@ $ curl -L https://debian.datastax.com/debian/repo_key | sudo apt-key add
 $ sudo vi /etc/resolv.conf
     nameserver 8.8.8.8
 ```
+
+
+# Net
+
++ [Linux Mint (Ubuntu)無法上網的解決方法](http://ahhafree.blogspot.com/2013/08/linux-mint-ubuntu.html)
++ [解決Ubuntu 14.04的enable wifi問題(ASUS F552CL)](http://sparkandshine.net/ubuntu-enable-wifi-problem-solving-14-04-asus-f552cl/)
++ [在Ubuntu 14.04.2上之後，Wifi停止工作](https://qastack.cn/ubuntu/596797/wifi-stop-working-after-while-on-ubuntu-14-04-2)
