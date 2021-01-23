@@ -604,6 +604,11 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
 + [ESP32物聯網開發框架ESP-IDF版本推薦](https://libooogo.gitbook.io/esplane/esp32-kai-fa-bi-ji/esp32-wu-lian-wang-kai-fa-kuang-jia-espidf-ban-ben-tui-jian)
 
 
+# OpenOCD
+
++ [Ubuntu下配置OpenOCD+FT2232](https://www.linuxidc.com/Linux/2015-08/121321.htm)
++ [Ubuntu下設定OpenOCD+FT2232](https://www.it145.com/9/9502.html)
+
 
 # minicom
 + [ubuntu 下串列埠除錯工具 minicom安裝與配置](https://www.itread01.com/content/1550431117.html)
