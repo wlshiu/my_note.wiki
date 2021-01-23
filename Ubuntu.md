@@ -20,6 +20,19 @@
     $ dpkg -x xxx.deb <target dir>
     ```
 
+## Command
+
++ `ln [-hs] <source file/dir> <target source/dir>`
+
+    - `-s` Synbolic Link
+        > 原檔案或目錄被砍掉時, 這個 link 就會失效
+
+        ```
+        # 在 $HOME建立一個連結, 連到 var/www/wpmu
+        $ ln -s /var/www/wpmu $HOME/wpmu
+        ```
+    - `-h` hard link
+
 ## ubunut `apt update` fail
 
 ```
