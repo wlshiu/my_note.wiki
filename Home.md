@@ -481,6 +481,7 @@ $ make
 # Andes
 + [把 nds32 送進 Linux mainline 的經驗分享](https://docs.google.com/document/d/1JStjNWGY6NBLGcU5XPB-IugzpK0a2seRXWw-dxZ2iNk/edit#heading=h.fo6qa7qna09w)
 + [NDS32 Programming Guide](https://docsplayer.com/173555221-Microsoft-powerpoint-nds32-programming-guide-244-244-244-345-ppt-254-333-256e-274-322-246-241.html)
++ [BSP v310 Linux版的安裝方法](http://forum.andestech.com/viewtopic.php?f=16&t=214)
 + [uboot/.travis.yml-> nds32](https://lxr.missinglinkelectronics.com/uboot/.travis.yml)
 + [http://osdk.andestech.com/pre-release.html](http://osdk.andestech.com/pre-release.html)
 + [5_AndeStarArchitecture](https://www.google.com/search?client=firefox-b-d&q=5_AndeStarArchitecture)
