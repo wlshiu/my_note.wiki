@@ -482,6 +482,7 @@ $ make
 + [把 nds32 送進 Linux mainline 的經驗分享](https://docs.google.com/document/d/1JStjNWGY6NBLGcU5XPB-IugzpK0a2seRXWw-dxZ2iNk/edit#heading=h.fo6qa7qna09w)
 + [NDS32 Programming Guide](https://docsplayer.com/173555221-Microsoft-powerpoint-nds32-programming-guide-244-244-244-345-ppt-254-333-256e-274-322-246-241.html)
 + [BSP v310 Linux版的安裝方法](http://forum.andestech.com/viewtopic.php?f=16&t=214)
++ [BSP v3.2.1 silent mode](http://forum.andestech.com/viewtopic.php?f=16&t=945)
 + [uboot/.travis.yml-> nds32](https://lxr.missinglinkelectronics.com/uboot/.travis.yml)
 + [http://osdk.andestech.com/pre-release.html](http://osdk.andestech.com/pre-release.html)
 + [5_AndeStarArchitecture](https://www.google.com/search?client=firefox-b-d&q=5_AndeStarArchitecture)
@@ -491,6 +492,11 @@ $ make
     - [Building Linux Kernel(Ramdisk) for BSPv2.1.0](http://science-boy-not-difficult.blogspot.com/2019/03/building-linux-kernelramdisk-for-bspv210.html)
     - [AndeSight IDE與AndeShape AICE-MCU Debug tools連線測試](http://science-boy-not-difficult.blogspot.com/2019/03/andesight-ideandeshape-aice-mcu-debug.html)
 + [AndesCore N8 SoC週邊晶片驅動程式開發產學合作報告書](http://ir.lib.ksu.edu.tw/bitstream/987654321/24762/2/104-%E5%91%A8%E5%BF%97%E5%AD%B8-AndesCore+N8+SoC%E9%80%B1%E9%82%8A%E6%99%B6%E7%89%87%E9%A9%85%E5%8B%95%E7%A8%8B%E5%BC%8F%E9%96%8B%E7%99%BC.pdf)
++ [nds32 open source repo](https://github.com/nds32)
+
+
+
+
 
 # state machine
 ```c
