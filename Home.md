@@ -486,6 +486,9 @@ $ make
 + [5_AndeStarArchitecture](https://www.google.com/search?client=firefox-b-d&q=5_AndeStarArchitecture)
 + [ILM DLM的example code (N8)](http://forum.andestech.com/viewtopic.php?f=23&t=210)
 + [科技難.不難 - Andes](http://science-boy-not-difficult.blogspot.com/search/label/Andes)
+    - [AndeSight v1.4 for Linux安裝](http://science-boy-not-difficult.blogspot.com/2019/03/andesight-v14-for-linux.html)
+    - [Building Linux Kernel(Ramdisk) for BSPv2.1.0](http://science-boy-not-difficult.blogspot.com/2019/03/building-linux-kernelramdisk-for-bspv210.html)
+    - [AndeSight IDE與AndeShape AICE-MCU Debug tools連線測試](http://science-boy-not-difficult.blogspot.com/2019/03/andesight-ideandeshape-aice-mcu-debug.html)
 + [AndesCore N8 SoC週邊晶片驅動程式開發產學合作報告書](http://ir.lib.ksu.edu.tw/bitstream/987654321/24762/2/104-%E5%91%A8%E5%BF%97%E5%AD%B8-AndesCore+N8+SoC%E9%80%B1%E9%82%8A%E6%99%B6%E7%89%87%E9%A9%85%E5%8B%95%E7%A8%8B%E5%BC%8F%E9%96%8B%E7%99%BC.pdf)
 
 # state machine
