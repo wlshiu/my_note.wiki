@@ -544,7 +544,7 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
     - [bindable commands (keypad)](http://web.mit.edu/gnu/doc/html/features_7.html#SEC51)
 
 + [How To Install Java with Apt on Ubuntu 18.04](https://www.digitalocean.com/community/tutorials/how-to-install-java-with-apt-on-ubuntu-18-04)
-
++ [在 linux 和 iOS 上抓 memory leak 和 heap profiling 心得](http://fcamel-life.blogspot.com/2013/04/linux-ios-memory-leak-heap-profiling.html)
 + tmux
     - [Linux tmux 終端機管理工具使用教學](https://blog.gtwang.org/linux/linux-tmux-terminal-multiplexer-tutorial/)
     - [進化版 screen - tmux](https://josephj.com/entry.php?id=373)
