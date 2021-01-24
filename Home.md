@@ -544,7 +544,6 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
     - [bindable commands (keypad)](http://web.mit.edu/gnu/doc/html/features_7.html#SEC51)
 
 + [How To Install Java with Apt on Ubuntu 18.04](https://www.digitalocean.com/community/tutorials/how-to-install-java-with-apt-on-ubuntu-18-04)
-+ [在 linux 和 iOS 上抓 memory leak 和 heap profiling 心得](http://fcamel-life.blogspot.com/2013/04/linux-ios-memory-leak-heap-profiling.html)
 + tmux
     - [Linux tmux 終端機管理工具使用教學](https://blog.gtwang.org/linux/linux-tmux-terminal-multiplexer-tutorial/)
     - [進化版 screen - tmux](https://josephj.com/entry.php?id=373)
@@ -574,6 +573,12 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
     - [Calling Convention](http://redbug0314.blogspot.com/2007/06/calling-convention.html)
 
 + [值得推薦的C/C++框架和函式庫/函數庫 列表](http://jashliao.eu/wordpress/2019/10/12/%E5%80%BC%E5%BE%97%E6%8E%A8%E8%96%A6%E7%9A%84c-c%E6%A1%86%E6%9E%B6%E5%92%8C%E5%87%BD%E5%BC%8F%E5%BA%AB-%E5%87%BD%E6%95%B8%E5%BA%AB-%E5%88%97%E8%A1%A8/)
+
+## Memory
+
++ [Explore Memory and Resource Leak Detection Tools](https://www.ics.com/blog/explore-memory-and-resource-leak-detection-tools)
++ [在 linux 和 iOS 上抓 memory leak 和 heap profiling 心得](http://fcamel-life.blogspot.com/2013/04/linux-ios-memory-leak-heap-profiling.html)
+
 
 # RTK
 + [RTK Ameba](https://www.amebaiot.com/zh/news/)
