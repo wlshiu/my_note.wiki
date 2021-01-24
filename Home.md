@@ -581,7 +581,7 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
 + [linux 內存檢測工具 - valgrind，mprotect](https://blog.csdn.net/happylzs2008/article/details/103461421)
 + [Linux C/C++內存越界定位: 利用mprotect使程序在crash在第一現場](https://blog.csdn.net/sunweiliang/article/details/81005341)
 + [linux c之使用mprotect檢測內存訪問](https://blog.csdn.net/earbao/article/details/51536304)
-
++ [AddressSanitizer](https://github.com/google/sanitizers/wiki/AddressSanitizer)
 
 # RTK
 + [RTK Ameba](https://www.amebaiot.com/zh/news/)
