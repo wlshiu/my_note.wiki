@@ -578,6 +578,9 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
 
 + [Explore Memory and Resource Leak Detection Tools](https://www.ics.com/blog/explore-memory-and-resource-leak-detection-tools)
 + [在 linux 和 iOS 上抓 memory leak 和 heap profiling 心得](http://fcamel-life.blogspot.com/2013/04/linux-ios-memory-leak-heap-profiling.html)
++ [linux 內存檢測工具 - valgrind，mprotect](https://blog.csdn.net/happylzs2008/article/details/103461421)
++ [Linux C/C++內存越界定位: 利用mprotect使程序在crash在第一現場](https://blog.csdn.net/sunweiliang/article/details/81005341)
++ [linux c之使用mprotect檢測內存訪問](https://blog.csdn.net/earbao/article/details/51536304)
 
 
 # RTK
