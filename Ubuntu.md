@@ -50,6 +50,11 @@ $ sudo vi /etc/resolv.conf
     nameserver 8.8.8.8
 ```
 
+# `java.lang.IllegalArgumentException: Malformed \uxxxx encoding`
+昨天項目中遇到一個
+java.lang.IllegalArgumentException: Malformed \uxxxx encoding.
+這樣的一個異常, debug了一下發現是讀取properties裡面的配置文件路徑的時候發生的.
+網上找了一些解決方案, 只要把路徑中的 `\` 改為 `/` 就行了, 或者改為 `\\` 也行
 
 # Net
 
