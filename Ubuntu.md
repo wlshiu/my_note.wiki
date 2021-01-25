@@ -20,6 +20,14 @@
     $ dpkg -x xxx.deb <target dir>
     ```
 
+# 手動掛載 disk
+
+```
+$ ls /dev/sd*
+$ sudo mount /dev/sdb1 /data/
+$ sudo chown <username>:<groupname> /data
+```
+
 ## Command
 
 + `ln [-hs] <source file/dir> <target source/dir>`
@@ -50,7 +58,10 @@ $ sudo vi /etc/resolv.conf
     nameserver 8.8.8.8
 ```
 
-# `java.lang.IllegalArgumentException: Malformed \uxxxx encoding`
+# JAVA
+
++ `java.lang.IllegalArgumentException: Malformed \uxxxx encoding`
+
 昨天項目中遇到一個
 java.lang.IllegalArgumentException: Malformed \uxxxx encoding.
 這樣的一個異常, debug了一下發現是讀取properties裡面的配置文件路徑的時候發生的.
