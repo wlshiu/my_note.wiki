@@ -22,6 +22,22 @@
 
 # 手動掛載 disk
 
++ 格式化 disk
+
+```
+# 一般名為:Disk /dev/sdb
+$ sudo fdisk -l
+$ sudo fdisk /dev/sdb
+    command (m for help):m
+    command (m for help):n      # new a partition
+    Partition number(1-4):1     # select the target partition
+    ...
+    command (m for help):w      # write and exit
+$ sudo mkfs.ext4 /dev/sdb1      # file system format
+```
+
++ 掛載
+
 ```
 $ ls /dev/sd*
 $ sudo mount /dev/sdb1 /data/
