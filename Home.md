@@ -614,6 +614,12 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
 + [ESP32物聯網開發框架ESP-IDF版本推薦](https://libooogo.gitbook.io/esplane/esp32-kai-fa-bi-ji/esp32-wu-lian-wang-kai-fa-kuang-jia-espidf-ban-ben-tui-jian)
 + [ESP32 and AWS IoT Tutorial](https://blog.agilevision.io/esp32-and-aws-iot-tutorial)
 
+
+
+# AWS IoT
++ [什麼是 AWS IoT？](https://docs.aws.amazon.com/zh_cn/iot/latest/developerguide/what-is-aws-iot.html)
+
+
 # OpenOCD
 
 + [Ubuntu下配置OpenOCD+FT2232](https://www.linuxidc.com/Linux/2015-08/121321.htm)
