@@ -637,6 +637,7 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
 + [AWS 帳戶和存取金鑰](https://docs.aws.amazon.com/zh_tw/powershell/latest/userguide/pstools-appendix-sign-up.html)
 + [Amazon Cloud Service 30 days challenge](https://ithelp.ithome.com.tw/users/20083507/ironman/1366)
 + [AWS 使用iot連接設備](https://blog.csdn.net/m0_38129431/article/details/93198377)
++ [AWS物聯網解決方案之：如何將設備安全地接入AWS IoT](https://blog.csdn.net/SinnetCloud/article/details/102968429)
 
 # OpenOCD
 
