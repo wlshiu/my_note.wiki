@@ -590,18 +590,13 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
 
 # ESP
 + [ESP32系列芯片](https://www.espressif.com/sites/default/files/documentation/esp32_datasheet_cn.pdf)
-+ [通過樂鑫原生 SDK-ESP IDF 連接 AWS IoT 平台](https://aws.amazon.com/cn/blogs/china/sdk-esp-idf-aws-iot-connection/)
 + [ESP-IDF 編程指南](https://docs.espressif.com/projects/esp-idf/zh_CN/latest/esp32/index.html)
 + [Espressif ESP32-DevKitC 和 ESP-WROVER-KIT 入門](https://docs.aws.amazon.com/zh_tw/freertos/latest/userguide/getting_started_espressif.html)
-+ [Building an AWS IoT Core device using AWS Serverless and an ESP32](https://aws.amazon.com/tw/blogs/compute/building-an-aws-iot-core-device-using-aws-serverless-and-an-esp32/)
 + [esp-aws-iot](https://github.com/espressif/esp-aws-iot)
 + [如何為工業 IoT 應用選擇並使用合適的 ESP32 Wi-Fi／藍牙模組](https://www.digikey.tw/zh/articles/how-to-select-and-use-the-right-esp32-wi-fi-bluetooth-module)
 + [MicroPython on ESP32 學習筆記 (一) : 燒錄韌體](http://yhhuang1966.blogspot.com/2019/06/esp32-micropython.html)
 + [樂鑫音頻開發板](https://www.espressif.com/zh-hans/products/devkits/esp-audio-devkits)
     - ESP32-LyraT-Mini 是基於 ESP32-WROVER-E 模組的輕量級音頻開發板，支持語音喚醒和前端語音處理功能，如回聲消除 (AEC)、音頻自動增益 (AGC) 和降噪 (NS)。
-+ [ESP32 開發筆記（三）ESP32 連接 AWS IOT](https://blog.csdn.net/qq_27114397/article/details/79042659)
-+ [啟明雲端esp32開發板直連亞馬遜AWS IOT平台實例控制燈泡演示](https://blog.csdn.net/ami82/article/details/107605571)
-+ [亞馬遜雲物聯網AWS IoT初體驗](https://blog.csdn.net/jo_joe/article/details/77975319)
 + [設備連接 ESP RainMaker](https://rainmaker.espressif.com)
 + [Espressif 里程碑](https://www.espressif.com/zh-hans/company/about-us/milestones)
     - [騰訊雲 IoT 聯合樂鑫科技推出一鍵入雲模組，以端到端服務加速產業智能化](https://www.espressif.com/zh-hans/news/tencent-iot-and-espressif)
@@ -612,18 +607,26 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
     - [樂鑫新芯片 ESP32-S2 正式發佈！](https://www.espressif.com/zh-hans/news/espressif-announces-%E2%80%A8esp32-s2-secure-wi-fi-mcu?position=1&list=Bl-gsIGg9zhUFxeio8j_Ge9QEmP_4oLUyneUGS2f72Q)
 
 + [ESP32物聯網開發框架ESP-IDF版本推薦](https://libooogo.gitbook.io/esplane/esp32-kai-fa-bi-ji/esp32-wu-lian-wang-kai-fa-kuang-jia-espidf-ban-ben-tui-jian)
-+ [ESP32 and AWS IoT Tutorial](https://blog.agilevision.io/esp32-and-aws-iot-tutorial)
+
 
 
 
 # AWS IoT
 + [什麼是 AWS IoT？](https://docs.aws.amazon.com/zh_cn/iot/latest/developerguide/what-is-aws-iot.html)
++ [ESP32 and AWS IoT Tutorial](https://blog.agilevision.io/esp32-and-aws-iot-tutorial)
++ [ESP32 開發筆記（三）ESP32 連接 AWS IOT](https://blog.csdn.net/qq_27114397/article/details/79042659)
++ [啟明雲端esp32開發板直連亞馬遜AWS IOT平台實例控制燈泡演示](https://blog.csdn.net/ami82/article/details/107605571)
++ [亞馬遜雲物聯網AWS IoT初體驗](https://blog.csdn.net/jo_joe/article/details/77975319)
++ [Building an AWS IoT Core device using AWS Serverless and an ESP32](https://aws.amazon.com/tw/blogs/compute/building-an-aws-iot-core-device-using-aws-serverless-and-an-esp32/)
 
 
 # OpenOCD
 
 + [Ubuntu下配置OpenOCD+FT2232](https://www.linuxidc.com/Linux/2015-08/121321.htm)
 + [Ubuntu下設定OpenOCD+FT2232](https://www.it145.com/9/9502.html)
++ [通過樂鑫原生 SDK-ESP IDF 連接 AWS IoT 平台](https://aws.amazon.com/cn/blogs/china/sdk-esp-idf-aws-iot-connection/)
+
+
 
 
 # minicom
