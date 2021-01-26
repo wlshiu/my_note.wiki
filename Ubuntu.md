@@ -74,6 +74,52 @@ $ sudo vi /etc/resolv.conf
     nameserver 8.8.8.8
 ```
 
+
+# ssh 登入
+
++ generate ssh key
+
+    ```
+    $ ssh-keygen
+        Your identification has been saved in /home/username/.ssh/id_rsa_ubuntu.
+        Your public key has been saved in /home/username/.ssh/id_rsa_ubuntu.pub.
+        The key fingerprint is:
+        SHA256:nNnQckFbuegUs4WD3y+7YqwCaDhfUlX2J17jxF7X3FU xenby@demo.com
+        The key's randomart image is:
+        +---[RSA 2048]----+
+        |       .o++ ..  E|
+        |      .  *o+.  ..|
+        |     .  = *+ o ..|
+        |    .  . Ooo+ * +|
+        | . o    Soo..B o.|
+        |o + o     . ..o  |
+        | + o .   .  . .  |
+        |  .   .   +  o   |
+        |       ..o .o.   |
+        +----[SHA256]-----+
+    $ ls ~/.ssh
+        id_rsa  id_rsa.pub
+    ```
+
++ 免密碼登入
+
+    - local side
+
+        ```
+        $ cp ~/.ssh id_rsa.pub ~/authorized_keys
+        ```
+
+    - remote side
+        > put `authorized_keys` of local to remote
+
+        ```
+        $ cd ~/.ssh
+        $ ls
+            authorized_keys  id_rsa  id_rsa.pub
+        ```
+
+
+
 # JAVA
 
 + `java.lang.IllegalArgumentException: Malformed \uxxxx encoding`
