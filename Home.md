@@ -613,8 +613,14 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
 
 
 
+# IoT
++ [百度物接入IoT Hub](https://www.cnblogs.com/ibrahim/p/baidu-iot-hub.html)
++ [亞馬遜AWS IoT](https://www.cnblogs.com/ibrahim/p/amazon-aws-iot.html)
++ [微軟Azure IoT](https://www.cnblogs.com/ibrahim/p/microsoft-azure-iot.html)
 
-# AWS IoT
+
+
+## AWS IoT
 + [AWS IoT平台及架構入門(video)](https://www.youtube.com/watch?v=I8HvkeEDZhc)
 + [IoT 與cloud的愛恨情仇](https://ithelp.ithome.com.tw/users/20119886/ironman/2218)
 + [AWS新手的30天之旅 - 2. 註冊AWS帳號](https://ithelp.ithome.com.tw/articles/10235631?sc=iThelpR)
@@ -630,8 +636,6 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
 + [ESP32連接亞馬遜你不得不知道的坑](https://blog.csdn.net/ami82/article/details/108470908)
 + [AWS 帳戶和存取金鑰](https://docs.aws.amazon.com/zh_tw/powershell/latest/userguide/pstools-appendix-sign-up.html)
 + [Amazon Cloud Service 30 days challenge](https://ithelp.ithome.com.tw/users/20083507/ironman/1366)
-
-
 
 
 # OpenOCD
