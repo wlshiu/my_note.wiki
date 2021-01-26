@@ -624,6 +624,8 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
 + [Espressif ESP32-WROOM-32SE 入門](https://docs.aws.amazon.com/zh_tw/freertos/latest/userguide/getting_started_esp32wroom-32se.html)
 + [Espressif ESP32-DevKitC 和 ESP-WROVER-KIT 入門](https://docs.aws.amazon.com/zh_tw/freertos/latest/userguide/getting_started_espressif.html)
 + [ESP32連接亞馬遜你不得不知道的坑](https://blog.csdn.net/ami82/article/details/108470908)
++ [AWS 帳戶和存取金鑰](https://docs.aws.amazon.com/zh_tw/powershell/latest/userguide/pstools-appendix-sign-up.html)
+
 
 
 
