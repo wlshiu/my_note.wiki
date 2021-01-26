@@ -612,6 +612,7 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
 
 
 # AWS IoT
++ [AWS新手的30天之旅 - 2. 註冊AWS帳號](https://ithelp.ithome.com.tw/articles/10235631?sc=iThelpR)
 + [什麼是 AWS IoT？](https://docs.aws.amazon.com/zh_cn/iot/latest/developerguide/what-is-aws-iot.html)
 + [ESP32 and AWS IoT Tutorial](https://blog.agilevision.io/esp32-and-aws-iot-tutorial)
 + [ESP32 開發筆記（三）ESP32 連接 AWS IOT](https://blog.csdn.net/qq_27114397/article/details/79042659)
