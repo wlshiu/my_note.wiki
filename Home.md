@@ -636,7 +636,7 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
 + [ESP32連接亞馬遜你不得不知道的坑](https://blog.csdn.net/ami82/article/details/108470908)
 + [AWS 帳戶和存取金鑰](https://docs.aws.amazon.com/zh_tw/powershell/latest/userguide/pstools-appendix-sign-up.html)
 + [Amazon Cloud Service 30 days challenge](https://ithelp.ithome.com.tw/users/20083507/ironman/1366)
-
++ [AWS 使用iot連接設備](https://blog.csdn.net/m0_38129431/article/details/93198377)
 
 # OpenOCD
 
