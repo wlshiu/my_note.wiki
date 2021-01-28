@@ -639,8 +639,8 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
 + [AWS 使用iot連接設備](https://blog.csdn.net/m0_38129431/article/details/93198377)
 + [AWS物聯網解決方案之：如何將設備安全地接入AWS IoT](https://blog.csdn.net/SinnetCloud/article/details/102968429)
 + [ESP-AT 應用: AT+MQTT 對接亞馬遜雲](https://blog.csdn.net/espressif/article/details/101714951)
-
-
++ [AWS-FreeRTOS 入門](https://aws.amazon.com/tw/freertos/getting-started/)
++ [啟明雲端esp32開發板直連亞馬遜AWS IOT平台實例控制燈泡演示](https://blog.csdn.net/ami82/article/details/107605571)
 
 # OpenOCD
 
