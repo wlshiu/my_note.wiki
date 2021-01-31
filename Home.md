@@ -645,6 +645,8 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
 + [*ESP8266 連接AWS IoT（一）](https://blog.csdn.net/a1009563517/article/details/98958336)
 + [*ESP-IDF 下配置連接 AWS](https://blog.csdn.net/ustccw/article/details/82733182)
 + [AWS- 建立 AWS IoT Core 教學](https://oranwind.org/-aws-windows-chuan-song-dang-an-dao-aws-ec2-jiao-xue-4/)
++ [Use Dragino device with Amazon AWS-IOT](https://wiki.dragino.com/index.php?title=Use_Dragino_device_with_Amazon_AWS-IOT)
+
 
 # OpenOCD
 
