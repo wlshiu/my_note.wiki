@@ -641,6 +641,8 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
 + [ESP-AT 應用: AT+MQTT 對接亞馬遜雲](https://blog.csdn.net/espressif/article/details/101714951)
 + [AWS-FreeRTOS 入門](https://aws.amazon.com/tw/freertos/getting-started/)
 + [啟明雲端esp32開發板直連亞馬遜AWS IOT平台實例控制燈泡演示](https://blog.csdn.net/ami82/article/details/107605571)
++ [通過樂鑫原生 SDK-ESP IDF 連接 AWS IoT 平台](https://aws.amazon.com/cn/blogs/china/sdk-esp-idf-aws-iot-connection/)
+
 
 # OpenOCD
 
