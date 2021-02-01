@@ -675,6 +675,9 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
 + [Inline Assembly & Memory Barrier](https://ithelp.ithome.com.tw/articles/10213500)
 + [GCC在C語言中內嵌彙編 asm __volatile__](https://codertw.com/%E7%A8%8B%E5%BC%8F%E8%AA%9E%E8%A8%80/595250/)
 + [Inline Assembly: 在Ｃ語言裡面嵌入assembly](http://tofutu.blogspot.com/2011/09/inline-assembly-assembly.html)
++ [Rsr/Wsr - Special register access](https://www.blackvoxel.com/view.php?node=1598)
+
+
 
 # Python
 + [picotui](https://github.com/pfalcon/picotui)
