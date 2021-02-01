@@ -158,7 +158,7 @@ C99
         ```
 
         ```c
-        extern void *__real_malloc(size_t size); // 真正的 funciton
+        extern void *__real_malloc(size_t size); // 連結到真正的 libc malloc() function 
         void *__wrap_malloc(size_t size)
         {
             fprintf(stdout, "===> malloc %d\n", size);
