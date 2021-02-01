@@ -148,6 +148,9 @@ C99
         ```
 
     - `-Wl,--wrap=[symbol]`
+        > 任何對symbol未定義的引用(undefined reference)會被解析成__wrap_symbol, 而任何對`__real_symbol`未定義的引用會被解析成symbol.
+        即當一個名為 symbol 符號使用 wrap 功能時, 工程中任何用到 symbol 符號的地方實際使用的是 `__wrap_symbol`符號, 
+        任何用到`__real_symbol`的地方實際使用的是真正的 symbol
 
         ```makefile
         # linker 會將 malloc() 替換為 __wrap_malloc()
