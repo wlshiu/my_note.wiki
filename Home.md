@@ -588,6 +588,7 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
 + [TLSF算法分析](https://blog.csdn.net/sunao2002002/article/details/50611838)
     - [TLSF-BSD](https://github.com/jserv/tlsf-bsd)
     - [TLSF算法（一）分配中的位圖計算](https://www.codenong.com/cs106845116/)
+    - [基於μCOS-II的TLSF動態內存分配算法的應用與仿真](http://www.chinaaet.com/article/211814)
 + [Memory Allocation](https://hackmd.io/@jserv/B1SRlfeee?type=view)
 
 
