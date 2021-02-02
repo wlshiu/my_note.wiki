@@ -654,8 +654,8 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
 + [Use Dragino device with Amazon AWS-IOT](https://wiki.dragino.com/index.php?title=Use_Dragino_device_with_Amazon_AWS-IOT)
 + [*ESP32 AWS IOT Arduino](https://blog.csdn.net/wowocpp/article/details/83544117)
 + [*設備 esp32_ESP32 設備運行 FreeRTOS IoT 操作系統](https://blog.csdn.net/weixin_30338049/article/details/112585224)
-
-
++ [How to Get Started with AWS IoT Core Quick Connect(video)](https://www.youtube.com/watch?v=6w9a6y_-T2o&feature=youtu.be)
++ [How can I start publishing messages to AWS IoT Core from my device?(video)](https://www.youtube.com/watch?v=4HZzXi-yDgA&feature=youtu.be)
 
 
 
