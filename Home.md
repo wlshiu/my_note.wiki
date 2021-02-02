@@ -591,7 +591,7 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
     - [基於μCOS-II的TLSF動態內存分配算法的應用與仿真](http://www.chinaaet.com/article/211814)
     - [開源RTOS 內存管理機制分析和改進.pdf](http://www.ecice06.com/CN/article/downloadArticleFile.do?attachType=PDF&id=8841)
 + [Memory Allocation](https://hackmd.io/@jserv/B1SRlfeee?type=view)
-
++ [FreeRTOS內存管理方案的分析與改進.pdf](http://cea.ceaj.org/CN/article/downloadArticleFile.do?attachType=PDF&id=34619)
 
 
 # RTK
