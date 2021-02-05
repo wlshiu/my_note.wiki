@@ -624,7 +624,7 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
 + [亞馬遜AWS IoT](https://www.cnblogs.com/ibrahim/p/amazon-aws-iot.html)
 + [微軟Azure IoT](https://www.cnblogs.com/ibrahim/p/microsoft-azure-iot.html)
 + [MQTT教學（一）：認識MQTT](https://swf.com.tw/?p=1002)
-
++ [Day19 - 物聯網基礎傳輸協議 - MQTT](https://ithelp.ithome.com.tw/articles/10224407)
 
 ## AWS IoT
 + [AWS IoT平台及架構入門(video)](https://www.youtube.com/watch?v=I8HvkeEDZhc)
