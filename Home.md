@@ -623,7 +623,7 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
 + [百度物接入IoT Hub](https://www.cnblogs.com/ibrahim/p/baidu-iot-hub.html)
 + [亞馬遜AWS IoT](https://www.cnblogs.com/ibrahim/p/amazon-aws-iot.html)
 + [微軟Azure IoT](https://www.cnblogs.com/ibrahim/p/microsoft-azure-iot.html)
-
++ [MQTT教學（一）：認識MQTT](https://swf.com.tw/?p=1002)
 
 
 ## AWS IoT
