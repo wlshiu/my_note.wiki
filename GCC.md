@@ -113,12 +113,13 @@ C99
 
 + section
 
-    ```
+    ```c
     int foo_var  __attribute__((section(".xdata"))) = 0;
 
+    // no declare, directly put attribute at function
     __attribute__((section(".xinit"))) int foo_func(void) { return 1111; }
 
-    int foo_func2(void) __attribute__((section(".xinit")));
+    int foo_func2(void) __attribute__((section(".xinit"))); // put attribute at declare
     int foo_func2(void) { return 2222; }
     ```
 
