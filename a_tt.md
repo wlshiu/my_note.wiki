@@ -1,1 +1,1 @@
- 
+ https://www.google.com/search?rlz=1C1OKWM_zh-TWTW929TW930&ei=R0cvYPCNKpG2mAW1wp5Q&q=NDS32ATTR_RESET&oq=NDS32ATTR_RESET&gs_lcp=Cgdnd3Mtd2l6EANQ-OsKWPjrCmDs7wpoAHAAeACAAZEBiAGJApIBAzAuMpgBAKABAqABAaoBB2d3cy13aXrAAQE&sclient=gws-wiz&ved=0ahUKEwiwzZbLlvXuAhURG6YKHTWhBwoQ4dUDCA0&uact=5
