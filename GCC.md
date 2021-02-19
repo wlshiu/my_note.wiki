@@ -111,6 +111,17 @@ C99
 
 # __attribute__
 
++ section
+
+    ```
+    int foo_var  __attribute__((section(".xdata"))) = 0;
+
+    __attribute__((section(".xinit"))) int foo_func(void) { return 1111; }
+
+    int foo_func2(void) __attribute__((section(".xinit")));
+    int foo_func2(void) { return 2222; }
+    ```
+
 + constructor/destructor
     - 在執行 main()前, 先 call 有 __attribute__((constructor))修飾的 function
     - 在結束 main()後, 再 call 有 __attribute__((destructor))修飾的 function
