@@ -92,22 +92,25 @@ _hexdump(unsigned char *data, int cnt)
 ```
 
 ```c
-void
+static void
 dump_mem(
     char                *prefix,
     uint8_t             *pAddr,
     int                 bytes,
     unsigned int        has_out_u32le)
 {
-    if( has_out_u32le ) {
+    if( has_out_u32le )
+    {
         uintptr_t   addr = (uintptr_t)pAddr;
         uint32_t    cnt = (bytes + 0x3) >> 2;
         uint32_t    *pCur = (uint32_t*)pAddr;
 
-        for(int i = 0; i < cnt; i++) {
+        for(int i = 0; i < cnt; i++)
+        {
             if( (i & 0x3) == 2 )
                 printf(" -");
-            else if( !(i & 0x3) ) {
+            else if( !(i & 0x3) )
+            {
                 printf("\n%s%08X |", prefix, addr);
                 addr += 16;
             }
@@ -115,14 +118,19 @@ dump_mem(
             printf(" %08X", pCur[i]);
         }
         printf("\n\n");
-    } else {
+    }
+    else
+    {
+    #if 1
         uintptr_t   addr = (uintptr_t)pAddr;
         uint8_t     *pCur = pAddr;
 
-        for(int i = 0; i < bytes; i++) {
+        for(int i = 0; i < bytes; i++)
+        {
             if( (i & 0xF) == 8 )
                 printf(" -");
-            else if( !(i & 0xF) ) {
+            else if( !(i & 0xF) )
+            {
                 printf("\n%s%08X |", prefix, addr);
                 addr += 16;
             }
@@ -130,7 +138,50 @@ dump_mem(
             printf(" %02X", pCur[i]);
         }
         printf("\n\n");
+    #else
+
+        int         i = 0;
+        size_t      length = bytes;
+        size_t      line_size = 16;
+        uint8_t     *addr = pAddr;
+        uint8_t     *line = addr;
+        uint8_t     c;
+
+        printf("%s%08X | ", prefix, (uintptr_t)addr);
+        while( length-- > 0 )
+        {
+            if( (i & 0xF) == 8 )
+                printf("- ");
+
+            printf("%02X ", *addr++);
+            if( !(++i % line_size) || (length == 0 && i % line_size) )
+            {
+                if( length == 0 )
+                {
+                    while( i++ % line_size )
+                    {
+                        if( (((i-1) % line_size) & 0xF) == 8 )
+                            printf("- ");
+                        printf("__ ");
+                    }
+                }
+
+                printf(" | ");  /* right close */
+                while( line < addr )
+                {
+                    c = *line++;
+                    printf("%c", (c < 33 || c == 255) ? 0x2E : c);
+                }
+
+                printf("\n");
+
+                if( length > 0 )
+                    printf("%s%08X | ", prefix, (uintptr_t)addr);
+            }
+        }
+    #endif // 0
     }
+
     return;
 }
 ```
