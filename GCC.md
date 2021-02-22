@@ -244,3 +244,31 @@ C99
 ```
 #define GET_CALLER_ADDR()     __builtin_return_address(0) // the caller of this function (backtrace frame)
 ```
+
+# link script
+
++ 只想要把某個library的`.o`放入的話
+    > 使用 `*xxx.a:*yyy.o (.bss*)`
+
+    ```
+    .bss_RAM2 : ALIGN(4)
+    {
+        *libmytest.a:*.o (.bss*)
+        *(.bss.$RAM2*)
+        *(.bss.$RamLoc64*)
+       . = ALIGN(4) ;
+    } > RamLoc64
+    ```
+
++ 不想要把特定檔案的section放入
+    > 可以使用 `EXCLUDE_FILE`
+
+    ```
+    /* 想放除了 foo.o、bar.o 外, 所有的 '.bss section' */
+    (*(EXCLUDE_FILE (*foo.o *bar.o) .bss))
+    ```
+
+
+
+
+
