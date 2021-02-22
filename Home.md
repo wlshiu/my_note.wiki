@@ -303,6 +303,12 @@ killall qemu-system-arm
     - [藍牙協議分析(5)_BLE廣播通信相關的技術分析](http://www.wowotech.net/bluetooth/ble_broadcast.html)
     - [藍牙協議分析(7)_BLE連接有關的技術分析](http://www.wowotech.net/bluetooth/ble_connection.html)
 
+## WiFi
++ [Wi-Fi 聯盟正式推出 WPA3 加密與 Wi-Fi Easy Connect](https://www.techbang.com/posts/59334-wi-fi-wireless-devices-will-be-more-secure-and-easy-to-surf-the-internet-wi-fi-alliance-officially-launches-wpa3-encryption-with-wi-fi-easy-connect)
++ [初探WPA3中的Wi-Fi Easy Connect](https://www.anquanke.com/post/id/150324)
+
+
+
 ## NS3
 + [使用vscode開發ns3項目（代碼高亮、自動補全支持）](https://blog.csdn.net/fwhdzh/article/details/106292166)
 
