@@ -715,6 +715,9 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
 # Python
 + [picotui](https://github.com/pfalcon/picotui)
 + [termdiff](http://furius.ca/xxdiff/bin/termdiff)
++ [Ubuntu 18.04將Python3設定為Python預設版本](https://www.it145.com/9/15405.html)
+
+
 
 # Word
 
