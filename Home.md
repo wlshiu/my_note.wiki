@@ -149,6 +149,7 @@ killall qemu-system-arm
     - [RT-Thread Nano 移植原理](https://www.rt-thread.org/document/site/tutorial/nano/nano-port-principle/an0044-nano-port-principle/)
     - [RT-Thread 小記憶體動態管理](https://hackmd.io/@luswdev/rt-thread-mem-small)
     - [RT-Thread 文檔中心](https://www.rt-thread.org/document/site/)
+    - [RT-Thread 嵌入式系統](https://blog.csdn.net/weixin_40973138/category_8831109.html)
 
 # MPU
 + [ARM存儲：存儲保護單元MPU](https://blog.csdn.net/u010961173/article/details/102380900)
