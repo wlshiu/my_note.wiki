@@ -344,6 +344,9 @@ killall qemu-system-arm
 + [BitBake helloWorld](https://blog.csdn.net/liliaq/article/details/82592010)
 + [yocto 编译流程分析](https://blog.csdn.net/shishiqiushia/article/details/45056221)
 + [kconfig-frontends 簡介](http://sunyongfeng.com/201811/programmer/tools/kconfig-frontends)
++ scons
+    - [scons取代makefile編譯C/C++工程](https://www.cntofu.com/book/46/gunmake/sconsqu_dai_makefile_bian_yi_c__c_gong_cheng.md)
+
 
 # GDB
 + [步步學GDB-基本命令簡寫](https://blog.csdn.net/cy_cai/article/details/9449949)
