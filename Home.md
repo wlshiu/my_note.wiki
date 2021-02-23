@@ -189,6 +189,8 @@ killall qemu-system-arm
 
 ![linux performance tool](https://github.com/ribalda/perf-tools/blob/master/images/perf-tools_2016.png)
 
++ [Linux內核發展史 (1)](https://www.cnblogs.com/2020-zhy-jzoj/p/13164986.html)
+
 + kernel ramdisk
 
     ```
