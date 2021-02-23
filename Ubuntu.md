@@ -136,3 +136,58 @@ java.lang.IllegalArgumentException: Malformed \uxxxx encoding.
 + [在Ubuntu 14.04.2上之後，Wifi停止工作](https://qastack.cn/ubuntu/596797/wifi-stop-working-after-while-on-ubuntu-14-04-2)
 + [ubuntu 偵測的到無線網路卻無法連線!](https://www.ubuntu-tw.org/modules/newbb/viewtopic.php?post_id=152612)
 
+# PSCP 介紹
+
+PSCP 是一套使用命令提示列的軟體, 它提供 SCP client 的功能
+
+```
+λ pscp
+PuTTY Secure Copy client
+Release 0.70
+Usage: pscp [options] [user@]host:source target
+       pscp [options] source [source...] [user@]host:target
+       pscp [options] -ls [user@]host:filespec
+Options:
+  -V        print version information and exit
+  -pgpfp    print PGP key fingerprints and exit
+  -p        preserve file attributes
+  -q        quiet, don't show statistics
+  -r        copy directories recursively
+  -v        show verbose messages
+  -load sessname  Load settings from saved session
+  -P port   connect to specified port
+  -l user   connect with specified username
+  -pw passw login with specified password
+  -1 -2     force use of particular SSH protocol version
+  -4 -6     force use of IPv4 or IPv6
+  -C        enable compression
+  -i key    private key file for user authentication
+  -noagent  disable use of Pageant
+  -agent    enable use of Pageant
+  -hostkey aa:bb:cc:...
+            manually specify a host key (may be repeated)
+  -batch    disable all interactive prompts
+  -proxycmd command
+            use 'command' as local proxy
+  -unsafe   allow server-side wildcards (DANGEROUS)
+  -sftp     force use of SFTP protocol
+  -scp      force use of SCP protocol
+  -sshlog file
+  -sshrawlog file
+            log protocol details to a file
+```
+
++ download
+
+    ```
+    # pscp [選項] 使用者名稱@host ip或名稱:要下載檔案的位置 本機存儲的位置
+    $ pscp jeremy@8.8.8.8:/home/user/picture.jpg c:/document/picture.jpg
+    ```
+
++ upload
+
+    ```
+    # pscp 要上傳檔案的位置 [選項] 使用者名稱@host ip或名稱:遠端存儲的位置
+    $ pscp C:/document/picture.jpg jeremy@8.8.8.8:/home/user/picture.jpg    
+    ```
+
