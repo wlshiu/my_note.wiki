@@ -20,6 +20,36 @@
     $ dpkg -x xxx.deb <target dir>
     ```
 
+# Python
+
++ 使用 update-alternatives 設定 python default
+
+    ```
+    $ sudo update-alternatives --install /usr/bin/python python /usr/bin/python2.7 1
+    $ sudo update-alternatives --install /usr/bin/python python /usr/bin/python3.7 2
+    ```
++ 列出目前所有的 python version
+
+    ```
+    $ update-alternatives --list python
+    ```
+
++ 切換 python default vesion
+    > 替換 python (提供 /usr/bin/python)
+
+    ```
+    $ update-alternatives --config python
+    There are 2 choices for the alternative python (providing /usr/bin/python).
+
+      Selection    Path                Priority   Status
+    ------------------------------------------------------------
+    * 0            /usr/bin/python3.7   2         auto mode
+      1            /usr/bin/python2.7   1         manual mode
+      2            /usr/bin/python3.7   2         manual mode
+
+    Press <enter> to keep the current choice[*], or type selection number:
+    ```
+
 # 手動掛載 disk
 
 + 格式化 disk
