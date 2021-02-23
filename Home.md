@@ -142,6 +142,12 @@ killall qemu-system-arm
 + [FreeRTOS源碼探析之——事件標誌組(Even Group)](https://zhuanlan.zhihu.com/p/320664678)
 + [freertos之task淺析](https://www.itread01.com/content/1546076942.html)
 
+# RTOS
++ [Huawei LiteOS](https://github.com/LiteOS/LiteOS)
++ [AliOS Things](https://github.com/LiteOS/LiteOS)
+
+
+
 # MPU
 + [ARM存儲：存儲保護單元MPU](https://blog.csdn.net/u010961173/article/details/102380900)
 + [講講Cortex-M內核的MPU內存保護單元](https://strongerhuang.blog.csdn.net/article/details/99827102)
