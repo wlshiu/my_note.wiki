@@ -347,6 +347,7 @@ killall qemu-system-arm
 + scons
     - [SCons 構建工具](https://www.rt-thread.org/document/site/programming-manual/scons/scons/)
     - [scons取代makefile編譯C/C++工程](https://www.cntofu.com/book/46/gunmake/sconsqu_dai_makefile_bian_yi_c__c_gong_cheng.md)
+    - [Scons使用教程](https://blog.csdn.net/MOU_IT/article/details/95229790)
 
 
 # GDB
