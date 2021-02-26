@@ -269,6 +269,12 @@ C99
     ```
 
 
+# compile error
 
++ ` relocation truncated to fit: xxxx`
+    > 這種情況一般出現在 assembly code 中, 有些跳轉指令的跳轉範圍很小. 
+    而當要跳轉到的地址超出了範圍, 那麼就會報錯. 
+    原則上將替換更大範圍的跳轉指令即可解決.
+    
 
 
