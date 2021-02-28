@@ -143,7 +143,11 @@ killall qemu-system-arm
 + [freertos之task淺析](https://www.itread01.com/content/1546076942.html)
 
 # RTOS
-+ [Huawei LiteOS](https://github.com/LiteOS/LiteOS)
++ Huawei LiteOS
+    - [Huawei LiteOS](https://github.com/LiteOS/LiteOS)
+    - [LiteOS-任務篇-源碼分析-任務調度函數](https://codingnote.cc/zh-hk/p/237578/)
+
+
 + [AliOS Things](https://github.com/LiteOS/LiteOS)
 + RT-Thread
     - [RT-Thread Nano 移植原理](https://www.rt-thread.org/document/site/tutorial/nano/nano-port-principle/an0044-nano-port-principle/)
