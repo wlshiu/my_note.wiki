@@ -277,4 +277,8 @@ C99
     原則上將替換更大範圍的跳轉指令即可解決.
     
 
+# check compile options
 
+    ```
+    $ readelf -iw ./libmsmart.a | grep DW_AT_producer
+    ```
