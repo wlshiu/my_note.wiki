@@ -279,6 +279,6 @@ C99
 
 # check compile options
 
-    ```
-    $ readelf -iw ./libmsmart.a | grep DW_AT_producer
-    ```
+```
+$ readelf -w ./libmsmart.a | grep DW_AT_producer
+```
