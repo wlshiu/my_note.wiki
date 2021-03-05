@@ -158,6 +158,7 @@ killall qemu-system-arm
     - [[RTOS]uCOS、FreeRTOS、RTThread、RTX等RTOS的對比之特點](https://blog.csdn.net/coldrainbow/article/details/108772493)
     - [STM32 RT-Thread 系統分析（3）-線程管理之線程切換（系統移植基礎篇三）](https://blog.csdn.net/weixin_44746581/article/details/108980680)
     - [RT-Thread內核之線程調度(六)](https://www.twblogs.net/a/5b82ff392b717766a1eaaca9)
+    - *[內核移植](https://www.rt-thread.org/document/site/programming-manual/porting/porting/)
 
 # MPU
 + [ARM存儲：存儲保護單元MPU](https://blog.csdn.net/u010961173/article/details/102380900)
