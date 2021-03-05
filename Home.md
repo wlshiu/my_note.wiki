@@ -151,6 +151,9 @@ killall qemu-system-arm
 + AliOS
     - [AliOS Things](https://github.com/LiteOS/LiteOS)
     - [AliOS-Things-icomm_sv6266](https://github.com/icomm-semi/AliOS-Things/tree/icomm_sv6266)
+    - [如何在MCU上應用AliOS Things？](https://www.itread01.com/content/1542050424.html)
+    - [AliOS Things FreeRTOS Porting Guide.zh](https://github.com/alibaba/AliOS-Things/wiki/AliOS-Things-FreeRTOS-Porting-Guide.zh)
+
 + RT-Thread
     - [RT-Thread Nano 移植原理](https://www.rt-thread.org/document/site/tutorial/nano/nano-port-principle/an0044-nano-port-principle/)
     - [RT-Thread 小記憶體動態管理](https://hackmd.io/@luswdev/rt-thread-mem-small)
