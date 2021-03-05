@@ -148,7 +148,9 @@ killall qemu-system-arm
     - [LiteOS-任務篇-源碼分析-任務調度函數](https://codingnote.cc/zh-hk/p/237578/)
 
 
-+ [AliOS Things](https://github.com/LiteOS/LiteOS)
++ AliOS
+    - [AliOS Things](https://github.com/LiteOS/LiteOS)
+    - [AliOS-Things-icomm_sv6266](https://github.com/icomm-semi/AliOS-Things/tree/icomm_sv6266)
 + RT-Thread
     - [RT-Thread Nano 移植原理](https://www.rt-thread.org/document/site/tutorial/nano/nano-port-principle/an0044-nano-port-principle/)
     - [RT-Thread 小記憶體動態管理](https://hackmd.io/@luswdev/rt-thread-mem-small)
