@@ -7,6 +7,7 @@ https://www.tenlong.com.tw/products/9789863125501)
 
 
 
++ [EVT、DVT是什麼？搞懂IoT新創產品開發的六個階段](https://mag.addmaker.tw/2019/11/15/evt%E3%80%81dvt%E6%98%AF%E4%BB%80%E9%BA%BC%EF%BC%9F%E6%90%9E%E6%87%82iot-%E6%96%B0%E5%89%B5%E7%94%A2%E5%93%81%E9%96%8B%E7%99%BC%E7%9A%84%E5%85%AD%E5%80%8B%E9%9A%8E%E6%AE%B5/)
 + [State Machine Design in C](https://www.codeproject.com/Articles/1275479/State-Machine-Design-in-C)
 + [Big Number](https://openhome.cc/Gossip/AlgorithmGossip/BigNumber.htm)
 + [如何設定Code::Blocks遠端除錯Raspberry Pi](http://c8631506.blogspot.com/2017/10/codeblocksraspberry-pi.html)
