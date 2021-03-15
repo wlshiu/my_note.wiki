@@ -87,6 +87,12 @@ $ sudo chown <username>:<groupname> /data
         ```
     - `-h` hard link
 
++ 多檔案取代
+
+    ```
+    $ grep -RiIl 'search' | xargs sed -i 's/search/replace/g'
+    ```
+
 ## ubunut `apt update` fail
 
 ```
