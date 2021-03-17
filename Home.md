@@ -575,6 +575,8 @@ typedef struct state_node {
 + [SoC (System on a Chip)](https://openwrt.org/docs/techref/hardware/soc)
     - [Hisilicon hi35xx](https://openwrt.org/docs/techref/hardware/soc/soc.hisilicon.hi35xx)
 
+# backtrace
++ [arm上backtrace的分析與實現原理](https://cloud.tencent.com/developer/article/1599605)
 
 # MISC
 
@@ -753,3 +755,4 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
 
 # MD5
 + [MD5 Message-Digest Algorithm](https://openwall.info/wiki/people/solar/software/public-domain-source-code/md5)
+
