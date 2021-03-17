@@ -577,6 +577,9 @@ typedef struct state_node {
 
 # backtrace
 + [arm上backtrace的分析與實現原理](https://cloud.tencent.com/developer/article/1599605)
++ [glog源碼解析四：如何獲取函數的調用棧](https://izualzhy.cn/glog-source-how-to-get-stack-trace)
++ [大招！如何把Gdb異常調用棧功能移植到任意平臺？](https://www.twblogs.net/a/5ef09f6cfcc715ab3d91a9a6)
+
 
 # MISC
 
