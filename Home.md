@@ -97,7 +97,11 @@ $ qemu-system-arm -M vexpress-a9 -smp 4 -m 256M \
 killall qemu-system-arm
 ```
 # FreeRTOS
-+ [FreeRTOS高級篇11---空閒任務分析](https://blog.csdn.net/qq576494799/article/details/52851046?utm_medium=distribute.pc_relevant.none-task-blog-baidujs_title-4&spm=1001.2101.3001.4242)
+
++ Idle task
+    - [FreeRTOS高級篇11---空閒任務分析](https://blog.csdn.net/qq576494799/article/details/52851046?utm_medium=distribute.pc_relevant.none-task-blog-baidujs_title-4&spm=1001.2101.3001.4242)
+    - [FreeRTOS --（13）任務管理之空閒任務](https://blog.csdn.net/zhoutaopower/article/details/107180016)
+    - [FreeRTOS - idle task, low power source analysis](https://www.programmersought.com/article/6511941465/)
 + [FreeRTOS 二值信號量，互斥信號量，遞歸互斥信號量](https://www.cnblogs.com/yangguang-it/p/7215858.html)
 + [FreeRTOS變數和函式命名規則](https://www.itread01.com/content/1541729831.html)
 + [FreeRTOS的變量類型、命名規範](https://blog.csdn.net/Aspiration_H/article/details/107949440?utm_medium=distribute.pc_relevant.none-task-blog-BlogCommendFromMachineLearnPai2-1.control&depth_1-utm_source=distribute.pc_relevant.none-task-blog-BlogCommendFromMachineLearnPai2-1.control)
