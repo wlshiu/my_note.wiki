@@ -160,6 +160,7 @@ killall qemu-system-arm
 + [FreeRTOS源碼探析之——事件標誌組(Even Group)](https://zhuanlan.zhihu.com/p/320664678)
 + [freertos之task淺析](https://www.itread01.com/content/1546076942.html)
 + [NRF52832調試方法1——HardFault_Handler問題定位](https://blog.csdn.net/weixin_44605210/article/details/112281034?utm_medium=distribute.pc_relevant.none-task-blog-baidujs_title-0&spm=1001.2101.3001.4242)
++ [二值信號量和互斥鎖到底有什麼區別？](https://blog.csdn.net/weixin_30641465/article/details/97959399?utm_medium=distribute.pc_relevant.none-task-blog-BlogCommendFromMachineLearnPai2-11.control&dist_request_id=1328679.53135.16163967298235921&depth_1-utm_source=distribute.pc_relevant.none-task-blog-BlogCommendFromMachineLearnPai2-11.control)
 
 # RTOS
 + Huawei LiteOS
