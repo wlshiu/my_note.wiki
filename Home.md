@@ -157,6 +157,7 @@ killall qemu-system-arm
 + [FreeRTOS事件組之事件組等待位（xEventGroupWaitBits）](https://blog.csdn.net/wojiaodaier/article/details/71712094)
 + [FreeRTOS源碼探析之——事件標誌組(Even Group)](https://zhuanlan.zhihu.com/p/320664678)
 + [freertos之task淺析](https://www.itread01.com/content/1546076942.html)
++ [NRF52832調試方法1——HardFault_Handler問題定位](https://blog.csdn.net/weixin_44605210/article/details/112281034?utm_medium=distribute.pc_relevant.none-task-blog-baidujs_title-0&spm=1001.2101.3001.4242)
 
 # RTOS
 + Huawei LiteOS
