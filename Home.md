@@ -110,7 +110,9 @@ killall qemu-system-arm
     - [NRF52832學習筆記（33）——低功耗實現](https://blog.csdn.net/qq_36347513/article/details/109076102?utm_medium=distribute.pc_relevant.none-task-blog-BlogCommendFromMachineLearnPai2-4.control&dist_request_id=1328680.50176.16163761714229037&depth_1-utm_source=distribute.pc_relevant.none-task-blog-BlogCommendFromMachineLearnPai2-4.control)
     - [如何在FreeRTOS下實現低功耗——MSP430F5438平台](https://blog.csdn.net/xukai871105/article/details/12751435?utm_medium=distribute.pc_relevant.none-task-blog-BlogCommendFromBaidu-15.control&dist_request_id=1328680.50047.16163748886876693&depth_1-utm_source=distribute.pc_relevant.none-task-blog-BlogCommendFromBaidu-15.control)
 + *[FreeRTOS專題七：任務延時列表](https://blog.csdn.net/dingyc_ee/article/details/100573616)
-+ [FreeRTOS 二值信號量，互斥信號量，遞歸互斥信號量](https://www.cnblogs.com/yangguang-it/p/7215858.html)
++ Queeu
+    - [FreeRTOS 二值信號量，互斥信號量，遞歸互斥信號量](https://www.cnblogs.com/yangguang-it/p/7215858.html)
+    - [FreeRTOS高級篇5---FreeRTOS隊列分析](https://blog.csdn.net/zhzht19861011/article/details/51510384)
 + [FreeRTOS變數和函式命名規則](https://www.itread01.com/content/1541729831.html)
 + [FreeRTOS的變量類型、命名規範](https://blog.csdn.net/Aspiration_H/article/details/107949440?utm_medium=distribute.pc_relevant.none-task-blog-BlogCommendFromMachineLearnPai2-1.control&depth_1-utm_source=distribute.pc_relevant.none-task-blog-BlogCommendFromMachineLearnPai2-1.control)
 + [freertos-kernel-dg.pdf](https://docs.aws.amazon.com/zh_tw/freertos-kernel/latest/dg/freertos-kernel-dg.pdf)
