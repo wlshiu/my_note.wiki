@@ -113,6 +113,7 @@ killall qemu-system-arm
 + Queeu
     - [FreeRTOS 二值信號量，互斥信號量，遞歸互斥信號量](https://www.cnblogs.com/yangguang-it/p/7215858.html)
     - [FreeRTOS高級篇5---FreeRTOS隊列分析](https://blog.csdn.net/zhzht19861011/article/details/51510384)
+    - [FreeRTOS核心詳解----Queue](https://www.itread01.com/content/1546330892.html)
 + [FreeRTOS變數和函式命名規則](https://www.itread01.com/content/1541729831.html)
 + [FreeRTOS的變量類型、命名規範](https://blog.csdn.net/Aspiration_H/article/details/107949440?utm_medium=distribute.pc_relevant.none-task-blog-BlogCommendFromMachineLearnPai2-1.control&depth_1-utm_source=distribute.pc_relevant.none-task-blog-BlogCommendFromMachineLearnPai2-1.control)
 + [freertos-kernel-dg.pdf](https://docs.aws.amazon.com/zh_tw/freertos-kernel/latest/dg/freertos-kernel-dg.pdf)
