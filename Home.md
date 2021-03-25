@@ -394,6 +394,8 @@ killall qemu-system-arm
 + GDB 插件
     - [GDB實用插件 peda gef gdbinit 全解](https://blog.csdn.net/qq_44925149/article/details/89499105?utm_medium=distribute.pc_relevant.none-task-blog-baidujs_title-0&spm=1001.2101.3001.4242)
     - [GDB dashboard](https://github.com/cyrus-and/gdb-dashboard)
+    - [gdb+pwndbg食用指南](https://blog.csdn.net/Breeze_CAT/article/details/103789233)
++ [淺析棧溢出原理](https://www.mdeditor.tw/pl/pt6I/zh-hk)
 + [步步學GDB-基本命令簡寫](https://blog.csdn.net/cy_cai/article/details/9449949)
 + [gdb-dashboard](https://aben20807.blogspot.com/2018/06/1070618-gdb-gdb-dashboard.html)
 + [Ubuntu 建立 gdb cross-complier 開發環境](https://tsaiyuyan.github.io/2019/05/17/ubuntu-jian-li-gdb-cross-complier-kai-fa-huan-jing/)
