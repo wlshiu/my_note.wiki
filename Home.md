@@ -782,3 +782,6 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
 # MD5
 + [MD5 Message-Digest Algorithm](https://openwall.info/wiki/people/solar/software/public-domain-source-code/md5)
 
+# ROM patch (固件補丁)
++ [為ROM版芯片打patch](https://www.jianshu.com/p/78891ee1611b)
++ [SDK 入门手册](http://118.31.62.158/git/webdata/Document/SDK/zh_CN/OPL1000-SDK-getting-start-guide_UG1_10_1.pdf)
