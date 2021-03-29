@@ -785,3 +785,12 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
 # ROM patch (固件補丁)
 + [為ROM版芯片打patch](https://www.jianshu.com/p/78891ee1611b)
 + [SDK 入门手册](http://118.31.62.158/git/webdata/Document/SDK/zh_CN/OPL1000-SDK-getting-start-guide_UG1_10_1.pdf)
++ [ROM Patch Library](http://www.audentia-gestion.fr/STMicroelectronics/PDF/en.CD00074887.pdf)
++ [? ARM Cortex-M內核中ROM table的使用](https://blog.csdn.net/weixin_33895516/article/details/93959242)
+
+
+## other
+
++ [系統移植的四大步驟](https://blog.csdn.net/qq_24341965/article/details/72730876?utm_medium=distribute.pc_relevant.none-task-blog-baidujs_title-12&spm=1001.2101.3001.4242)
+
+
