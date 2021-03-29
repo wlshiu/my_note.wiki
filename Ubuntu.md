@@ -73,6 +73,9 @@ $ ls /dev/sd*
 $ sudo mount /dev/sdb1 /data/
 $ sudo chown <username>:<groupname> /data
 ```
+```
+$ sudo mount /dev/sdb1 $HOME/working/data/
+```
 
 ## Command
 
