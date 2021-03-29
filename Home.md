@@ -63,7 +63,7 @@ https://www.tenlong.com.tw/products/9789863125501)
 + [使用QEMU調試ARM Trust Firmware, UEFI和Linux kernel](http://joyxu.github.io/2018/10/08/%E4%BD%BF%E7%94%A8QEMU%E8%B0%83%E8%AF%95ARM-Trust-Firmware-UEFI%E5%92%8CLinux-kernel/)
 + [ARM_Cortex-M4F_Instruction_Summary](https://www.cse.scu.edu/~dlewis/book3/docs/ARM_Cortex-M4F_Instruction_Summary.pdf)
 + [淺談優先權，從ARM Cortex-M到FreeRTOS設定](https://opass.logdown.com/tags/ARM)
-
++ [Cortex-M3 權威指南 - 中文](http://www.szcdxkmcu.com/PIC/PIC/CM3%E6%9D%83%E5%A8%81%E6%8C%87%E5%8D%97CnR2.pdf)
 
 # Cache
 + [Cache研究](https://nieyong.github.io/wiki_cpu/CPU%E4%BD%93%E7%B3%BB%E6%9E%B6%E6%9E%84-Cache.html)
