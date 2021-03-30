@@ -1,5 +1,53 @@
- SI3US-205035-36448
-SI3US-466908-65897
-SI3US-368932-59383
-SI3US-065458-30661
-SI3US-759512-70207
+# List/ListItem
+
+## list macro API
+
+# Task
+
+## TCB member
+
+```
+# xStateListItem
+
+                      TCB_1             TCB_3             TCB_9
+xxxTaskList =>   xStateListItem <-> xStateListItem <-> xStateListItem
+```
+
+```
+# xEventListItem
+
+                TCB_2             TCB_3             TCB_5
+xxxQueue =>   xEventListItem <-> xEventListItem <-> xEventListItem
+
+```
+
+## Task status
+
++ ready
++ delay
++ overflow
++ suspend
+
+## TaskDelay
+
+## xNextTaskUnblockTime
+
+## TaskNotify
+
+# Queue
+
++ Semaphore
++ BinarySemaphore
++ Mutex/RecursiveMutex
+
+
+# Event
+
+# S/w Timer
+
+# Idle Task 
+
+## tickless (low power)
+
+#
+
