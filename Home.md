@@ -442,6 +442,8 @@ $ make
 
 ## toolchain
 + [在 Gentoo Linux 下使用 crossdev 建立自己的 toolchain](https://coldnew.github.io/3f0d4d16/)
++ crosstool-NG
+
 
 ## GCC
 + [編織出個好程式--GCC參數篇(一)](https://magicjackting.pixnet.net/blog/post/72822288)
