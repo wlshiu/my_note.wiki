@@ -796,5 +796,5 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
 ## other
 
 + [系統移植的四大步驟](https://blog.csdn.net/qq_24341965/article/details/72730876?utm_medium=distribute.pc_relevant.none-task-blog-baidujs_title-12&spm=1001.2101.3001.4242)
-
++ [該知道如何計算CPU使用率（附代碼）](https://www.eet-china.com/mp/a18827.html)
 
