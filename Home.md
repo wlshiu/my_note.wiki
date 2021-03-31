@@ -97,7 +97,7 @@ $ qemu-system-arm -M vexpress-a9 -smp 4 -m 256M \
 killall qemu-system-arm
 ```
 # FreeRTOS
-
++ [FreeRTOS 的 'config' 參數如下](https://www.wpgdadatong.com/tw/blog/detail?BID=B1340)
 + Idle task
     - [FreeRTOS高級篇11---空閒任務分析](https://blog.csdn.net/qq576494799/article/details/52851046?utm_medium=distribute.pc_relevant.none-task-blog-baidujs_title-4&spm=1001.2101.3001.4242)
     - [FreeRTOS --（13）任務管理之空閒任務](https://blog.csdn.net/zhoutaopower/article/details/107180016)
