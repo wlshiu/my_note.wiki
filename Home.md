@@ -400,6 +400,7 @@ killall qemu-system-arm
     - [GDB dashboard](https://github.com/cyrus-and/gdb-dashboard)
     - [gdb+pwndbg食用指南](https://blog.csdn.net/Breeze_CAT/article/details/103789233)
     - [*GDB的三個插件（gef gdbinit peda）超簡單安裝](https://blog.csdn.net/aoxixi/article/details/90142736)
+    - [分享一個有意思的gdb插件- peda](https://zhuanlan.zhihu.com/p/355237270)
 + [淺析棧溢出原理](https://www.mdeditor.tw/pl/pt6I/zh-hk)
 + [步步學GDB-基本命令簡寫](https://blog.csdn.net/cy_cai/article/details/9449949)
 + [gdb-dashboard](https://aben20807.blogspot.com/2018/06/1070618-gdb-gdb-dashboard.html)
