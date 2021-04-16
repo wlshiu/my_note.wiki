@@ -756,7 +756,8 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
 + [通過樂鑫原生 SDK-ESP IDF 連接 AWS IoT 平台](https://aws.amazon.com/cn/blogs/china/sdk-esp-idf-aws-iot-connection/)
 
 
-
+# ISP
++ [Understanding ISP Pipeline](https://zhuanlan.zhihu.com/p/98820927)
 
 # minicom
 + [ubuntu 下串列埠除錯工具 minicom安裝與配置](https://www.itread01.com/content/1550431117.html)
