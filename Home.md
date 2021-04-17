@@ -759,6 +759,9 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
 # ISP
 + [Understanding ISP Pipeline](https://zhuanlan.zhihu.com/p/98820927)
 
+# OpenCV
++ [人臉辨識系統 Face Recognition 開發紀錄(OpenCV/Dlib)](https://allen108108.github.io/blog/2020/04/16/%E4%BA%BA%E8%87%89%E8%BE%A8%E8%AD%98%E7%B3%BB%E7%B5%B1%20Face%20Recognition%20%E9%96%8B%E7%99%BC%E7%B4%80%E9%8C%84%20%20(%20OpenCV%20_%20Dlib%20)/)
+
 # minicom
 + [ubuntu 下串列埠除錯工具 minicom安裝與配置](https://www.itread01.com/content/1550431117.html)
 + [如何優雅地使用minicom](https://www.itread01.com/content/1539522131.html)
