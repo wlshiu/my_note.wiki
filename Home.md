@@ -763,7 +763,7 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
 + [人臉辨識系統 Face Recognition 開發紀錄(OpenCV/Dlib)](https://allen108108.github.io/blog/2020/04/16/%E4%BA%BA%E8%87%89%E8%BE%A8%E8%AD%98%E7%B3%BB%E7%B5%B1%20Face%20Recognition%20%E9%96%8B%E7%99%BC%E7%B4%80%E9%8C%84%20%20(%20OpenCV%20_%20Dlib%20)/)
 + [基於 OpenCV 的人臉識別(強烈推薦)](https://blog.csdn.net/u013346007/article/details/50569626)
 + [基於OpenCV3實現人臉識別（實踐篇）](https://blog.csdn.net/qq_37791134/article/details/81385848?utm_medium=distribute.pc_relevant.none-task-blog-2%7Edefault%7EBlogCommendFromMachineLearnPai2%7Edefault-1.control&dist_request_id=1331978.13062.16186507623026041&depth_1-utm_source=distribute.pc_relevant.none-task-blog-2%7Edefault%7EBlogCommendFromMachineLearnPai2%7Edefault-1.control)
-
++ [基於深度學習識別人臉性別和年齡](https://iter01.com/147171.html)
 
 # minicom
 + [ubuntu 下串列埠除錯工具 minicom安裝與配置](https://www.itread01.com/content/1550431117.html)
