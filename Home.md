@@ -99,11 +99,14 @@ killall qemu-system-arm
 
 # Windows
 
+## FTDI
 + [Win10 串口通信 —— 同步異步](https://blog.csdn.net/u011218356/article/details/107995518)
     - [linux- C語言實現兩台電腦通過串口通信](https://blog.csdn.net/zgrjkflmkyc/article/details/8605067/?utm_term=c%E8%AF%AD%E8%A8%80%E5%AE%9E%E7%8E%B0%E4%B8%B2%E5%8F%A3%E9%80%9A%E8%AE%AF&utm_medium=distribute.pc_aggpage_search_result.none-task-blog-2~all~sobaiduweb~default-0-8605067&spm=3001.4430)
 
 + [windows下使用python進行串口通訊](https://blog.csdn.net/NiYintang/article/details/79788244?utm_medium=distribute.pc_relevant.none-task-blog-baidujs_title-11&spm=1001.2101.3001.4242)
 + [windows環境下用python控制ftdi芯片FT232H](https://blog.csdn.net/witner_dm/article/details/82732476)
++ [FT2232H編程流程分析](https://blog.csdn.net/zdx19880830/article/details/105457677)
+
 
 # FreeRTOS
 + [FreeRTOS 的 'config' 參數如下](https://www.wpgdadatong.com/tw/blog/detail?BID=B1340)
