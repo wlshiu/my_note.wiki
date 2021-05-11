@@ -96,6 +96,12 @@ $ qemu-system-arm -M vexpress-a9 -smp 4 -m 256M \
 ```shell
 killall qemu-system-arm
 ```
+
+# Windows
+
++ [Win10 串口通信 —— 同步異步](https://blog.csdn.net/u011218356/article/details/107995518)
+    - [linux- C語言實現兩台電腦通過串口通信](https://blog.csdn.net/zgrjkflmkyc/article/details/8605067/?utm_term=c%E8%AF%AD%E8%A8%80%E5%AE%9E%E7%8E%B0%E4%B8%B2%E5%8F%A3%E9%80%9A%E8%AE%AF&utm_medium=distribute.pc_aggpage_search_result.none-task-blog-2~all~sobaiduweb~default-0-8605067&spm=3001.4430)
+
 # FreeRTOS
 + [FreeRTOS 的 'config' 參數如下](https://www.wpgdadatong.com/tw/blog/detail?BID=B1340)
 + Idle task
@@ -110,7 +116,7 @@ killall qemu-system-arm
     - [NRF52832學習筆記（33）——低功耗實現](https://blog.csdn.net/qq_36347513/article/details/109076102?utm_medium=distribute.pc_relevant.none-task-blog-BlogCommendFromMachineLearnPai2-4.control&dist_request_id=1328680.50176.16163761714229037&depth_1-utm_source=distribute.pc_relevant.none-task-blog-BlogCommendFromMachineLearnPai2-4.control)
     - [如何在FreeRTOS下實現低功耗——MSP430F5438平台](https://blog.csdn.net/xukai871105/article/details/12751435?utm_medium=distribute.pc_relevant.none-task-blog-BlogCommendFromBaidu-15.control&dist_request_id=1328680.50047.16163748886876693&depth_1-utm_source=distribute.pc_relevant.none-task-blog-BlogCommendFromBaidu-15.control)
 + *[FreeRTOS專題七：任務延時列表](https://blog.csdn.net/dingyc_ee/article/details/100573616)
-+ Queeu
++ Queue
     - [FreeRTOS 二值信號量，互斥信號量，遞歸互斥信號量](https://www.cnblogs.com/yangguang-it/p/7215858.html)
     - [FreeRTOS高級篇5---FreeRTOS隊列分析](https://blog.csdn.net/zhzht19861011/article/details/51510384)
     - [FreeRTOS核心詳解----Queue](https://www.itread01.com/content/1546330892.html)
