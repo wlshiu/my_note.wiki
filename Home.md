@@ -108,6 +108,8 @@ killall qemu-system-arm
 + [windows環境下用python控制ftdi芯片FT232H](https://blog.csdn.net/witner_dm/article/details/82732476)
 + [FT2232H編程流程分析](https://blog.csdn.net/zdx19880830/article/details/105457677)
 
+## Visual Studio
++ [Visual Studio安裝教學(2019版)](https://ithelp.ithome.com.tw/articles/10213200)
 
 # FreeRTOS
 + [FreeRTOS 的 'config' 參數如下](https://www.wpgdadatong.com/tw/blog/detail?BID=B1340)
