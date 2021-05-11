@@ -100,6 +100,7 @@ killall qemu-system-arm
 # Windows
 
 ## FTDI
++ [FT4222H](https://www.ftdichip.cn/Products/ICs/FT4222H.html)
 + [Win10 串口通信 —— 同步異步](https://blog.csdn.net/u011218356/article/details/107995518)
     - [linux- C語言實現兩台電腦通過串口通信](https://blog.csdn.net/zgrjkflmkyc/article/details/8605067/?utm_term=c%E8%AF%AD%E8%A8%80%E5%AE%9E%E7%8E%B0%E4%B8%B2%E5%8F%A3%E9%80%9A%E8%AE%AF&utm_medium=distribute.pc_aggpage_search_result.none-task-blog-2~all~sobaiduweb~default-0-8605067&spm=3001.4430)
 
