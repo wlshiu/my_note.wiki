@@ -828,4 +828,5 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
 ## MSYS2
 
 + [Windows下添加msys2-MinGW到右鍵菜單](https://blog.csdn.net/witton/article/details/108027278)
-
++ [Msys2添加鼠標右鍵，在當前目錄打開](https://www.git2get.com/av/109875896.html)
++ [將msys2添加到鼠標右鍵且打開顯示當前路徑](https://www.pianshen.com/article/96481517468/)
