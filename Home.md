@@ -1,6 +1,7 @@
 Welcome to the my_note wiki!
 
-[O365](https://www.office.com/?auth=2)
++ [O365](https://www.office.com/?auth=2)
++ [STM32CubeF1](https://github.com/STMicroelectronics/STM32CubeF1)
 + [Deep learning 深度學習必讀 - Keras 大神帶你用 Python 實作 (Deep Learning with Python)](
 https://www.tenlong.com.tw/products/9789863125501)
 + [Raspbian Mirrors yzu](ftp.yzu.edu.tw/Linux/raspbian/raspbian/pool/main/)
