@@ -71,8 +71,13 @@ https://www.tenlong.com.tw/products/9789863125501)
 + [STM32高階開發(16)-CMSIS DAP除錯工程](https://www.itread01.com/content/1548614175.html)
 
 ## SWO
-
 + [基於ARM Cortex-M和Eclipse的SWO單總線輸出](https://blog.csdn.net/foxclever/article/details/80893319)
++ [ARM 代碼燒錄方案與原理詳解 --- SWD/JTAG + Bootloader + OTA (ICP + ISP + IAP)](https://blog.csdn.net/m0_37621078/article/details/106798909)
++ [SWD協議通信的簡單總結](https://blog.csdn.net/qq_43490616/article/details/109357166?utm_medium=distribute.pc_relevant.none-task-blog-2%7Edefault%7EBlogCommendFromBaidu%7Edefault-5.control&depth_1-utm_source=distribute.pc_relevant.none-task-blog-2%7Edefault%7EBlogCommendFromBaidu%7Edefault-5.control)
++ [解析SWD協議，燒寫程序](https://blog.csdn.net/baiyibin0530/article/details/51682179?utm_medium=distribute.pc_relevant.none-task-blog-2%7Edefault%7EBlogCommendFromMachineLearnPai2%7Edefault-1.control&depth_1-utm_source=distribute.pc_relevant.none-task-blog-2%7Edefault%7EBlogCommendFromMachineLearnPai2%7Edefault-1.control)
++ [*開源SWD脫機燒錄器-第二章 SWD協議移植](https://blog.csdn.net/u012918754/article/details/102900552?utm_medium=distribute.pc_relevant.none-task-blog-2%7Edefault%7EBlogCommendFromBaidu%7Edefault-7.control&depth_1-utm_source=distribute.pc_relevant.none-task-blog-2%7Edefault%7EBlogCommendFromBaidu%7Edefault-7.control)
++ [*OfflineSWD](https://github.com/MBronsom/OfflineSWD)
++ [SWD離線燒寫器（完全開源）](https://blog.csdn.net/qq_22547725/article/details/108992994?utm_medium=distribute.pc_relevant.none-task-blog-2%7Edefault%7EBlogCommendFromMachineLearnPai2%7Edefault-2.control&depth_1-utm_source=distribute.pc_relevant.none-task-blog-2%7Edefault%7EBlogCommendFromMachineLearnPai2%7Edefault-2.control)
 
 # Cache
 + [Cache研究](https://nieyong.github.io/wiki_cpu/CPU%E4%BD%93%E7%B3%BB%E6%9E%B6%E6%9E%84-Cache.html)
