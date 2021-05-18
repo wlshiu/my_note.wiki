@@ -70,6 +70,10 @@ https://www.tenlong.com.tw/products/9789863125501)
 ## DAP-Link
 + [STM32高階開發(16)-CMSIS DAP除錯工程](https://www.itread01.com/content/1548614175.html)
 
+## SWO
+
++ [基於ARM Cortex-M和Eclipse的SWO單總線輸出](https://blog.csdn.net/foxclever/article/details/80893319)
+
 # Cache
 + [Cache研究](https://nieyong.github.io/wiki_cpu/CPU%E4%BD%93%E7%B3%BB%E6%9E%B6%E6%9E%84-Cache.html)
 + [Cache 原理和實際影響](https://hackmd.io/@sysprog/HkW3Dr1Rb?type=view)
