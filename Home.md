@@ -838,6 +838,69 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
 + [系統移植的四大步驟](https://blog.csdn.net/qq_24341965/article/details/72730876?utm_medium=distribute.pc_relevant.none-task-blog-baidujs_title-12&spm=1001.2101.3001.4242)
 + [該知道如何計算CPU使用率（附代碼）](https://www.eet-china.com/mp/a18827.html)
 
+## SW_SPI
+
++ [spiflash/attiny/spi_sw.c](https://github.com/jensh/spiflash/blob/master/attiny/spi_sw.c)
++ [*pic-libraries/softwareSPI.c](https://github.com/simonbarker/pic-libraries/blob/master/softwareSPI.c)
++ [TMC2130Stepper/src/source/SW_SPI.cpp](https://github.com/teemuatlut/TMC2130Stepper/blob/master/src/source/SW_SPI.cpp)
++ [MajenkoLibraries/SoftSPI](https://github.com/MajenkoLibraries/SoftSPI)
++ [chipKIT-core/pic32/libraries/SoftSPI/](https://github.com/chipKIT32/chipKIT-core/tree/master/pic32/libraries/SoftSPI)
+
++ example
+    ```c
+    //Define all SPI Pins
+    #define SPI_OUT     RC4_bit     /* Define SPI SDO signal to be PIC port RC4 */
+    #define SPI_IN      RC5_bit     /* Define SPI SDI signal to be PIC port RC5 */
+    #define SPI_CLK     RC3_bit     /* Define SPI CLK signal to be PIC port RC3 */
+    #define SPI_CS      RB1_bit     /* Define SPI CS signal to be PIC port RB1 */
+
+    /**
+     * This function writes a byte out onto the SPI OUT port, and reads a byte from
+     * the SPI IN port.
+     *
+     * @param c Gives the byte to write out onto the SPI port
+     *
+     * @return Returns the byte read from the SPI IN port
+     */
+    char spiPutGetByte(char c) {
+        char ret;
+        unsigned char mask;
+        
+        //SPI Mode 0. CS active low. Clock idle 0. Clock rising edge.
+        SPI_CLK = 0;
+        
+        //Enable SPI communication. The SPI Enable signal must be pulsed low for each byte sent!
+        SPI_CS = 0;
+        
+        //Ensure a minimum delay of 500ns between falling edge of SPI Enable signal
+        //and rising edge of SPI Clock!
+        Nop();
+        mask = 0x80;                //Initialize to write and read bit 7
+        ret = 0;                    //Initialize read byte with 0
+        
+        do  {
+            SPI_OUT = 0;                //Clock out current bit onto SPI Out line
+            if (c & mask) SPI_OUT = 1;
+            SPI_CLK = 1;                //Set SPI Clock line
+            if (SPI_IN) ret |= mask;    //Read current bit fromSPI In line
+            Nop();                      //Ensure minimum delay of 500nS between SPI Clock high and SPI Clock Low
+            SPI_CLK = 0;                //Set SPI Clock line
+            mask = mask >> 1;           //Shift mask so that next bit is written and read from SPI lines
+            Nop();                      //Ensure minimum delay of 1000ns between bits
+        } while (mask != 0);
+
+
+        //Ensure a minimum delay of 750ns between falling edge of SPI Clock signal
+        //and rising edge of SPI Enable!
+        Nop();Nop();
+
+        //Disable SPI communication. The SPI Enable signal must be pulsed low for each byte sent!
+        SPI_CS = 1;
+        
+        return ret;
+    }
+    ```
+
 ## MSYS2
 
 + [Windows下添加msys2-MinGW到右鍵菜單](https://blog.csdn.net/witton/article/details/108027278)
