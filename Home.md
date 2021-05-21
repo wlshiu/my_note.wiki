@@ -659,7 +659,6 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
 
 + [AnyDesk教學](https://www.kjnotes.com/freeware/98)
 + `tmate` tool
-+ [Zadig - USB driver installation made easy](https://zadig.akeo.ie/)
 + [RV32I基礎整數指令集](https://www.cnblogs.com/mikewolf2002/p/11196680.html)
 + putty
     - [在Linux與Windows間傳送檔案](https://loveamberbird.wordpress.com/2013/08/21/%E3%80%90%E7%AD%86%E8%A8%98%E3%80%91%E5%9C%A8linux%E8%88%87windows%E9%96%93%E5%82%B3%E9%80%81%E6%AA%94%E6%A1%88%E6%AD%A5%E9%A9%9F%E6%95%99%E5%AD%B8/amp/)
@@ -1103,6 +1102,10 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
     #endif /* SOFTSPI_DONT_USE_MISO == 0 */
     ```
 
+## USB
++ [Zadig - USB driver installation made easy](https://zadig.akeo.ie/)
++ [pbatard/libwdi](https://github.com/pbatard/libwdi)
++ [USB 协议中文版](https://github.com/yuyichao/cs-doc/tree/master/Communication/USB/Protocol/USB%20协议中文版)
 
 ## MSYS2
 
