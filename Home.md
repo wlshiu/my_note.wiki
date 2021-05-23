@@ -75,6 +75,10 @@ https://www.tenlong.com.tw/products/9789863125501)
 ## DAP-Link
 + [STM32高階開發(16)-CMSIS DAP除錯工程](https://www.itread01.com/content/1548614175.html)
 
+## EmBitz
++ [CMSIS-DAP with EmBitz](http://wiki.geniekits.com/usb_express/cmsis-dap)
++ [xPack OpenOCD v0.11.0-1](https://github.com/wlshiu/my_note/wiki/Home/_edit)
+
 ## SWO
 + [基於ARM Cortex-M和Eclipse的SWO單總線輸出](https://blog.csdn.net/foxclever/article/details/80893319)
 + [ARM 代碼燒錄方案與原理詳解 --- SWD/JTAG + Bootloader + OTA (ICP + ISP + IAP)](https://blog.csdn.net/m0_37621078/article/details/106798909)
