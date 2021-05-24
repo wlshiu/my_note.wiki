@@ -79,9 +79,22 @@ https://www.tenlong.com.tw/products/9789863125501)
 + [CMSIS-DAP和openOCD那些事](https://www.twblogs.net/a/5b7e4e7b2b7177683856888b)
 + [Windows下搭建GCC + Eclipse + OpenOCD的ARM開發環境](https://www.itread01.com/content/1548369366.html)
 
+# OpenOCD
+
++ [Ubuntu下配置OpenOCD+FT2232](https://www.linuxidc.com/Linux/2015-08/121321.htm)
++ [Ubuntu下設定OpenOCD+FT2232](https://www.it145.com/9/9502.html)
++ [通過樂鑫原生 SDK-ESP IDF 連接 AWS IoT 平台](https://aws.amazon.com/cn/blogs/china/sdk-esp-idf-aws-iot-connection/)
++ [Day 03: [Lab] 簡單操作OpenOCD](https://ithelp.ithome.com.tw/articles/10192744)
++ [用 openocd 除錯 STM32F103](https://www.gushiciku.cn/pl/gV6k/zh-tw)
++ [STM32 OpenOCD調試](https://www.itread01.com/content/1519820407.html)
+
+
 ## EmBitz
 + [CMSIS-DAP with EmBitz](http://wiki.geniekits.com/usb_express/cmsis-dap)
 + [xPack OpenOCD v0.11.0-1](https://github.com/wlshiu/my_note/wiki/Home/_edit)
++ [STM32 - Einstieg mit Em::Blocks](https://www.mikrocontroller.net/articles/STM32_-_Einstieg_mit_Em::Blocks)
++ [ evark/cbp-mbed](https://github.com/evark/cbp-mbed/tree/master/stm32)
++ [ evark/cbp-halmx](https://github.com/evark/cbp-halmx/tree/master/stm32)
 
 ## SWO
 + [基於ARM Cortex-M和Eclipse的SWO單總線輸出](https://blog.csdn.net/foxclever/article/details/80893319)
@@ -790,11 +803,6 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
     - [如何使用 Python 將 MQTT 消息從我的設備發佈到 AWS IoT Core？](https://aws.amazon.com/cn/premiumsupport/knowledge-center/iot-core-publish-mqtt-messages-python/)
 + [ESP-IDF WITH AWS IOT SUBSCRIBE AND PUBLISH EXAMPLE(video)](https://www.youtube.com/watch?v=FcG5IP8ETcc)
 
-# OpenOCD
-
-+ [Ubuntu下配置OpenOCD+FT2232](https://www.linuxidc.com/Linux/2015-08/121321.htm)
-+ [Ubuntu下設定OpenOCD+FT2232](https://www.it145.com/9/9502.html)
-+ [通過樂鑫原生 SDK-ESP IDF 連接 AWS IoT 平台](https://aws.amazon.com/cn/blogs/china/sdk-esp-idf-aws-iot-connection/)
 
 
 # ISP
