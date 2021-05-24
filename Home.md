@@ -75,8 +75,9 @@ https://www.tenlong.com.tw/products/9789863125501)
 
 ## DAP-Link
 + [STM32高階開發(16)-CMSIS DAP除錯工程](https://www.itread01.com/content/1548614175.html)
++ [OpenOCD 與 STM32](https://loserembedded.blogspot.com/2016/07/openocd-stm32.html)
 + [CMSIS-DAP和openOCD那些事](https://www.twblogs.net/a/5b7e4e7b2b7177683856888b)
-
++ [Windows下搭建GCC + Eclipse + OpenOCD的ARM開發環境](https://www.itread01.com/content/1548369366.html)
 
 ## EmBitz
 + [CMSIS-DAP with EmBitz](http://wiki.geniekits.com/usb_express/cmsis-dap)
