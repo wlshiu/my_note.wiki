@@ -2,6 +2,7 @@ Welcome to the my_note wiki!
 
 + [O365](https://www.office.com/?auth=2)
 + [O365_CN](https://portal.partner.microsoftonline.cn )
++ [STM32 printf and scanf function redirection](https://programming.vip/docs/stm32-printf-and-scanf-function-redirection.html)
 + [STM32CubeF1](https://github.com/STMicroelectronics/STM32CubeF1)
 + [Deep learning 深度學習必讀 - Keras 大神帶你用 Python 實作 (Deep Learning with Python)](
 https://www.tenlong.com.tw/products/9789863125501)
