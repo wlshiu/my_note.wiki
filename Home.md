@@ -1130,6 +1130,8 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
 + [XModem協議](https://blog.csdn.net/mcgrady_tracy/article/details/14522263)
 + [STM32F103代碼遠程升級（四）基於Xmodem協議串口升級程序的實現](https://blog.csdn.net/gin_love/article/details/82020423?utm_medium=distribute.pc_relevant.none-task-blog-baidujs_title-0&spm=1001.2101.3001.4242)
 + [stm32-bootloader](https://github.com/ferenc-nemeth/stm32-bootloader)
+[STM32 + IAP + Ymodem完美結合](https://blog.csdn.net/ybhuangfugui/article/details/107053833)
+
 
 ## MSYS2
 
