@@ -1126,6 +1126,11 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
 + [pbatard/libwdi](https://github.com/pbatard/libwdi)
 + [USB 协议中文版](https://github.com/yuyichao/cs-doc/tree/master/Communication/USB/Protocol/USB%20协议中文版)
 
+## Xmodem
++ [XModem協議](https://blog.csdn.net/mcgrady_tracy/article/details/14522263)
++ [STM32F103代碼遠程升級（四）基於Xmodem協議串口升級程序的實現](https://blog.csdn.net/gin_love/article/details/82020423?utm_medium=distribute.pc_relevant.none-task-blog-baidujs_title-0&spm=1001.2101.3001.4242)
++ [stm32-bootloader](https://github.com/ferenc-nemeth/stm32-bootloader)
+
 ## MSYS2
 
 + [Windows下添加msys2-MinGW到右鍵菜單](https://blog.csdn.net/witton/article/details/108027278)
