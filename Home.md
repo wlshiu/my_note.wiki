@@ -370,8 +370,10 @@ killall qemu-system-arm
 
 +[IPv6鄰居發現協議](https://cshihong.github.io/2018/01/29/IPv6%E9%82%BB%E5%B1%85%E5%8F%91%E7%8E%B0%E5%8D%8F%E8%AE%AE/)
 
+# TFTP
++ [a minimal BOOTP/TFTP implementation](https://www.menie.org/georges/embedded/tftpnaive/)
 + [tftp boot 1](https://chromium.googlesource.com/chromiumos/platform/depthcharge/+/refs/heads/master/)
-+ [tftp boot 2](https://chromium.googlesource.com/chromiumos/third_party/coreboot/+/ecec80e062f7efe32a9a17479dcf8cb678a4a98b/payloads/libpayload/include/endian.h)
++ [tftp boot 2}(https://chromium.googlesource.com/chromiumos/third_party/coreboot/+/ecec80e062f7efe32a9a17479dcf8cb678a4a98b/payloads/libpayload/include/endian.h)
 
 ## lwip
 + [Lwip之IP/MAC地址衝突檢測](https://blog.csdn.net/tianjueyiyi/article/details/51097447)
