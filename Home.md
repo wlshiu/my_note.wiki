@@ -82,7 +82,7 @@ https://www.tenlong.com.tw/products/9789863125501)
 + [wireless-esp8266-dap](http://phoenix.yizimg.com/windowsair/wireless-esp8266-dap)
 + [ xjtuecho/CMSIS-DAP](https://github.com/xjtuecho/CMSIS-DAP)
 + [Driver Installation for On-board Debugger (CMSIS DAP)](https://wiki.analog.com/resources/eval/user-guides/ev-cog-ad3029lz/tools/hardware_usb)
-
++ [Windows 7 driver for MIMXRT1060-EVK](https://community.nxp.com/t5/i-MX-RT/Windows-7-driver-for-MIMXRT1060-EVK/td-p/788409)
 
 # OpenOCD
 
