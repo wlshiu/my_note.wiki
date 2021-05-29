@@ -81,6 +81,8 @@ https://www.tenlong.com.tw/products/9789863125501)
 + [Windows下搭建GCC + Eclipse + OpenOCD的ARM開發環境](https://www.itread01.com/content/1548369366.html)
 + [wireless-esp8266-dap](http://phoenix.yizimg.com/windowsair/wireless-esp8266-dap)
 + [ xjtuecho/CMSIS-DAP](https://github.com/xjtuecho/CMSIS-DAP)
++ [Driver Installation for On-board Debugger (CMSIS DAP)](https://wiki.analog.com/resources/eval/user-guides/ev-cog-ad3029lz/tools/hardware_usb)
+
 
 # OpenOCD
 
