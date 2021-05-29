@@ -95,6 +95,7 @@ https://www.tenlong.com.tw/products/9789863125501)
 + [用 openocd 除錯 STM32F103](https://www.gushiciku.cn/pl/gV6k/zh-tw)
 + [STM32 OpenOCD調試](https://www.itread01.com/content/1519820407.html)
 + [CMSIS-DAP和openOCD那些事](https://zhuanlan.zhihu.com/p/32675926)
++ [nabilt/STM32F4-Discovery-Firmware](https://github.com/nabilt/STM32F4-Discovery-Firmware)
 
 ## EmBitz
 + [CMSIS-DAP with EmBitz](http://wiki.geniekits.com/usb_express/cmsis-dap)
