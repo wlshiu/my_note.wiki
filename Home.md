@@ -98,6 +98,7 @@ https://www.tenlong.com.tw/products/9789863125501)
 + [STM32 - Einstieg mit Em::Blocks](https://www.mikrocontroller.net/articles/STM32_-_Einstieg_mit_Em::Blocks)
 + [ evark/cbp-mbed](https://github.com/evark/cbp-mbed/tree/master/stm32)
 + [ evark/cbp-halmx](https://github.com/evark/cbp-halmx/tree/master/stm32)
++ [ GenieKits/CMSIS-DAP_on_STM32_with_EmBitz](https://github.com/GenieKits/CMSIS-DAP_on_STM32_with_EmBitz)
 
 ## SWO
 + [基於ARM Cortex-M和Eclipse的SWO單總線輸出](https://blog.csdn.net/foxclever/article/details/80893319)
