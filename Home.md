@@ -79,6 +79,8 @@ https://www.tenlong.com.tw/products/9789863125501)
 + [OpenOCD 與 STM32](https://loserembedded.blogspot.com/2016/07/openocd-stm32.html)
 + [CMSIS-DAP和openOCD那些事](https://www.twblogs.net/a/5b7e4e7b2b7177683856888b)
 + [Windows下搭建GCC + Eclipse + OpenOCD的ARM開發環境](https://www.itread01.com/content/1548369366.html)
++ [wireless-esp8266-dap](http://phoenix.yizimg.com/windowsair/wireless-esp8266-dap)
+
 
 # OpenOCD
 
