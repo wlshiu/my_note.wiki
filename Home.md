@@ -846,7 +846,8 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
 + [picotui](https://github.com/pfalcon/picotui)
 + [termdiff](http://furius.ca/xxdiff/bin/termdiff)
 + [Ubuntu 18.04將Python3設定為Python預設版本](https://www.it145.com/9/15405.html)
-
++ [將你的python code 打包 - pyinstaller](https://peaceful0907.medium.com/%E5%B0%87%E4%BD%A0%E7%9A%84python-code-%E6%89%93%E5%8C%85-pyinstaller-6777d0e06f58)
++ [【Python】使用 PyInstaller 將 Python打包成 exe 檔](https://medium.com/pyladies-taiwan/python-%E5%B0%87python%E6%89%93%E5%8C%85%E6%88%90exe%E6%AA%94-32a4bacbe351)
 
 
 # Word
