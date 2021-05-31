@@ -98,12 +98,16 @@ https://www.tenlong.com.tw/products/9789863125501)
 + [nabilt/STM32F4-Discovery-Firmware](https://github.com/nabilt/STM32F4-Discovery-Firmware)
 
 ## EmBitz
-+ [CMSIS-DAP with EmBitz](http://wiki.geniekits.com/usb_express/cmsis-dap)
++ [Implement CMSIS-DAP on STM32F103C8](http://wiki.geniekits.com/usb_express/cmsis-dap)
++ [用STM32F103C8芯片做一個CMSIS-DAP調試器](http://wiki.geniekits.com/zh/usb_express/cmsis-dap)
 + [xPack OpenOCD v0.11.0-1](https://github.com/wlshiu/my_note/wiki/Home/_edit)
 + [STM32 - Einstieg mit Em::Blocks](https://www.mikrocontroller.net/articles/STM32_-_Einstieg_mit_Em::Blocks)
 + [ evark/cbp-mbed](https://github.com/evark/cbp-mbed/tree/master/stm32)
 + [ evark/cbp-halmx](https://github.com/evark/cbp-halmx/tree/master/stm32)
 + [ GenieKits/CMSIS-DAP_on_STM32_with_EmBitz](https://github.com/GenieKits/CMSIS-DAP_on_STM32_with_EmBitz)
++ [Bare Metal STM32 Development on Windows](https://www.dalbert.net/?p=544)
++ [How to use ADICUP360 with EmBitz](https://ez.analog.com/analog-microcontrollers/precision-microcontrollers/w/documents/2306/how-to-use-adicup360-with-embitz)
+
 
 ## SWO
 + [基於ARM Cortex-M和Eclipse的SWO單總線輸出](https://blog.csdn.net/foxclever/article/details/80893319)
