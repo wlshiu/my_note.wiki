@@ -1161,3 +1161,6 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
 + [ISP與IAP的區別](https://blog.csdn.net/shenye1141664884/article/details/8514433?utm_medium=distribute.pc_relevant.none-task-blog-2%7Edefault%7EBlogCommendFromBaidu%7Edefault-14.control&depth_1-utm_source=distribute.pc_relevant.none-task-blog-2%7Edefault%7EBlogCommendFromBaidu%7Edefault-14.control)
 + [ISP與IAP, 寫在一起就是一家人?](https://kknews.cc/zh-tw/tech/969553j.html)
 + [STM32 + IAP + Ymodem完美結合](https://blog.csdn.net/ybhuangfugui/article/details/107053833)
+
+# TensorFlow
++ [TensorFlow Lite開發手冊](https://blog.csdn.net/weixin_42499236/category_9446025.html)
