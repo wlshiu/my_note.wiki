@@ -857,7 +857,7 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
 + [[筆記] Python3 Portable 免管理員權限版本](https://smlpoints.com/notes-python3-install-portable-version.html)
 + [將你的python code 打包 - pyinstaller](https://peaceful0907.medium.com/%E5%B0%87%E4%BD%A0%E7%9A%84python-code-%E6%89%93%E5%8C%85-pyinstaller-6777d0e06f58)
 + [【Python】使用 PyInstaller 將 Python打包成 exe 檔](https://medium.com/pyladies-taiwan/python-%E5%B0%87python%E6%89%93%E5%8C%85%E6%88%90exe%E6%AA%94-32a4bacbe351)
-
++ [用PySimpleGUI和pyserial輕鬆組建微控制器的上位機控制系統](https://www.itread01.com/content/1544671475.html)
 
 # Word
 
