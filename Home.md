@@ -1162,5 +1162,9 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
 + [ISP與IAP, 寫在一起就是一家人?](https://kknews.cc/zh-tw/tech/969553j.html)
 + [STM32 + IAP + Ymodem完美結合](https://blog.csdn.net/ybhuangfugui/article/details/107053833)
 
+## VCP
++ [STM Virtual COM Port](https://youboook.pixnet.net/blog/post/97750184)
++ [STM32_USB_VCP驅動問題](https://blog.csdn.net/qq_17622851/article/details/52523841)
+
 # TensorFlow
 + [TensorFlow Lite開發手冊](https://blog.csdn.net/weixin_42499236/category_9446025.html)
