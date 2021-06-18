@@ -531,6 +531,10 @@ $ make
     ```
 + [objdump](http://redmilk525study.blogspot.com/2014/11/objdump.html)
 + [那些真心煩人的GCC error/warning](https://apc999blog.wordpress.com/2012/05/31/linux%E9%82%A3%E4%BA%9B%E7%9C%9F%E5%BF%83%E7%83%A6%E4%BA%BA%E7%9A%84gcc-errorwarning/)
++ [你所不知道的 C 語言：編譯器和最佳化原理篇](https://hackmd.io/@sysprog/c-compiler-optimization)
++ [開啟Link Time Optimization(LTO)後到底有什麼優化？](https://www.jianshu.com/p/58fef052291a)
++ [gcc/g++編譯優化選項（一）](https://blog.csdn.net/hit_090420216/article/details/44900215?utm_medium=distribute.pc_relevant.none-task-blog-2%7Edefault%7EBlogCommendFromBaidu%7Edefault-6.control&depth_1-utm_source=distribute.pc_relevant.none-task-blog-2%7Edefault%7EBlogCommendFromBaidu%7Edefault-6.control)
+
 
 # linkscript
 + [linker script 簡單教學](https://evshary.github.io/2018/06/02/linker-script-%E7%B0%A1%E5%96%AE%E6%95%99%E5%AD%B8/)
