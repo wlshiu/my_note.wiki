@@ -100,6 +100,8 @@ https://www.tenlong.com.tw/products/9789863125501)
 + [STM32 OpenOCD調試](https://www.itread01.com/content/1519820407.html)
 + [CMSIS-DAP和openOCD那些事](https://zhuanlan.zhihu.com/p/32675926)
 + [nabilt/STM32F4-Discovery-Firmware](https://github.com/nabilt/STM32F4-Discovery-Firmware)
++ [*OpenOCD學習筆記 2-運行](https://blog.csdn.net/pq113_6/article/details/106432230)
+
 
 ## EmBitz
 + [Implement CMSIS-DAP on STM32F103C8](http://wiki.geniekits.com/usb_express/cmsis-dap)
