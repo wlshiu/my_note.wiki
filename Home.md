@@ -889,6 +889,10 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
 + [系統移植的四大步驟](https://blog.csdn.net/qq_24341965/article/details/72730876?utm_medium=distribute.pc_relevant.none-task-blog-baidujs_title-12&spm=1001.2101.3001.4242)
 + [該知道如何計算CPU使用率（附代碼）](https://www.eet-china.com/mp/a18827.html)
 
+## SW_UART
++ [williamlai/software_uart])(https://github.com/williamlai/software_uart/blob/master/amb1_sdk_patch/component/common/application/sw_uart/sw_uart.c)
+    > [使用 GPIO 實作 Software UART](https://medium.com/@redmilk/%E4%BD%BF%E7%94%A8-gpio-%E5%AF%A6%E4%BD%9C-software-uart-737e217a1d99)
+
 ## SW_SPI
 
 + [spiflash/attiny/spi_sw.c](https://github.com/jensh/spiflash/blob/master/attiny/spi_sw.c)
