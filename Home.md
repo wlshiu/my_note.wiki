@@ -1161,8 +1161,9 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
 + [Zadig - USB driver installation made easy](https://zadig.akeo.ie/)
 + [pbatard/libwdi](https://github.com/pbatard/libwdi)
 + [USB 协议中文版](https://github.com/yuyichao/cs-doc/tree/master/Communication/USB/Protocol/USB%20协议中文版)
-+ [如何使用WinUSB与USB设备通信](https://www.cnblogs.com/shangdawei/archive/2013/04/17/3026394.html)
++ [如何使用 WinUSB 與 USB 設備(USBDevice)通信](https://www.cnblogs.com/shangdawei/archive/2013/04/17/3026394.html)
 + [如何使用WinUSB与USB设备通信.pdf](https://leonlee.files.wordpress.com/2018/05/winusb_howtoe4b8ade69687e78988.pdf)
++ [libusb win32簡介以及應用](https://blog.csdn.net/weijory/article/details/80943950)
 
 ## Xmodem
 + [XModem協議](https://blog.csdn.net/mcgrady_tracy/article/details/14522263)
