@@ -90,7 +90,8 @@ https://www.tenlong.com.tw/products/9789863125501)
 + [stlink-org/stlink](https://github.com/stlink-org/stlink)
     > reference USB control and GDB protocol
 + [玩轉DAPLINK](http://www.armbbs.cn/forum.php?mod=forumdisplay&fid=61&filter=typeid&typeid=312)
-
++ [自己動手做仿真器](https://www.muselab-tech.com/zi-ji-dong-shou/)
++ [自制超迷你CMSIS-DAP下載器](https://yltzdhbc.top/CMSIS-DAP-Mini/)
 
 # OpenOCD
 
