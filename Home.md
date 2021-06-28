@@ -873,6 +873,7 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
     - [python庫介紹-PySimpleGUI-簡單的GUI開發工具](https://zhuanlan.zhihu.com/p/88665288)
     - [十分钟写一个python软件，Python最好学习的gui库-pysimplegui](https://zhuanlan.zhihu.com/p/358423020)
     - [*PySimpleGUI Ver 3.4.0](http://pythonic.zoomquiet.top/data/20180919091955/index.html)
+    - [**jumpcutter + PySimpleGUI](https://githubmemory.com/repo/PySimpleGUI/jumpcutter)
 + [*PySimpleGUI-exemaker](https://pypi.org/project/pysimplegui-exemaker/)
 
 # Word
