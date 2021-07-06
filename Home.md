@@ -105,6 +105,10 @@ https://www.tenlong.com.tw/products/9789863125501)
 + [nabilt/STM32F4-Discovery-Firmware](https://github.com/nabilt/STM32F4-Discovery-Firmware)
 + [*OpenOCD學習筆記 2-運行](https://blog.csdn.net/pq113_6/article/details/106432230)
 + [*OpenOCD/CMSIS-DAP Debugging with Eclipse and without an IDE](https://mcuoneclipse.com/2015/03/22/openocdcmsis-dap-debugging-with-eclipse-and-without-an-ide/)
++ [* duskwuff/stm32f103-example](https://github.com/duskwuff/stm32f103-example)
+
+
+
 
 ## EmBitz
 + [Implement CMSIS-DAP on STM32F103C8](http://wiki.geniekits.com/usb_express/cmsis-dap)
