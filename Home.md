@@ -4,6 +4,7 @@ Welcome to the my_note wiki!
 + [O365_CN](https://portal.partner.microsoftonline.cn )
 + [STM32 printf and scanf function redirection](https://programming.vip/docs/stm32-printf-and-scanf-function-redirection.html)
 + [STM32CubeF1](https://github.com/STMicroelectronics/STM32CubeF1)
++ [野火stm32f103](https://github.com/Embedfire-stm32f103-badao)
 + [Deep learning 深度學習必讀 - Keras 大神帶你用 Python 實作 (Deep Learning with Python)](
 https://www.tenlong.com.tw/products/9789863125501)
 + [Raspbian Mirrors yzu](ftp.yzu.edu.tw/Linux/raspbian/raspbian/pool/main/)
