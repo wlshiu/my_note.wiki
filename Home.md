@@ -33,6 +33,13 @@ https://www.tenlong.com.tw/products/9789863125501)
 + [Markdown線上編輯器 MdEditor](https://www.mdeditor.tw/)
 + [markdownpad2](http://markdownpad.com/)
 
+# sourece code 分析
++ [簡介 perf_events 與 Call Graph](https://zh-blog.logan.tw/2019/10/06/intro-to-perf-events-and-call-graph/)
++ [運用 gprof + graphviz 學習 Open Source](https://goodspeedlee.blogspot.com/2016/09/gprof-graphviz-open-source.html)
++ [運用 gprof + graphviz 學習 Open Source (續)](https://goodspeedlee.blogspot.com/2016/09/gprof-graphviz-open-source_5.html)
++ [程式海中的救生圈 cflow/callgraph](https://goodspeedlee.blogspot.com/2018/01/blog-post_23.html)
+
+
 ## stm32f103
 + [stm32f103-sw4stm32(examples)](https://github.com/yohanes-erwin/stm32f103-sw4stm32)
 + [STM32 printf and scanf function redirection](https://programming.vip/docs/stm32-printf-and-scanf-function-redirection.html)
