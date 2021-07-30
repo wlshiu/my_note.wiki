@@ -87,7 +87,7 @@ https://www.tenlong.com.tw/products/9789863125501)
 + [Software Packs](https://www.keil.com/dd2/pack/)
 + [【STM32F103筆記】一、搭建開發環境](https://www.shangmayuan.com/a/a7861e37fb444bb3a2e2c1d0.html)
 + [STM23程序下載與仿真調試](https://zhuanlan.zhihu.com/p/378704446)
-
++ [對於stm32仿真器下載程序事常見的問題（No Target Connected 錯誤和SWD/JTAG Communication Failure錯誤）解決方案。](https://blog.csdn.net/weixin_44386927/article/details/110149607?utm_medium=distribute.pc_relevant.none-task-blog-2%7Edefault%7EBlogCommendFromMachineLearnPai2%7Edefault-5.base&depth_1-utm_source=distribute.pc_relevant.none-task-blog-2%7Edefault%7EBlogCommendFromMachineLearnPai2%7Edefault-5.base)
 
 ## DAP-Link
 + [STM32高階開發(16)-CMSIS DAP除錯工程](https://www.itread01.com/content/1548614175.html)
