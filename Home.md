@@ -81,6 +81,7 @@ https://www.tenlong.com.tw/products/9789863125501)
 + [ARM_Cortex-M4F_Instruction_Summary](https://www.cse.scu.edu/~dlewis/book3/docs/ARM_Cortex-M4F_Instruction_Summary.pdf)
 + [淺談優先權，從ARM Cortex-M到FreeRTOS設定](https://opass.logdown.com/tags/ARM)
 + [Cortex-M3 權威指南 - 中文](http://www.szcdxkmcu.com/PIC/PIC/CM3%E6%9D%83%E5%A8%81%E6%8C%87%E5%8D%97CnR2.pdf)
++ [*Cortex-M resources](https://community.arm.com/developer/ip-products/processors/b/processors-ip-blog/posts/cortex-m-resources)
 
 ## Keil-C
 
