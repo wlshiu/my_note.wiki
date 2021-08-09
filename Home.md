@@ -82,8 +82,10 @@ https://www.tenlong.com.tw/products/9789863125501)
 + [淺談優先權，從ARM Cortex-M到FreeRTOS設定](https://opass.logdown.com/tags/ARM)
 + [Cortex-M3 權威指南 - 中文](http://www.szcdxkmcu.com/PIC/PIC/CM3%E6%9D%83%E5%A8%81%E6%8C%87%E5%8D%97CnR2.pdf)
 + [*Cortex-M resources](https://community.arm.com/developer/ip-products/processors/b/processors-ip-blog/posts/cortex-m-resources)
-+ [Automatic CPU testing with Embench](https://antmicro.com/blog/2020/09/automatic-cpu-testing-with-embench/)
 
+## CPU benchmark
++ [Automatic CPU testing with Embench](https://antmicro.com/blog/2020/09/automatic-cpu-testing-with-embench/)
++ [微控制器CPU性能測試基準(EEMBC-CoreMark)](https://www.cnblogs.com/henjay724/p/8729364.html)
 
 ## Keil-C
 
