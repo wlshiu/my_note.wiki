@@ -1224,4 +1224,4 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
 # CDCE913
 + [CDCE913產生任意頻率](https://www.shuzhiduo.com/A/x9J2klW56o/)
 + [Lampus/cdce913](https://github.com/Lampus/cdce913)
-
++ [時鐘合成芯片-CDCE913-Linux驅動調試](https://www.cxyzjd.com/article/weixin_40407893/103121151)
