@@ -1220,3 +1220,8 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
 # TensorFlow
 + [TensorFlow Lite開發手冊](https://blog.csdn.net/weixin_42499236/category_9446025.html)
 + [利用適用於微控制器和CMSIS-NN的TensorFlow Lite加速對Arm微控制器的推理](https://aijishu.com/a/1060000000197865)
+
+# CDCE913
++ [CDCE913產生任意頻率](https://www.shuzhiduo.com/A/x9J2klW56o/)
++ [Lampus/cdce913](https://github.com/Lampus/cdce913)
+
