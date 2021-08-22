@@ -42,6 +42,7 @@ https://www.tenlong.com.tw/products/9789863125501)
 + [繪製函式呼叫圖（call graph）（2）：cflow graphviz](https://codertw.com/%E7%A8%8B%E5%BC%8F%E8%AA%9E%E8%A8%80/435508/)
 
 ## HDSC
++ [*hdscmcu](https://github.com/hdscmcu)
 + [yanjainxiong/HDMCU_ZLG](https://github.com/yanjainxiong/HDMCU_ZLG)
 
 ## stm32f103
