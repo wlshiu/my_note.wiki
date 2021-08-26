@@ -51,6 +51,8 @@ https://www.tenlong.com.tw/products/9789863125501)
 + [STM32CubeF1](https://github.com/STMicroelectronics/STM32CubeF1)
 + [野火stm32f103](https://github.com/Embedfire-stm32f103-badao)
 + [nickfox-taterli/spiffs-stm32](https://github.com/nickfox-taterli/spiffs-stm32)
++ [野火-stm32f103](https://github.com/Embedfire-stm32f103-zhinanzhe)
+    - [ebf_stm32f103_zhinanzhe_std_code](https://github.com/Embedfire-stm32f103-zhinanzhe/ebf_stm32f103_zhinanzhe_std_code)
 
 
 ## eMMC
