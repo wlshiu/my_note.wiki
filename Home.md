@@ -50,6 +50,7 @@ https://www.tenlong.com.tw/products/9789863125501)
 + [STM32 printf and scanf function redirection](https://programming.vip/docs/stm32-printf-and-scanf-function-redirection.html)
 + [STM32CubeF1](https://github.com/STMicroelectronics/STM32CubeF1)
 + [野火stm32f103](https://github.com/Embedfire-stm32f103-badao)
++ [nickfox-taterli/spiffs-stm32](https://github.com/nickfox-taterli/spiffs-stm32)
 
 
 ## eMMC
