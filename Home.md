@@ -587,6 +587,8 @@ $ make
 + [KEIL MDK 5.33版本 橫空出世 歡迎品鑑](https://www.stmcu.org.cn/module/forum/thread-608664-1-1.html)
 
 # VIM
++ [Vim 8 中 C/C++ 符號索引：GTags 篇](https://zhuanlan.zhihu.com/p/36279445)
++ [ludovicchabant/vim-gutentags](https://github.com/ludovicchabant/vim-gutentags)
 + [vimdiff，哪裡不同找哪裡，合併衝突也可以](https://zhuanlan.zhihu.com/p/67690508)
 + [vim8 C/C++ IDE开发环境配置](http://oenhan.com/vim8-c-ide-plugin-vimrc)
 + [使用Vim作为Git mergetool的高效方法](https://www.ctolib.com/samoshkin-vim-mergetool.html)
