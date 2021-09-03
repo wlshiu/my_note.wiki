@@ -4,6 +4,18 @@ typedef struct sh_io_desc
     int (*sh_read)();
     int (*sh_write)();
 } sh_io_desc_t;
+
+void foo()
+{
+    union {
+        uint32_t   value;
+        float      fvalue;
+    } v;
+    
+    v.fvalue = 3.14;
+    printf("%d\n", v.value);
+
+}
 ```
 
 ```c
