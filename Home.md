@@ -587,7 +587,11 @@ $ make
 + [KEIL MDK 5.33版本 橫空出世 歡迎品鑑](https://www.stmcu.org.cn/module/forum/thread-608664-1-1.html)
 
 # VIM
-+ [線上文件](https://yianwillis.github.io/vimcdoc/doc/help.html)
++ DOC
+    - [線上文件](https://yianwillis.github.io/vimcdoc/doc/help.html)
+    - [vim的幾種模式和按鍵映射](https://haoxiang.org/2011/09/vim-modes-and-mappin/)
+    - [常用Vim命令及實用Vim按鍵對映配置詳解(2019年最新)](https://www.gushiciku.cn/pl/p8JR/zh-tw)
+    - [Vim按鍵映射高級技巧](https://zhuanlan.zhihu.com/p/38150203)
 + [Vim 8 中 C/C++ 符號索引：GTags 篇](https://zhuanlan.zhihu.com/p/36279445)
 + [ludovicchabant/vim-gutentags](https://github.com/ludovicchabant/vim-gutentags)
 + [vimdiff，哪裡不同找哪裡，合併衝突也可以](https://zhuanlan.zhihu.com/p/67690508)
