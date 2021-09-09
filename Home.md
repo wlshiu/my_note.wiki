@@ -609,6 +609,9 @@ $ make
 
     :diffupdate    強制更新頁面
     ```
++ [Diff Selections, Files, Directories and Git History with Vim](https://www.youtube.com/watch?v=IL1ktpzfT8E)
++ [比較兩個文件中的兩個部分，而不是整個文件](https://qastack.cn/superuser/414887/vim-diff-two-sections-in-two-files-but-not-the-entire-file)
+
 
 # GIT
 + [Git 進階應用 Submodule 與 Subtree](https://blog.puckwang.com/post/2020/git-submodule-vs-subtree/)
