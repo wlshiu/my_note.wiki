@@ -621,6 +621,8 @@ $ make
 # GIT
 + [Git 進階應用 Submodule 與 Subtree](https://blog.puckwang.com/post/2020/git-submodule-vs-subtree/)
 + [Git 如何產生Personal access tokens](https://dotblogs.com.tw/CYLcode/2020/06/15/102853)
++ [Windows上的Git：你如何設置合並工具](https://www.codenong.com/426026/)
+
 
 # MISC
 + [終端共享神器tmate簡明教程](https://www.cnblogs.com/idorax/p/12380758.html)
