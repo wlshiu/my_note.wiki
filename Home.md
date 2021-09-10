@@ -283,6 +283,7 @@ killall qemu-system-arm
     - [LiteOS-任務篇-源碼分析-任務調度函數](https://codingnote.cc/zh-hk/p/237578/)
     - [【LiteOS】LiteOS移植教程(STM32F103C8+MDK)](https://blog.csdn.net/llb19900510/article/details/101642957)
     - [漫談LiteOS之開發板-LiteOS移植（基於GD32450i-EVAL）](https://www.cnblogs.com/hwiot/p/12762207.html)
+    - [LiteOS-移植篇](https://www.gushiciku.cn/pl/pudy/zh-tw)
 
 + AliOS
     - [AliOS Things](https://github.com/LiteOS/LiteOS)
