@@ -42,6 +42,10 @@ Welcome to the my_note wiki!
 # CPU
 ----
 
+## Open Resource
++ [RISC-V](https://github.com/riscv)
++ [Arm Software](https://github.com/ARM-software)
+
 ## ARM
 + [Is there a cache in the ARM Cortex-M4?](https://stackoverflow.com/questions/57377260/is-there-a-cache-in-the-arm-cortex-m4)
 + [ARM Cortex-M33 (ARMv8-M) Keil Simulator Demo](https://www.freertos.org/RTOS-Cortex-M33-Keil-Simulator.html)
@@ -160,16 +164,15 @@ Welcome to the my_note wiki!
 # MCU vendor
 ----
 
-## github
+## Open Source (github)
 + [STMicroelectronics](https://github.com/STMicroelectronics)
-+ [Arm Software](https://github.com/ARM-software)
++ [Espressif Systems](https://github.com/espressif)
 + [Strange Lab](https://github.com/strange-lab)
 + [Embedfire-stm32f103-zhinanzhe 野火](https://github.com/Embedfire-stm32f103-zhinanzhe)
-
-
++ [iComm-semi](https://github.com/icomm-semi)
++ [hdscmcu](https://github.com/hdscmcu)
 
 ## HDSC
-+ [*hdscmcu](https://github.com/hdscmcu)
 + [yanjainxiong/HDMCU_ZLG](https://github.com/yanjainxiong/HDMCU_ZLG)
 
 ## STM32
@@ -794,7 +797,7 @@ killall qemu-system-arm
 + [開啟Link Time Optimization(LTO)後到底有什麼優化？](https://www.jianshu.com/p/58fef052291a)
 + [gcc/g++編譯優化選項（一）](https://blog.csdn.net/hit_090420216/article/details/44900215?utm_medium=distribute.pc_relevant.none-task-blog-2%7Edefault%7EBlogCommendFromBaidu%7Edefault-6.control&depth_1-utm_source=distribute.pc_relevant.none-task-blog-2%7Edefault%7EBlogCommendFromBaidu%7Edefault-6.control)
 
-# GDB
+## GDB
 + GDB 插件
     - [GDB實用插件 peda gef gdbinit 全解](https://blog.csdn.net/qq_44925149/article/details/89499105?utm_medium=distribute.pc_relevant.none-task-blog-baidujs_title-0&spm=1001.2101.3001.4242)
     - [GDB dashboard](https://github.com/cyrus-and/gdb-dashboard)
@@ -872,7 +875,7 @@ $ make
 + [Windows上的Git：你如何設置合並工具](https://www.codenong.com/426026/)
 + [(分享)濱野純訪談：為什麼 Google 接管開發 Git 2.0 了？](http://jdev.tw/blog/5359/hamano-interview-git-2-0)
 
-# SVN
+## SVN
 + [SVN 基本指令教學](https://blog.longwin.com.tw/2007/07/svn_tutorial_2007/)
 
 
@@ -1319,7 +1322,7 @@ typedef struct state_node {
 
 # External IC
 
-# CDCE913
+## CDCE913
 + [CDCE913產生任意頻率](https://www.shuzhiduo.com/A/x9J2klW56o/)
 + [Lampus/cdce913](https://github.com/Lampus/cdce913)
 + [時鐘合成芯片-CDCE913-Linux驅動調試](https://www.cxyzjd.com/article/weixin_40407893/103121151)
