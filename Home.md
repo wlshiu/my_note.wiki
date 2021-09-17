@@ -261,7 +261,7 @@ killall qemu-system-arm
 + [*Picovoice/wake-word-benchmark](https://github.com/Picovoice/wake-word-benchmark)
 + [The Best 7 Free and Open Source Speech Recognition Software Solutions](https://www.goodfirms.co/blog/best-free-open-source-speech-recognition-software)
 + [squix78/esp32-tensorflow-microspeech](https://github.com/squix78/esp32-tensorflow-microspeech)
-
++ [*tflu-kws-cortex-m](https://github.com/ARM-software/ML-examples/tree/master/tflu-kws-cortex-m)
 
 # ICE
 ----
