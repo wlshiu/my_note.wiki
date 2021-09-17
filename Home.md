@@ -171,6 +171,7 @@ Welcome to the my_note wiki!
 + [Embedfire-stm32f103-zhinanzhe 野火](https://github.com/Embedfire-stm32f103-zhinanzhe)
 + [iComm-semi](https://github.com/icomm-semi)
 + [hdscmcu](https://github.com/hdscmcu)
++ [Nuvoton Technology](https://github.com/OpenNuvoton)
 
 ## HDSC
 + [yanjainxiong/HDMCU_ZLG](https://github.com/yanjainxiong/HDMCU_ZLG)
