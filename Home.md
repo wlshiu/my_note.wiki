@@ -245,6 +245,7 @@ killall qemu-system-arm
 
 # Machine Learning (ML)
 ----
++ [Neural Network on Microcontroller](https://github.com/majianjia/nnom)
 
 ## TensorFlow
 + [TensorFlow Lite開發手冊](https://blog.csdn.net/weixin_42499236/category_9446025.html)
