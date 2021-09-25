@@ -176,6 +176,7 @@ Welcome to the my_note wiki!
     - [DMA PL230](https://github.com/SiliconLabs/peripheral_examples/tree/master/series0/dma)
     - [ldma](https://github.com/SiliconLabs/peripheral_examples/tree/master/series1/ldma)
     - [ldma_single_transfer](https://github.com/SiliconLabs/gos-emlib-examples/tree/master/ldma_single_transfer)
+    - [Gecko SDK](https://github.com/SiliconLabs/sdk_support)
 
 
 ## HDSC
