@@ -172,6 +172,10 @@ Welcome to the my_note wiki!
 + [iComm-semi](https://github.com/icomm-semi)
 + [hdscmcu](https://github.com/hdscmcu)
 + [Nuvoton Technology](https://github.com/OpenNuvoton)
++ [Silicon Labs](https://github.com/orgs/SiliconLabs/repositories?page=1)
+    - [DMA PL230](https://github.com/SiliconLabs/peripheral_examples/tree/master/series0/dma)
+
+
 
 ## HDSC
 + [yanjainxiong/HDMCU_ZLG](https://github.com/yanjainxiong/HDMCU_ZLG)
