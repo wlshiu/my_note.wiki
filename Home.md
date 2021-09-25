@@ -174,7 +174,7 @@ Welcome to the my_note wiki!
 + [Nuvoton Technology](https://github.com/OpenNuvoton)
 + [Silicon Labs](https://github.com/orgs/SiliconLabs/repositories?page=1)
     - [DMA PL230](https://github.com/SiliconLabs/peripheral_examples/tree/master/series0/dma)
-
+    - [ldma](https://github.com/SiliconLabs/peripheral_examples/tree/master/series1/ldma)
 
 
 ## HDSC
