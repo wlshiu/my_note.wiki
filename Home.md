@@ -177,6 +177,7 @@ Welcome to the my_note wiki!
     - [ldma](https://github.com/SiliconLabs/peripheral_examples/tree/master/series1/ldma)
     - [ldma_single_transfer](https://github.com/SiliconLabs/gos-emlib-examples/tree/master/ldma_single_transfer)
     - [Gecko SDK](https://github.com/SiliconLabs/sdk_support)
+    - [EFM32-Library](https://github.com/hrshygoodness/EFM32-Library)
 
 
 ## HDSC
