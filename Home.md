@@ -286,7 +286,8 @@ killall qemu-system-arm
 + [MDK5 Software Packs](https://www.keil.com/dd2/Pack/)
 + [Keil uVision5 V5.26 中文免費版](https://www.xingguxiazai.com/snetwork/6674.html)
 + [KEIL MDK 5.33版本 橫空出世 歡迎品鑑](https://www.stmcu.org.cn/module/forum/thread-608664-1-1.html)
-
++ SVD
+    - [openocd-svd](https://github.com/esynr3z/openocd-svd)
 
 ## DAP-Link
 + [STM32高階開發(16)-CMSIS DAP除錯工程](https://www.itread01.com/content/1548614175.html)
