@@ -456,6 +456,10 @@ killall qemu-system-arm
 
 
 ## RT-Thread
++ github
+    - [RT-Thread](https://github.com/RT-Thread)
+    - [The packages repositories of RT-Thread](https://github.com/RT-Thread-packages)
+
 + [RT-Thread Nano 移植原理](https://www.rt-thread.org/document/site/tutorial/nano/nano-port-principle/an0044-nano-port-principle/)
 + [RT-Thread 小記憶體動態管理](https://hackmd.io/@luswdev/rt-thread-mem-small)
 + [RT-Thread 文檔中心](https://www.rt-thread.org/document/site/)
