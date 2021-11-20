@@ -255,6 +255,7 @@ killall qemu-system-arm
 + [Neural Network on Microcontroller-github](https://github.com/majianjia/nnom)
 + [Simple Neural Network on MCUs](https://www.hackster.io/news/simple-neural-network-on-mcus-a7cbd3dc108c)
 + [机器学习100天](https://github.com/MLEveryday/100-Days-Of-ML-Code)
++ [演算法筆記-Convolution](http://web.ntnu.edu.tw/~algo/Convolution.html#1)
 
 ## uTensor
 + [uTensor - github](https://github.com/uTensor)
