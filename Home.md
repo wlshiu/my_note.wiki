@@ -254,6 +254,16 @@ killall qemu-system-arm
 ----
 + [Neural Network on Microcontroller-github](https://github.com/majianjia/nnom)
 + [Simple Neural Network on MCUs](https://www.hackster.io/news/simple-neural-network-on-mcus-a7cbd3dc108c)
++ [机器学习100天](https://github.com/MLEveryday/100-Days-Of-ML-Code)
+
+## uTensor
++ [uTensor - github](https://github.com/uTensor)
+
+## Caffe
++ [Caffe - github](https://github.com/BVLC/caffe)
+
+## Keras
++ [Keras - github](https://github.com/keras-team)
 
 ## TensorFlow
 + [TensorFlow Lite開發手冊](https://blog.csdn.net/weixin_42499236/category_9446025.html)
