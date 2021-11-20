@@ -252,7 +252,8 @@ killall qemu-system-arm
 
 # Machine Learning (ML)
 ----
-+ [Neural Network on Microcontroller](https://github.com/majianjia/nnom)
++ [Neural Network on Microcontroller-github](https://github.com/majianjia/nnom)
++ [Simple Neural Network on MCUs](https://www.hackster.io/news/simple-neural-network-on-mcus-a7cbd3dc108c)
 
 ## TensorFlow
 + [TensorFlow Lite開發手冊](https://blog.csdn.net/weixin_42499236/category_9446025.html)
