@@ -942,6 +942,14 @@ $ make
 + [RTOS文件系統對比：LittleFS Vs. SPIFFS](https://codingnote.cc/zh-tw/p/78625/)
 
 
+# QT
++ [Qt official Downloads](http://download.qt.io/archive/qt/)
++ [Qt](https://github.com/qt)
++ [QT-example](https://github.com/qt/qt5)
++ [Qt教程，Qt5編程入門教程(非常詳細)](http://c.biancheng.net/qt/)
++ [ Qt應用打包和發佈](https://www.twblogs.net/a/5c573f9fbd9eee06ee21dc7e)
++ [Qt5 Cadaques 正體中文版](https://ycheng.gitbooks.io/qt5_cadaques-zh_tw/content/)
+
 
 
 # MISC
