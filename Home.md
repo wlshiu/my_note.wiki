@@ -947,9 +947,9 @@ $ make
 + [Qt](https://github.com/qt)
 + [QT-example](https://github.com/qt/qt5)
 + [Qt教程，Qt5編程入門教程(非常詳細)](http://c.biancheng.net/qt/)
-+ [ Qt應用打包和發佈](https://www.twblogs.net/a/5c573f9fbd9eee06ee21dc7e)
++ [Qt應用打包和發佈](https://www.twblogs.net/a/5c573f9fbd9eee06ee21dc7e)
 + [Qt5 Cadaques 正體中文版](https://ycheng.gitbooks.io/qt5_cadaques-zh_tw/content/)
-
++ [Qt Creator使用教程(簡明版)](http://c.biancheng.net/view/3969.html)
 
 
 # MISC
