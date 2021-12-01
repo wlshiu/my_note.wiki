@@ -476,6 +476,7 @@ killall qemu-system-arm
 + github
     - [RT-Thread](https://github.com/RT-Thread)
     - [The packages repositories of RT-Thread](https://github.com/RT-Thread-packages)
+    - [IoT_Board](https://github.com/RT-Thread/IoT_Board)
 
 + [RT-Thread Nano 移植原理](https://www.rt-thread.org/document/site/tutorial/nano/nano-port-principle/an0044-nano-port-principle/)
 + [RT-Thread 小記憶體動態管理](https://hackmd.io/@luswdev/rt-thread-mem-small)
