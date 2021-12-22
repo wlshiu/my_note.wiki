@@ -70,6 +70,7 @@ C99
         return 0;
     }
     ```
+
 # Toolchain
 
 + `_write v.s _write_r`
@@ -96,6 +97,7 @@ C99
 
 
 # Cortex-M
+
 + get PC register
 
 ```c
@@ -108,6 +110,65 @@ C99
 }
 ```
 
++ `__libc_init_array()`
+
+    ```c
+    void
+    __libc_init_array (void)
+    {
+      size_t count;
+      size_t i;
+
+      count = __preinit_array_end - __preinit_array_start;
+      for (i = 0; i < count; i++)
+            __preinit_array_start[i]();
+
+      _init();
+
+      count = __init_array_end - __init_array_start;
+      for (i = 0; i < count; i++)
+            __init_array_start[i]();
+    }    
+    ```
+    
+    ```ld
+    /* link script */
+    SECTIONS
+    {
+        ...
+        
+        .preinit_array :
+        {
+            . = ALIGN(8);
+            PROVIDE_HIDDEN (__preinit_array_start = .);
+            KEEP (*(.preinit_array *))
+            PROVIDE_HIDDEN (__preinit_array_end = .);
+            . = ALIGN(8);
+        } > FLASH
+
+        .init_array :
+        {
+            . = ALIGN(8);
+            PROVIDE_HIDDEN (__init_array_start = .);
+            KEEP (*(SORT(.init_array.*)))
+            KEEP (*(.init_array *))
+            PROVIDE_HIDDEN (__init_array_end = .);
+            . = ALIGN(8);
+        } > FLASH
+
+        .fini_array :
+        {
+            . = ALIGN(8);
+            PROVIDE_HIDDEN (__fini_array_start = .);
+            KEEP (*(SORT(.fini_array.*)))
+            KEEP (*(.fini_array *))
+            PROVIDE_HIDDEN (__fini_array_end = .);
+            . = ALIGN(8);
+        } > FLASH
+
+        ...
+    }
+    ```
 
 # __attribute__
 
