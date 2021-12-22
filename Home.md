@@ -734,14 +734,23 @@ killall qemu-system-arm
     > 系統開發中，可能程序S想要完成某個操作（比如讀取某個文件），但其本身沒有這個權限, 所以S必須調用一個模塊X。
     X的作用是調用操作系統內核中用來讀取文件的模塊。
     所以編程語言中的系統調用也可以理解為一種stub
-+ [那些 libc 們](https://wdv4758h-notes.readthedocs.io/zh_TW/latest/libc.html)
-+ [musl libc](https://www.musl-libc.org)
-+ [klibc](https://mirrors.edge.kernel.org/pub/linux/libs/klibc/)
-+ [newlib](https://sourceware.org/newlib/)
-    - [關於newlib中的libgloss和libnosys](https://www.itread01.com/content/1544581291.html)
-    - [newlib And FreeRTOS](http://www.nadler.com/embedded/newlibAndFreeRTOS.html)
-        1. [Freertos- heap_useNewlib_ST](https://github.com/DRNadler/FreeRTOS_helpers)
-        1. [platform stm32](https://afi-git.jinr.ru/islepnev/bmc-rtos/-/tree/master/platform/stm32)
++ C standard library
+    - [那些 libc 們](https://wdv4758h-notes.readthedocs.io/zh_TW/latest/libc.html)
+    - [picolibc/picolibc: picolibc - a C library designed for embedded 32- and 64- bit systems.](https://github.com/picolibc/picolibc)
+        1. [嵌入式系統的輕量級C庫—PicoLibC - CNX Software中文站](https://cnx-software.cn/2021/09/27/lightweight-c-library-embedded-systems/)    
+    - [musl libc](http://musl.libc.org/)
+    - [klibc](https://mirrors.edge.kernel.org/pub/linux/libs/klibc/)
+    - [The Newlib Homepage](https://sourceware.org/newlib/)
+        1. [關於newlib中的libgloss和libnosys](https://www.itread01.com/content/1544581291.html)
+        1. [newlib And FreeRTOS](http://www.nadler.com/embedded/newlibAndFreeRTOS.html)
+            > + [Freertos- heap_useNewlib_ST](https://github.com/DRNadler/FreeRTOS_helpers)
+            > + [platform stm32](https://afi-git.jinr.ru/islepnev/bmc-rtos/-/tree/master/platform/stm32)
+    - [RCold/rclibc: A minimal implementation of the C standard library.](https://github.com/RCold/rclibc)
+    - [diet libc - a libc optimized for small size](http://www.fefe.de/dietlibc/)
+    - [Welcome to uClibc-ng! - Embedded C library](https://uclibc-ng.org/)
+    - [platform/bionic - Git at Google](https://android.googlesource.com/platform/bionic/)
+
+
 + [floating-point](http://www.cs.yale.edu/homes/aspnes/pinewiki/attachments/C(2f)FloatingPoint/float.c)
 
 + C 語言的呼叫慣例
