@@ -1085,6 +1085,7 @@ typedef struct state_node {
 + [基於 OpenCV 的人臉識別(強烈推薦)](https://blog.csdn.net/u013346007/article/details/50569626)
 + [基於OpenCV3實現人臉識別（實踐篇）](https://blog.csdn.net/qq_37791134/article/details/81385848?utm_medium=distribute.pc_relevant.none-task-blog-2%7Edefault%7EBlogCommendFromMachineLearnPai2%7Edefault-1.control&dist_request_id=1331978.13062.16186507623026041&depth_1-utm_source=distribute.pc_relevant.none-task-blog-2%7Edefault%7EBlogCommendFromMachineLearnPai2%7Edefault-1.control)
 + [基於深度學習識別人臉性別和年齡](https://iter01.com/147171.html)
++ [手部追蹤-youtube](https://www.youtube.com/watch?v=x4eeX7WJIuA)
 
 ## Camera
 
