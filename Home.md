@@ -961,7 +961,7 @@ $ make
 + [Qt應用打包和發佈](https://www.twblogs.net/a/5c573f9fbd9eee06ee21dc7e)
 + [Qt5 Cadaques 正體中文版](https://ycheng.gitbooks.io/qt5_cadaques-zh_tw/content/)
 + [Qt Creator使用教程(簡明版)](http://c.biancheng.net/view/3969.html)
-
++ [Qt 學習之路 2](https://www.devbean.net/2012/08/qt-study-road-2-catelog/)
 
 # MISC
 
