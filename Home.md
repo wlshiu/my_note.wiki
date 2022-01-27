@@ -1014,6 +1014,21 @@ typedef struct state_node {
 + [將msys2添加到鼠標右鍵且打開顯示當前路徑](https://www.pianshen.com/article/96481517468/)
 
 ## IAP
+
++ IAP/ISP/ICP
+    - ICP (In Circuit Program)
+        > 由 H/w 電路來支援燒錄, e.g. BIST
+
+    - ISP (In System Program)
+        > 由系統端來支援燒錄, 一般會是 bootloader 的腳色
+        >> 可以在 PROM 或是 Flash
+
+    - IAP (In Application Program)
+        > 由應用端來支援燒錄, 廠家可以從 APP 來決定如何使用自家的燒錄方式
+        > + 從 APP 下載 IAP 程序, 再切換到 IAP 程序來進行燒錄
+        > + 將想要更新的 img, 下載到 IAP 佔存
+        > + 其他
+
 + [ISP與IAP的區別](https://blog.csdn.net/shenye1141664884/article/details/8514433?utm_medium=distribute.pc_relevant.none-task-blog-2%7Edefault%7EBlogCommendFromBaidu%7Edefault-14.control&depth_1-utm_source=distribute.pc_relevant.none-task-blog-2%7Edefault%7EBlogCommendFromBaidu%7Edefault-14.control)
 + [ISP與IAP, 寫在一起就是一家人?](https://kknews.cc/zh-tw/tech/969553j.html)
 + [STM32 + IAP + Ymodem完美結合](https://blog.csdn.net/ybhuangfugui/article/details/107053833)
@@ -1032,7 +1047,18 @@ typedef struct state_node {
 ## ERP
 + [11 Best Open Source ERP Solution for Small & Medium Enterprises](https://wperp.com/68181/best-open-source-erp-solution/)
 
+## 無損壓縮
 
++ miniLZO
+    > 可用於 img 壓縮
+
+    - [無損壓縮算法專題——miniLZO](https://blog.csdn.net/qq_34254642/article/details/104717110)
+
++ UPX
+    > 可以對 `*.exe` 文件進行壓縮
+
+    - [official](https://upx.github.io/)
+    - [upx github](https://github.com/upx/upx)
 
 # IoT
 + [百度物接入IoT Hub](https://www.cnblogs.com/ibrahim/p/baidu-iot-hub.html)
