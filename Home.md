@@ -1053,6 +1053,7 @@ typedef struct state_node {
     > 可用於 img 壓縮
 
     - [無損壓縮算法專題——miniLZO](https://blog.csdn.net/qq_34254642/article/details/104717110)
+    - [RTT-miniLZO](https://github.com/RT-Thread-packages/miniLZO)
 
 + UPX
     > 可以對 `*.exe` 文件進行壓縮
