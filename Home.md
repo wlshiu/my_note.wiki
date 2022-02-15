@@ -970,6 +970,16 @@ $ make
 + [hello_imgui](https://github.com/pthom/hello_imgui#build-instructions-for-desktop-platforms-linux-macos-windows)
 + [MP4Viewer](https://github.com/aogun/MP4Viewer)
 
+# SDL2
++ [Compile](https://rapiz.me/2020/compile-sdl-for-windows/)
+
+    ```
+    $ mkdir build
+    $ cd build
+    $ cmake .. -G"MSYS Makefiles"
+    $ cmake --build .
+    ```
+
 # MISC
 
 + [SurveyCake](https://www.surveycake.com/)
