@@ -965,6 +965,7 @@ $ make
 
 # IMGui
 + [imgui-github](https://github.com/ocornut/imgui)
+    - [dear imgui 安裝 - 使用 imgui-SFML](http://blog.roy4801.tw/2020/03/25/imgui-intro-pt2/)
     - [cimgui](https://github.com/cimgui/cimgui)
 + [hello_imgui](https://github.com/pthom/hello_imgui#build-instructions-for-desktop-platforms-linux-macos-windows)
 + [MP4Viewer](https://github.com/aogun/MP4Viewer)
