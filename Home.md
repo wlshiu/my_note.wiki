@@ -1019,6 +1019,16 @@ typedef struct state_node {
 + [Windows下添加msys2-MinGW到右鍵菜單](https://blog.csdn.net/witton/article/details/108027278)
 + [Msys2添加鼠標右鍵，在當前目錄打開](https://www.git2get.com/av/109875896.html)
 + [將msys2添加到鼠標右鍵且打開顯示當前路徑](https://www.pianshen.com/article/96481517468/)
++ [如果存在簽名問題導致無法更新](https://zfoox.blog.csdn.net/article/details/107810097?spm=1001.2101.3001.6661.1&utm_medium=distribute.pc_relevant_t0.none-task-blog-2%7Edefault%7ECTRLIST%7ERate-1.pc_relevant_aa&depth_1-utm_source=distribute.pc_relevant_t0.none-task-blog-2%7Edefault%7ECTRLIST%7ERate-1.pc_relevant_aa&utm_relevant_index=1)
+    > 嘗試重置pacman key
+
+    ```
+    # rm -r /etc/pacman.d/gnupg/
+    # pacman-key --init
+    # pacman-key --populate msys2
+    # pacman -Syu
+    ```
+
 
 ## IAP
 
