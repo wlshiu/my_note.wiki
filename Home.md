@@ -980,6 +980,17 @@ $ make
     $ cmake --build .
     ```
 
+# Crypto
+
++ [stamparm/cryptospecs](https://github.com/stamparm/cryptospecs)
+
+## RC6
++ [cryptospecs/rc6.c](https://github.com/stamparm/cryptospecs/blob/master/symmetrical/sources/rc6.c)
+
+## MD5
++ [MD5 Message-Digest Algorithm](https://openwall.info/wiki/people/solar/software/public-domain-source-code/md5)
+
+
 # MISC
 
 + [SurveyCake](https://www.surveycake.com/)
@@ -1068,8 +1079,6 @@ typedef struct state_node {
 + [ubuntu 下串列埠除錯工具 minicom安裝與配置](https://www.itread01.com/content/1550431117.html)
 + [如何優雅地使用minicom](https://www.itread01.com/content/1539522131.html)
 
-## MD5
-+ [MD5 Message-Digest Algorithm](https://openwall.info/wiki/people/solar/software/public-domain-source-code/md5)
 
 ## ERP
 + [11 Best Open Source ERP Solution for Small & Medium Enterprises](https://wperp.com/68181/best-open-source-erp-solution/)
