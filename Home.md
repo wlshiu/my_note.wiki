@@ -492,7 +492,8 @@ killall qemu-system-arm
 + *[內核移植](https://www.rt-thread.org/document/site/programming-manual/porting/porting/)
 + **[RT-Thread 軟件包](https://packages.rt-thread.org/)
 
-
+## ThreadX
++ [threadx](https://github.com/azure-rtos/threadx)
 
 
 
