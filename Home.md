@@ -224,7 +224,8 @@ Welcome to the my_note wiki!
 + [ESP32物聯網開發框架ESP-IDF版本推薦](https://libooogo.gitbook.io/esplane/esp32-kai-fa-bi-ji/esp32-wu-lian-wang-kai-fa-kuang-jia-espidf-ban-ben-tui-jian)
 + [XTENSA處理器介紹](https://blog.csdn.net/whatday/article/details/87268727)
 
-
+## Raspberry
++ [Pico](https://github.com/raspberrypi/pico-sdk)
 
 ## Qemu
 + [qemu模擬arm系統vexpress-a9—uboot+uImage](https://www.twblogs.net/a/5b8d8bff2b717718833ed5f2)
