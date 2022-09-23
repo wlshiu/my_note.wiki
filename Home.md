@@ -884,6 +884,9 @@ $ make
     - [vim的幾種模式和按鍵映射](https://haoxiang.org/2011/09/vim-modes-and-mappin/)
     - [常用Vim命令及實用Vim按鍵對映配置詳解(2019年最新)](https://www.gushiciku.cn/pl/p8JR/zh-tw)
     - [Vim按鍵映射高級技巧](https://zhuanlan.zhihu.com/p/38150203)
++ Plugin
+    - [神級編輯器 Vim 使用 - 外掛篇 ](https://www.hanleylee.com/usage-of-vim-editor-plugin.html)
+    - [好用的 77 款 Vim 外掛](https://www.infoq.cn/article/w4alnmgxu0jbeyqcbegg)
 + [Vim 8 中 C/C++ 符號索引：GTags 篇](https://zhuanlan.zhihu.com/p/36279445)
 + [ludovicchabant/vim-gutentags](https://github.com/ludovicchabant/vim-gutentags)
 + [vimdiff，哪裡不同找哪裡，合併衝突也可以](https://zhuanlan.zhihu.com/p/67690508)
