@@ -343,3 +343,14 @@ C99
 ```
 $ readelf -w ./libmsmart.a | grep DW_AT_producer
 ```
+
+# MSYS2
+當 MSYS2 安裝成功後, 會有三種版本的 Shell 供您使用
+
+如果需要編譯32位元的版本的執行檔, 就使用 `MinGW-w64 Win32 Shell`
+如果需要編譯64位元的版本的執行檔, 就使用 `MinGW-w64 Win64 Shell`
+至於 `MSYS2 Shell` 和其他兩者又有何差別?
+
+在 `MSYS2 Shell` 使用 gcc 編譯出來的執行檔會需要依賴 `msys-2.0.dll`, 但是 `MSYS2 Shell` 有非常良好的 POSIX 支援.
+> 一般來說 `MSYS2 Shell` 通常用於編譯 GNU 相關的 Linux 作業系統工具, 或者需要編譯 POSIX 支援的軟體, 才使用 MSYS2 這個 Shell
+
