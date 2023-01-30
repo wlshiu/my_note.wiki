@@ -208,6 +208,34 @@ dump_mem(
 }
 ```
 
+```c
+static inline int __ssat_sw(int32_t VAL, int32_t BITPOS)
+{
+    int32_t min = -(1 << (BITPOS - 1));
+    int32_t max = (1 << (BITPOS - 1)) - 1;
+
+    return (VAL < min) ? min :
+           (VAL > max) ? max :
+           VAL;
+}
+#define __SSAT(VAL, BITPOS)     __ssat_sw(VAL,BITPOS)
+```
+
+```c
+int _clz_sw(uint32_t x)
+{
+    int n = 0;
+    if (x == 0) return 32;
+    if (x <= 0x0000FFFF) { n += 16; x <<= 16; }
+    if (x <= 0x00FFFFFF) { n += 8; x <<= 8; }
+    if (x <= 0x0FFFFFFF) { n += 4; x <<= 4; }
+    if (x <= 0x3FFFFFFF) { n += 2; x <<= 2; }
+    if (x <= 0x7FFFFFFF) { n += 1; x <<= 1; }
+    return n;
+}
+#define __CLZ(x)    _clz_sw(x)
+```
+
 ```shell
 $ grep -A 1 '^[a-fA-F0-9]* | ' ./data_patt.txt | awk -F'|' '{print $2}' | sed -e :x -e 'N; s/\n//; tx'
 ```
