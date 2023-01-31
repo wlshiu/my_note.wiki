@@ -24,7 +24,9 @@ Welcome to the my_note wiki!
 
 + [先進圖表小工具](https://tw.tradingview.com/widget/advanced-chart/)
 + [解決github項目體積過大的問題](https://codertw.com/%E7%A8%8B%E5%BC%8F%E8%AA%9E%E8%A8%80/684259/)
-
++ [Jserv](https://github.com/jserv?tab=repositories)
+    - [HackMD](https://hackmd.io/home)
+    - [embedded2015 - github](https://github.com/embedded2015)
 # [軟件開發平台及語言筆記大全(超詳細)](https://www.cntofu.com/book/46/index.html)
 
 # Markdown
