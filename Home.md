@@ -184,6 +184,8 @@ Welcome to the my_note wiki!
     - [Gecko SDK](https://github.com/SiliconLabs/sdk_support)
     - [EFM32-Library](https://github.com/hrshygoodness/EFM32-Library)
 
+## Google
++ [Google](https://github.com/google)
 
 ## HDSC
 + [yanjainxiong/HDMCU_ZLG](https://github.com/yanjainxiong/HDMCU_ZLG)
