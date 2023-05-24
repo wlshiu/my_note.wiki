@@ -266,7 +266,9 @@ killall qemu-system-arm
 + [Neural Network on Microcontroller-github](https://github.com/majianjia/nnom)
 + [Simple Neural Network on MCUs](https://www.hackster.io/news/simple-neural-network-on-mcus-a7cbd3dc108c)
 + [机器学习100天](https://github.com/MLEveryday/100-Days-Of-ML-Code)
-
++ [Keyword Spotting Embedded on the ARM Cortex-M0](https://sites.dartmouth.edu/odame/2020/01/09/keyword-spotting-embedded-on-the-arm-cortex-m0/)
++ Github
+    - [ARM-software/ML-examples](https://github.com/ARM-software/ML-examples)
 
 ## Convolution
 + [Convolution using Matrix to calculation](https://tree.rocks/convolution-with-numpy-matrix-dot-d4bc338b9142)
