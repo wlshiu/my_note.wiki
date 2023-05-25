@@ -64,6 +64,14 @@ Welcome to the my_note wiki!
 + [Cortex-M3 和 Cortex-M4 Fault 異常應用之基礎知識](http://mcu.eetrend.com/content/2016/100002536.html)
 
 ## RISC-V
+
++[RISC-V Collaboration - Official Github](https://github.com/riscv-collab)
++ [Nuclei(芯來)](https://www.nucleisys.com/product.php)
+    - [Nuclei RISC-V Processores](https://www.nucleisys.com/product/site/)
+    - [N100系列處理器簡介](https://www.nucleisys.com/product/n100/)
+    - [HBirdv2 E203](https://doc.nucleisys.com/hbirdv2/)
+        > +[hbird-sdk](https://github.com/riscv-mcu/hbird-sdk)
+    - [RISC-V Microcontroller](https://github.com/riscv-mcu)
 + [freedom-e-sdk](https://github.com/sifive/freedom-e-sdk)
 + [Spike 模擬器](https://risc-v.ibugone.com/toolchain/spike/)
 + [Prebuilt RISC‑V GCC Toolchain and Emulator](https://www.sifive.com/software)
