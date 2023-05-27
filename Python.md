@@ -4,7 +4,7 @@
 + Install notebook
 
     ```
-    $ pip3 install notebook
+    $ pip3 install jupyter notebook
     ```
 
 + Execute ipython
