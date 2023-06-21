@@ -236,6 +236,9 @@ Welcome to the my_note wiki!
 + [ESP32物聯網開發框架ESP-IDF版本推薦](https://libooogo.gitbook.io/esplane/esp32-kai-fa-bi-ji/esp32-wu-lian-wang-kai-fa-kuang-jia-espidf-ban-ben-tui-jian)
 + [XTENSA處理器介紹](https://blog.csdn.net/whatday/article/details/87268727)
 
+## Nuvoton
++ [OpenNuvoton](https://github.com/OpenNuvoton)
+
 ## Raspberry
 + [Pico](https://github.com/raspberrypi/pico-sdk)
 
