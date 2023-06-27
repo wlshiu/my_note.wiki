@@ -114,6 +114,32 @@ void print_binary(unsigned int number)
 ```
 
 ```c
+void LogHex(uint32_t val)
+{
+    uint32_t    zero = 1;
+
+    for(uint32_t i = 8; i != 0; i--)
+    {
+        uint8_t     c = val >> 28;
+
+        if( !zero || i == 1 || c != 0 )
+        {
+            zero = 0;
+
+            if( c < 0xa )   c += '0';
+            else            c += 'A' - 0xa;
+
+            __putc(c);
+        }
+
+        val <<= 4;
+    }
+
+    return;
+}
+```
+
+```c
 static void
 dump_mem(
     char                *prefix,
