@@ -31,6 +31,18 @@ int main()
 }
 ```
 
+```c
+// ARM 3-cycles per count
+static inline void delay(uint32_t count) 
+{
+    asm volatile(
+        "1: \n\t"
+        "sub %0, %0, #1 \n\t"
+        "bne 1b"
+        : "+r" (count)
+    );
+}
+```
 
 ```c 
 typedef struct broadcast_upgrade
@@ -428,7 +440,7 @@ $ diff -qr dirA dirB |grep -v -e keyword1 -e keyword2 |sort > diffs.txt
 
 + |grep -e : grep multiple keywords in one command
 
-+ |grep -v : inverse grep, catch the lines not containing keywords
++ |grep -v : inverse grep, catch the lines not containing keywords (只秀不包含 keyword)
 
 + |sort : sort the result
 
