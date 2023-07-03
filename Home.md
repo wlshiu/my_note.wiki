@@ -801,6 +801,8 @@ killall qemu-system-arm
 
 + [值得推薦的C/C++框架和函式庫/函數庫 列表](http://jashliao.eu/wordpress/2019/10/12/%E5%80%BC%E5%BE%97%E6%8E%A8%E8%96%A6%E7%9A%84c-c%E6%A1%86%E6%9E%B6%E5%92%8C%E5%87%BD%E5%BC%8F%E5%BA%AB-%E5%87%BD%E6%95%B8%E5%BA%AB-%E5%88%97%E8%A1%A8/)
 
++ 常用的基礎 lib
+    - [mlib](https://github.com/P-p-H-d/mlib)
 
 ## C++
 + [C++ STL 容器(一) - 基本介紹, vecor, queue, stack, set, map](https://larry850806.github.io/2016/06/06/STL1/)
