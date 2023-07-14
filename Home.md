@@ -1198,6 +1198,7 @@ typedef struct state_node {
 + [如何使用 WinUSB 與 USB 設備(USBDevice)通信](https://www.cnblogs.com/shangdawei/archive/2013/04/17/3026394.html)
 + [如何使用WinUSB与USB设备通信.pdf](https://leonlee.files.wordpress.com/2018/05/winusb_howtoe4b8ade69687e78988.pdf)
 + [libusb win32簡介以及應用](https://blog.csdn.net/weijory/article/details/80943950)
++ [libuvc](https://github.com/libuvc/libuvc/tree/master)
 
 ## SW_UART
 + [williamlai/software_uart](https://github.com/williamlai/software_uart/blob/master/amb1_sdk_patch/component/common/application/sw_uart/sw_uart.c)
