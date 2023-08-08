@@ -185,6 +185,7 @@ Welcome to the my_note wiki!
 + [iComm-semi](https://github.com/icomm-semi)
 + [hdscmcu](https://github.com/hdscmcu)
 + [Nuvoton Technology](https://github.com/OpenNuvoton)
+    - [robbie-cao/piccolo: ISD9160 SDK and Samples](https://github.com/robbie-cao/piccolo/tree/master)
 + [Silicon Labs](https://github.com/orgs/SiliconLabs/repositories?page=1)
     - [DMA PL230](https://github.com/SiliconLabs/peripheral_examples/tree/master/series0/dma)
     - [ldma](https://github.com/SiliconLabs/peripheral_examples/tree/master/series1/ldma)
