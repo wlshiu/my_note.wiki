@@ -210,6 +210,7 @@ Welcome to the my_note wiki!
     - [野火-stm32f103](https://github.com/Embedfire-stm32f103-zhinanzhe)
         1. [ebf_stm32f103_zhinanzhe_std_code](https://github.com/Embedfire-stm32f103-zhinanzhe/ebf_stm32f103_zhinanzhe_std_code)
 
++ [prtzl/Embedded_videos_STM32](https://github.com/prtzl/Embedded_videos/tree/master)
 + [the Guide of Insider To The STM32 ARM®Based Microcontroller (PDF)](http://www.emcu.it/InsideCORTEX-1221142709.pdf)
 
 
