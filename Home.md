@@ -201,6 +201,7 @@ Welcome to the my_note wiki!
 
 ## STM32
 
++ [STM32 development under Linux](https://github.com/andriy-bilynskyy/STM32-Linux/tree/master)
 + stm32f103
     - [stm32f103-sw4stm32(examples)](https://github.com/yohanes-erwin/stm32f103-sw4stm32)
     - [STM32 printf and scanf function redirection](https://programming.vip/docs/stm32-printf-and-scanf-function-redirection.html)
