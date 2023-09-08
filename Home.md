@@ -244,6 +244,9 @@ Welcome to the my_note wiki!
 ## Raspberry
 + [Pico](https://github.com/raspberrypi/pico-sdk)
 
+## NXP
++ [JayHeng/cortex-m-apps:收集各种有意思的ARM Cortex-M例程(e.g. CoreMark, Dhrystone, ...etc)](https://github.com/JayHeng/cortex-m-apps/tree/master)
+
 ## 雅特力(Artery)
 + [AT32F415 系列](https://www.arterychip.com/cn/product/AT32F415.jsp)
 
