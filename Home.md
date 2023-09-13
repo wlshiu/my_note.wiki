@@ -246,6 +246,7 @@ Welcome to the my_note wiki!
 + [Pico](https://github.com/raspberrypi/pico-sdk)
 
 ## NXP
++ [NXP MCUXpresso](https://github.com/nxp-mcuxpresso)
 + [JayHeng/cortex-m-apps:收集各种有意思的ARM Cortex-M例程(e.g. CoreMark, Dhrystone, ...etc)](https://github.com/JayHeng/cortex-m-apps/tree/master)
 
 ## 雅特力(Artery)
