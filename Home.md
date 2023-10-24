@@ -72,6 +72,8 @@ Welcome to the my_note wiki!
     - [HBirdv2 E203](https://doc.nucleisys.com/hbirdv2/)
         > +[hbird-sdk](https://github.com/riscv-mcu/hbird-sdk)
     - [RISC-V Microcontroller](https://github.com/riscv-mcu)
+    - [nuclei-sdk](https://github.com/Nuclei-Software/nuclei-sdk)
+    - [*Nuclei_N級別指令架構手冊](https://www.riscv-mcu.com/site/Nuclei_N_INSTRUCTIONS/)
 + [freedom-e-sdk](https://github.com/sifive/freedom-e-sdk)
 + [Spike 模擬器](https://risc-v.ibugone.com/toolchain/spike/)
 + [Prebuilt RISC‑V GCC Toolchain and Emulator](https://www.sifive.com/software)
@@ -85,10 +87,8 @@ Welcome to the my_note wiki!
 + [*riscv分類 blog](https://www.francisz.cn/categories/riscv/)
 + [RISC-V：__global_pointer$](https://www.twblogs.net/a/5d7e6cb9bd9eee5327ffd279)
 + [**快速移植ARM程序至RISC-V](https://www.riscv-mcu.com/site/RV_STAR_ARMTORV/)
-+ [nuclei-sdk](https://github.com/Nuclei-Software/nuclei-sdk)
 + [2018 iT 邦幫忙鐵人賽-系統架構秘辛：瞭解RISC-V 架構底層除錯器的秘密](https://ithelp.ithome.com.tw/users/20107327/ironman/1359)
 + [OS 和 trap: RISC-V 視角](https://zhuanlan.zhihu.com/p/150571417)
-+ [*Nuclei_N級別指令架構手冊](https://www.riscv-mcu.com/site/Nuclei_N_INSTRUCTIONS/)
 + [RV32I基礎整數指令集](https://www.cnblogs.com/mikewolf2002/p/11196680.html)
 
 ## RISC misc
