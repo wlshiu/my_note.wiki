@@ -1089,7 +1089,8 @@ typedef struct state_node {
     # pacman-key --populate msys2
     # pacman -Syu
     ```
-
++ [MinGW](https://github.com/jonasstrandstedt/MinGW)
+    > A portable version of MinGW
 
 ## IAP
 
