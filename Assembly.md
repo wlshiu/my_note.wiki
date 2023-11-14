@@ -41,3 +41,13 @@
     ```
     jral    rt, rb  # 跳轉到 rb 位置並將 (PC + 4) 存到 rt
     ```
+
+## ARM CortexM
+
++ machine code
+    ```
+    0xe7fe  ;;; B   . ;;; while(1) {}
+    ```
+
+
+
