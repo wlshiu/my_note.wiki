@@ -1030,6 +1030,12 @@ $ make
 ## MD5
 + [MD5 Message-Digest Algorithm](https://openwall.info/wiki/people/solar/software/public-domain-source-code/md5)
 
+## Software Licensing
+
++ [abumq/licensepp: Software licensing using digital signatures](https://github.com/abumq/licensepp)
++ [keygen-sh/example-cpp-cryptographic-license-files: Example of verifying cryptographically signed and encrypted license files using C++, OpenSSL, Ed25519 and AES-256-GCM.](https://github.com/keygen-sh/example-cpp-cryptographic-license-files/tree/master)
++ [keygen-sh/example-cpp-user-authentication: Example of authenticating as a user and interacting with Keygen's API](https://github.com/keygen-sh/example-cpp-user-authentication)
+
 
 # MISC
 
@@ -1052,12 +1058,6 @@ lw rd, offset(rs1)      // *rd = *(rs1 + sign(offset))
 + [Vivaldi](https://vivaldi.com/zh-hant/)
 + [Opera](https://www.opera.com/zh-tw?utm_campaign=%2300%20-%20WW%20-%20Search%20-%20EN%20-%20Branded&gclid=EAIaIQobChMIgu-qgqq26QIVVcEWBR1_aQt4EAAYASAAEgI88fD_BwE)
 + [股市](https://www.money.com.tw/invest/article/180035)
-
-## Software Licensing
-+ [abumq/licensepp: Software licensing using digital signatures](https://github.com/abumq/licensepp)
-+ [keygen-sh/example-cpp-cryptographic-license-files: Example of verifying cryptographically signed and encrypted license files using C++, OpenSSL, Ed25519 and AES-256-GCM.](https://github.com/keygen-sh/example-cpp-cryptographic-license-files/tree/master)
-+ [keygen-sh/example-cpp-user-authentication: Example of authenticating as a user and interacting with Keygen's API](https://github.com/keygen-sh/example-cpp-user-authentication)
-
 
 ## state machine
 
