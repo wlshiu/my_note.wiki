@@ -1032,6 +1032,7 @@ $ make
 
 ## Software Licensing
 
++ [Repository search results](https://github.com/search?q=license-key+language%3AC&type=repositories&l=C)
 + [abumq/licensepp: Software licensing using digital signatures](https://github.com/abumq/licensepp)
 + [keygen-sh/example-cpp-cryptographic-license-files: Example of verifying cryptographically signed and encrypted license files using C++, OpenSSL, Ed25519 and AES-256-GCM.](https://github.com/keygen-sh/example-cpp-cryptographic-license-files/tree/master)
 + [keygen-sh/example-cpp-user-authentication: Example of authenticating as a user and interacting with Keygen's API](https://github.com/keygen-sh/example-cpp-user-authentication)
