@@ -14,6 +14,14 @@
 
     - Copy `xxx.dll` to `bin/Debug`
 
++ External tool
+   - `Name`: npp
+   - `Executable`: C:\tool_portable\Notepad++\notepad++.exe
+   - `Parameters`: ${ACTIVE_EDITOR_FILENAME}
+   - `Working Directory`: empty
+   - select `Launch tool visible detached (without output redirection)`
+
+
 + [轉換 msvc `*.lib` 成 MinGW `*.a`的方法](https://blog.csdn.net/wanggang999/article/details/3284539)
     > 使用 mingw 的拓展工具 [`mingw-utils -> reimp`](https://sourceforge.net/projects/mingw/files/MinGW/Extension/mingw-utils/mingw-utils-0.4-1/)
     ```
