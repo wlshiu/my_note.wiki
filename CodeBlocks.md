@@ -18,6 +18,7 @@
     $ reimp d3d8.lib # 就會生成一個 libd3d8.a 檔案
     ```
 
++ [CodeBlcoks Debug STM32](https://loserembedded.blogspot.com/2016/08/stm32.html)
 
 + reference 
 
