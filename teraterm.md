@@ -1,3 +1,13 @@
++ Customer BaudRate
+    > 直接修改 `TERATERM.IN`
+
+    ```
+    ; at TERATERM.IN
+    ...
+    ;  Baud rate
+    BaudRate=115200
+    ```
+
 + `test_wifi_comm.ttl`
 
     ```
