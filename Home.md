@@ -837,6 +837,7 @@ killall qemu-system-arm
 
 
 ## Python
++ [Unofficial Windows Binaries for Python Extension Packages](https://www.lfd.uci.edu/~gohlke/pythonlibs/)
 + [picotui](https://github.com/pfalcon/picotui)
 + [termdiff](http://furius.ca/xxdiff/bin/termdiff)
 + [Ubuntu 18.04將Python3設定為Python預設版本](https://www.it145.com/9/15405.html)
