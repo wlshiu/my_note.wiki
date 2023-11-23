@@ -1012,6 +1012,7 @@ $ make
 + [MP4Viewer](https://github.com/aogun/MP4Viewer)
 
 # SDL2
++ [libsdl-org/SDL: Simple Directmedia Layer](https://github.com/libsdl-org/SDL)
 + [Compile](https://rapiz.me/2020/compile-sdl-for-windows/)
 
     ```
