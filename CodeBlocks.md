@@ -12,6 +12,13 @@
 
     - Copy `xxx.dll` to `bin/Debug`
 
++ [轉換 msvc `*.lib` 成 MinGW `*.a`的方法](https://blog.csdn.net/wanggang999/article/details/3284539)
+    > 使用 mingw 的拓展工具 [`mingw-utils -> reimp`](https://sourceforge.net/projects/mingw/files/MinGW/Extension/mingw-utils/mingw-utils-0.4-1/)
+    ```
+    $ reimp d3d8.lib # 就會生成一個 libd3d8.a 檔案
+    ```
+
+
 + reference 
 
     - [codeblocks 配置交叉编译和调试环境](https://www.cnblogs.com/pang1567/p/3587217.html)
