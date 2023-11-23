@@ -5,6 +5,8 @@
       -finput-charset=UTF-8
       -fexec-charset=UTF-8
     ```
++ Link `*.lib`
+    > 當成 `*.a` 連接
 
 + Link `*.DLL`
     - Add `xxx.dll.a`
