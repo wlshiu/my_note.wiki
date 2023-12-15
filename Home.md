@@ -65,7 +65,8 @@ Welcome to the my_note wiki!
 
 ## RISC-V
 
-+[RISC-V Collaboration - Official Github](https://github.com/riscv-collab)
++ [RISC-V Collaboration - Official Github](https://github.com/riscv-collab)
++ [SI-RISCV/e200\_opensource: Deprecated, please go to next generation Ultra-Low Power RISC-V Core https://github.com/riscv-mcu/e203\_hbirdv2](https://github.com/SI-RISCV/e200_opensource/tree/master)
 + [Nuclei(芯來)](https://www.nucleisys.com/product.php)
     - [Nuclei RISC-V Processores](https://www.nucleisys.com/product/site/)
     - [N100系列處理器簡介](https://www.nucleisys.com/product/n100/)
@@ -74,6 +75,7 @@ Welcome to the my_note wiki!
     - [RISC-V Microcontroller](https://github.com/riscv-mcu)
     - [nuclei-sdk](https://github.com/Nuclei-Software/nuclei-sdk)
     - [*Nuclei_N級別指令架構手冊](https://www.riscv-mcu.com/site/Nuclei_N_INSTRUCTIONS/)
+
 + [freedom-e-sdk](https://github.com/sifive/freedom-e-sdk)
 + [Spike 模擬器](https://risc-v.ibugone.com/toolchain/spike/)
 + [Prebuilt RISC‑V GCC Toolchain and Emulator](https://www.sifive.com/software)
