@@ -75,7 +75,7 @@ Welcome to the my_note wiki!
     - [RISC-V Microcontroller](https://github.com/riscv-mcu)
     - [nuclei-sdk](https://github.com/Nuclei-Software/nuclei-sdk)
     - [*Nuclei_N級別指令架構手冊](https://www.riscv-mcu.com/site/Nuclei_N_INSTRUCTIONS/)
-
++ [five-embeddev (five-embeddev)](https://github.com/five-embeddev?tab=repositories)
 + [freedom-e-sdk](https://github.com/sifive/freedom-e-sdk)
 + [Spike 模擬器](https://risc-v.ibugone.com/toolchain/spike/)
 + [Prebuilt RISC‑V GCC Toolchain and Emulator](https://www.sifive.com/software)
