@@ -290,6 +290,7 @@ killall qemu-system-arm
 + [Keyword Spotting Embedded on the ARM Cortex-M0](https://sites.dartmouth.edu/odame/2020/01/09/keyword-spotting-embedded-on-the-arm-cortex-m0/)
 + Github
     - [ARM-software/ML-examples](https://github.com/ARM-software/ML-examples)
+    - [OpenAI](https://github.com/openai)
 
 ## Convolution
 + [Convolution using Matrix to calculation](https://tree.rocks/convolution-with-numpy-matrix-dot-d4bc338b9142)
