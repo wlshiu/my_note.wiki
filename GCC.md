@@ -97,6 +97,8 @@ C99
 
 ## [gcc 展開前置處理的技巧](https://medium.com/fcamels-notes/gcc-%E5%B1%95%E9%96%8B%E5%89%8D%E7%BD%AE%E8%99%95%E7%90%86%E7%9A%84%E6%8A%80%E5%B7%A7-9f15ca40ea71)
 
+查看 [man gcc 的 -dletters 或 -dCHARS](http://man7.org/linux/man-pages/man1/gcc.1.html) 可以得知更多用法
+
 + 保留 define 內容
     > `gcc -E -dM` 可以保留 define 內容, 方便查詢原始名稱
 
@@ -126,18 +128,67 @@ C99
      /usr/include/x86_64-linux-gnu/bits/sys_errlist.h
     ```
 
-    - example 找出 `GetReq()` 的 source code
++ 查看 `#define` 從那裡 include 的
 
-        1. 先查在目前 `XSync.c` 中, `GetReq()` 是由那個 header 引入的
+    ```
+    $ gcc -E -dD ./src/XSync.c | egrep "(GetReq|include)"
+    # 418 "/usr/include/X11/Xlibint.h" 3 4
+    extern void *_XGetRequest(Display *dpy, CARD8 type, size_t len);
+    #define GetReqSized(name,sz,req) req = (x ##name ##Req *) _XGetRequest(dpy, X_ ##name, sz)
+    # 435 "/usr/include/X11/Xlibint.h" 3 4
+    #define GetReq(name,req) GetReqSized(name, SIZEOF(x ##name ##Req), req)
+    ```
 
-            ```
-            $ gcc -E ./src/XSync.c | grep GetReq
-            extern void *_XGetRequest(Display *dpy, CARD8 type, size_t len);
-               = (xSyncInitializeReq *) _XGetRequest(dpy, 0, 8)
-            ```
++ Example 找出 `GetReq()` 的 source code
 
-        1. 前項結果沒看到宣告, 猜測 `GetReq()` 可能是 macro API, 改成從 `#define` 查
+    1. 先查在目前 `XSync.c` 中, `GetReq()` 是由那個 header 引入的
 
+        ```
+        $ gcc -E ./src/XSync.c | grep GetReq
+        extern void *_XGetRequest(Display *dpy, CARD8 type, size_t len);
+           = (xSyncInitializeReq *) _XGetRequest(dpy, 0, 8)
+        ```
+
+    1. 前項結果沒看到宣告, 猜測 `GetReq()` 可能是 macro API, 改成從 `#define` 查
+
+        ```
+        $ gcc -E -dM ./src/XSync.c | grep GetReq
+        #define GetReqSized(name,sz,req) req = (x ##name ##Req *) _XGetRequest(dpy, X_ ##name, sz)
+        #define GetReq(name,req) GetReqSized(name, SIZEOF(x ##name ##Req), req)
+        ```
+
+        > 得知 `GetReq()`其實是 `_XGetRequest()`
+
+    1. 查看 `_XGetRequest()` 從那裡引入的
+
+        ```
+        gcc -E ./src/XSync.c | less
+        ...
+        # 418 "/usr/include/X11/Xlibint.h" 3 4
+        extern void *_XGetRequest(Display *dpy, CARD8 type, size_t len);
+        ...
+        ```
+
+    1. 接著查 `/usr/include/X11/Xlibint.h` 在個套件
+
+        ```
+        # 查詢已安裝套件, 速度較快
+        $ dpkg --search /usr/include/X11/Xlibint.h
+        libx11-dev:amd64: /usr/include/X11/Xlibint.h
+
+        # 查詢全部套件
+        $ apt-file search /usr/include/X11/Xlibint.h
+        libx11-dev: /usr/include/X11/Xlibint.h
+        ```
+
+    1. 取得 `libx11` 然後找到 source code 的位置
+
+        ```
+        $ apt-get source libx11-dev
+        ...
+        $ grep -RI _XGetRequest .
+        ./src/XlibInt.c:void *_XGetRequest(Display *dpy, CARD8 type, size_t len)
+        ```
 
 # Cortex-M
 
@@ -171,15 +222,15 @@ C99
       count = __init_array_end - __init_array_start;
       for (i = 0; i < count; i++)
             __init_array_start[i]();
-    }    
+    }
     ```
-    
+
     ```ld
     /* link script */
     SECTIONS
     {
         ...
-        
+
         .preinit_array :
         {
             . = ALIGN(8);
@@ -236,7 +287,7 @@ C99
     {
         printf("before...\n");
     }
- 
+
     static  __attribute__((destructor)) void after()
     {
         printf("after...\n");
@@ -265,7 +316,7 @@ C99
 
     - `-Wl,--wrap=[symbol]`
         > 任何對symbol未定義的引用(undefined reference)會被解析成__wrap_symbol, 而任何對`__real_symbol`未定義的引用會被解析成symbol.
-        即當一個名為 symbol 符號使用 wrap 功能時, 工程中任何用到 symbol 符號的地方實際使用的是 `__wrap_symbol`符號, 
+        即當一個名為 symbol 符號使用 wrap 功能時, 工程中任何用到 symbol 符號的地方實際使用的是 `__wrap_symbol`符號,
         任何用到`__real_symbol`的地方實際使用的是真正的 symbol
 
         ```makefile
@@ -274,13 +325,13 @@ C99
         ```
 
         ```c
-        extern void *__real_malloc(size_t size); // 連結到真正的 libc malloc() function 
+        extern void *__real_malloc(size_t size); // 連結到真正的 libc malloc() function
         void *__wrap_malloc(size_t size)
         {
             fprintf(stdout, "===> malloc %d\n", size);
             return __real_malloc(size);
         }
-        
+
         int main(void)
         {
             char    *pbuf = 0;
@@ -376,10 +427,10 @@ C99
 # compile error
 
 + ` relocation truncated to fit: xxxx`
-    > 這種情況一般出現在 assembly code 中, 有些跳轉指令的跳轉範圍很小. 
-    而當要跳轉到的地址超出了範圍, 那麼就會報錯. 
+    > 這種情況一般出現在 assembly code 中, 有些跳轉指令的跳轉範圍很小.
+    而當要跳轉到的地址超出了範圍, 那麼就會報錯.
     原則上將替換更大範圍的跳轉指令即可解決.
-    
+
 
 # check compile options
 
