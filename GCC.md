@@ -97,7 +97,13 @@ C99
 
 ## [gcc 展開前置處理的技巧](https://medium.com/fcamels-notes/gcc-%E5%B1%95%E9%96%8B%E5%89%8D%E7%BD%AE%E8%99%95%E7%90%86%E7%9A%84%E6%8A%80%E5%B7%A7-9f15ca40ea71)
 
-查看 [man gcc 的 -dletters 或 -dCHARS](http://man7.org/linux/man-pages/man1/gcc.1.html) 可以得知更多用法
+查看 [man GCC 的 -dletters 或 -dCHARS](http://man7.org/linux/man-pages/man1/gcc.1.html) 可以得知更多用法
+
++ GCC 展開巨集 (macro)
+
+    ```
+    $ gcc -E macro.c -o macroDebug_Expand.c
+    ```
 
 + 保留 define 內容
     > `gcc -E -dM` 可以保留 define 內容, 方便查詢原始名稱
