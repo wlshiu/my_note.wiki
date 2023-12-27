@@ -95,6 +95,49 @@ C99
 + `_fork`   建立一個新的程式
 + `_wait`   等待子程式的終止
 
+## [gcc 展開前置處理的技巧](https://medium.com/fcamels-notes/gcc-%E5%B1%95%E9%96%8B%E5%89%8D%E7%BD%AE%E8%99%95%E7%90%86%E7%9A%84%E6%8A%80%E5%B7%A7-9f15ca40ea71)
+
++ 保留 define 內容
+    > `gcc -E -dM` 可以保留 define 內容, 方便查詢原始名稱
+
+    - 反查 error no
+        ```
+        # 查詢 errorno: 111
+        $ echo "#include <errno.h>" | gcc -E -dM - | grep " 111$"
+        #define ECONNREFUSED 111
+        ```
+
++ 列出 include header files
+    > 若希望過濾掉系統標頭檔, 可以改用 `-MM`
+
+    ```
+    $ echo "#include <stdio.h>" | gcc -E -M -
+    -:  /usr/include/stdc-predef.h /usr/include/stdio.h \
+     /usr/include/features.h /usr/include/x86_64-linux-gnu/sys/cdefs.h \
+     /usr/include/x86_64-linux-gnu/bits/wordsize.h \
+     /usr/include/x86_64-linux-gnu/gnu/stubs.h \
+     /usr/include/x86_64-linux-gnu/gnu/stubs-64.h \
+     /usr/lib/gcc/x86_64-linux-gnu/5/include/stddef.h \
+     /usr/include/x86_64-linux-gnu/bits/types.h \
+     /usr/include/x86_64-linux-gnu/bits/typesizes.h /usr/include/libio.h \
+     /usr/include/_G_config.h /usr/include/wchar.h \
+     /usr/lib/gcc/x86_64-linux-gnu/5/include/stdarg.h \
+     /usr/include/x86_64-linux-gnu/bits/stdio_lim.h \
+     /usr/include/x86_64-linux-gnu/bits/sys_errlist.h
+    ```
+
+    - example 找出 `GetReq()` 的 source code
+
+        1. 先查在目前 `XSync.c` 中, `GetReq()` 是由那個 header 引入的
+
+            ```
+            $ gcc -E ./src/XSync.c | grep GetReq
+            extern void *_XGetRequest(Display *dpy, CARD8 type, size_t len);
+               = (xSyncInitializeReq *) _XGetRequest(dpy, 0, 8)
+            ```
+
+        1. 前項結果沒看到宣告, 猜測 `GetReq()` 可能是 macro API, 改成從 `#define` 查
+
 
 # Cortex-M
 
