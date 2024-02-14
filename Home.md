@@ -1211,7 +1211,11 @@ typedef struct state_node {
 + [SoC (System on a Chip)](https://openwrt.org/docs/techref/hardware/soc)
     - [Hisilicon hi35xx](https://openwrt.org/docs/techref/hardware/soc/soc.hisilicon.hi35xx)
 
+# RTL
 
+## DSP
++ [DSP-RTL-Lib](https://github.com/ahmedshahein/DSP-RTL-Lib/tree/master)
++ [verilog-dsp ](https://github.com/alexforencich/verilog-dsp)
 
 # Peripheral
 
