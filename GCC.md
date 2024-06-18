@@ -71,6 +71,38 @@ C99
     }
     ```
 
++ static assert
+
+    ```
+    #define __STRCAT(a, b)       a##b
+    #define __XSTRCAT(a, b)      __STRCAT(a, b)
+    #define __static_assert(const_expr, _mess)  enum { __XSTRCAT(_verify_static_, __LINE__) = 1/(!!(const_expr)) }
+    ```
+
+    ```
+    // example
+    typedef struct __attribute__ ((packed))
+    {
+        uint8_t  bLength;
+        uint8_t  bDescriptorType;
+        uint8_t  bEndpointAddress;
+    
+        struct __attribute__ ((packed))
+        {
+            uint8_t xfer  : 2;
+            uint8_t sync  : 2;
+            uint8_t usage : 2;
+            uint8_t       : 2;
+        } bmAttributes;
+    
+        uint16_t wMaxPacketSize;
+        uint8_t  bInterval;
+    } tusb_desc_endpoint_t;
+    
+    __static_assert( sizeof(tusb_desc_endpoint_t) == 7, "size is not correct");
+    ```
+
+
 # Toolchain
 
 + `_write v.s _write_r`
