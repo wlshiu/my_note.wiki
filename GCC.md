@@ -99,6 +99,12 @@ C99
 
 查看 [man GCC 的 -dletters 或 -dCHARS](http://man7.org/linux/man-pages/man1/gcc.1.html) 可以得知更多用法
 
++ 查看目前 GCC 內, 所有定義的 macro
+
+    ```
+    $ gcc -E -dM - < /dev/null
+    ```
+
 + GCC 展開巨集 (macro)
 
     ```
