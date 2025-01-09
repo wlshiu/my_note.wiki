@@ -199,6 +199,10 @@ Welcome to the my_note wiki!
 ## Google
 + [Google](https://github.com/google)
 
+## MTK
+
++ [MediaTek Labs · GitHub](https://github.com/MediaTek-Labs)
+
 ## HDSC
 + [yanjainxiong/HDMCU_ZLG](https://github.com/yanjainxiong/HDMCU_ZLG)
 
