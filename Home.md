@@ -65,7 +65,9 @@ Welcome to the my_note wiki!
 
 ## RISC-V
 
-+ [RISC-V Online Assembler](https://riscvasm.lucasteske.dev/#)
++ Assembler
+    - [RISC-V Online Assembler](https://riscvasm.lucasteske.dev/#)
+    - [Ripes - a visual computer architecture simulator (assembly)](https://github.com/mortbopet/Ripes)
 + [RISC-V Collaboration - Official Github](https://github.com/riscv-collab)
 + [SI-RISCV/e200_opensource: 蜂鳥E203](https://github.com/SI-RISCV/e200_opensource/tree/master)
 + [Nuclei(芯來)](https://www.nucleisys.com/product.php)
