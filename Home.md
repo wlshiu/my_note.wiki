@@ -190,6 +190,7 @@ Welcome to the my_note wiki!
 + [Embedfire-stm32f103-zhinanzhe 野火](https://github.com/Embedfire-stm32f103-zhinanzhe)
 + [iComm-semi](https://github.com/icomm-semi)
 + [hdscmcu](https://github.com/hdscmcu)
++ [Texas Instruments](https://github.com/TexasInstruments)
 + [Nuvoton Technology](https://github.com/OpenNuvoton)
     - [robbie-cao/piccolo: ISD9160 SDK and Samples](https://github.com/robbie-cao/piccolo/tree/master)
 + [Silicon Labs](https://github.com/orgs/SiliconLabs/repositories?page=1)
