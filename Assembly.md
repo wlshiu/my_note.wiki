@@ -1,4 +1,6 @@
 
+## Andes
+
 + loads 32-bit address to rt5
 
     ```
@@ -40,6 +42,26 @@
     
     ```
     jral    rt, rb  # 跳轉到 rb 位置並將 (PC + 4) 存到 rt
+    ```
+
+## RISC-V
++ nop
+
+    ```
+    00000000 <_start>:
+      nop
+    0:  0001        nop
+      nop
+    2:  0001        nop
+    ```
++ while(1);
+
+    ```
+    00000000 <_start>:
+
+    1:
+        j 1b
+      0:    a001       j  0 <_start>
     ```
 
 ## ARM CortexM
