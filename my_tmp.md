@@ -8,7 +8,8 @@
 + [手把手学电控系列第二篇：FOC控制理论——从根源上解释电流环PI参数如何设计\_运动控制系统陈伯时-CSDN博客](https://blog.csdn.net/sy243772901/article/details/143486257)
 + [ebf\_motor\_tutorial\_stm32f407/improve\_part/PID\_detailed.rst at master · Embedfire-motor/ebf\_motor\_tutorial\_stm32f407](https://github.com/Embedfire-motor/ebf_motor_tutorial_stm32f407/blob/master/improve_part/PID_detailed.rst)
 
++ [直流無刷電機FOC控制演算法-CSDN部落格](https://blog.csdn.net/weixin_43362027/article/details/136557544?spm=1001.2101.3001.6650.1&utm_medium=distribute.pc_relevant.none-task-blog-2%7Edefault%7ECTRLIST%7ERate-1-136557544-blog-141052231.235%5Ev43%5Econtrol&depth_1-utm_source=distribute.pc_relevant.none-task-blog-2%7Edefault%7ECTRLIST%7ERate-1-136557544-blog-141052231.235%5Ev43%5Econtrol&utm_relevant_index=2)
 
-
++ [FOC直流無刷電機控制演算法——理論-CSDN部落格](https://blog.csdn.net/u011878611/article/details/141052231?utm_medium=distribute.pc_relevant.none-task-blog-2~default~baidujs_baidulandingword~default-0-141052231-blog-109789125.235^v43^control&spm=1001.2101.3001.4242.1&utm_relevant_index=2)
 
 
