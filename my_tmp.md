@@ -13,3 +13,6 @@
 + [FOC直流無刷電機控制演算法——理論-CSDN部落格](https://blog.csdn.net/u011878611/article/details/141052231?utm_medium=distribute.pc_relevant.none-task-blog-2~default~baidujs_baidulandingword~default-0-141052231-blog-109789125.235^v43^control&spm=1001.2101.3001.4242.1&utm_relevant_index=2)
 
 + [電機控制中載波頻率大小的確定 - 知乎](https://zhuanlan.zhihu.com/p/483801715)
+
++ [FOC學習筆記（八）—–SVPWM相鄰向量作用時長計算 - 侯先生的技術小站](https://jianwei.fun/?p=2140)
+
