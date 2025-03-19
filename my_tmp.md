@@ -11,6 +11,7 @@
 
     - [反正切CORDIC計算單晶片-無刷電機單晶片365](http://www.dpj365.com/?p=854)
 
++ [FOC 演算法 | Arduino-FOC](https://docs.simplefoc.com/docs_chinese/foc_implementation)
 + [手把手学电控系列第二篇：FOC控制理论——从根源上解释电流环PI参数如何设计\_运动控制系统陈伯时-CSDN博客](https://blog.csdn.net/sy243772901/article/details/143486257)
 + [ebf\_motor\_tutorial\_stm32f407/improve\_part/PID\_detailed.rst at master · Embedfire-motor/ebf\_motor\_tutorial\_stm32f407](https://github.com/Embedfire-motor/ebf_motor_tutorial_stm32f407/blob/master/improve_part/PID_detailed.rst)
 
