@@ -18,9 +18,9 @@
 
 + [FOC學習筆記（八）—–SVPWM相鄰向量作用時長計算 - 侯先生的技術小站](https://jianwei.fun/?p=2140)
 
-## IQMath 
-+ [idf-extra-components/iqmath at master · espressif/idf-extra-components](https://github.com/espressif/idf-extra-components/tree/master/iqmath)
-
+## ESP32
++ [iqmath](https://github.com/espressif/idf-extra-components/tree/master/iqmath)
++ [pid_ctrl](https://github.com/espressif/idf-extra-components/tree/master/pid_ctrl)
 
 ## TI FOC
 + [InstaSPIN-FOC™ 和InstaSPIN-MOTION](https://www.ti.com.cn/cn/lit/ug/zhcu083i/zhcu083i.pdf)
