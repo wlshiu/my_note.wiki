@@ -5,6 +5,8 @@
 
 + git clone https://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@github.com/
 
++ TI FOC
+    - [InstaSPIN-FOC™ 和InstaSPIN-MOTION](https://www.ti.com.cn/cn/lit/ug/zhcu083i/zhcu083i.pdf)
 + FOC-CORDIC
     - [atan\_lookup/atan.cpp at master · xiezhq-hermann/atan\_lookup](https://github.com/xiezhq-hermann/atan_lookup/blob/master/atan.cpp)
     - [FOC-CORDIC坐標旋轉數字計算方法](http://www.360doc.com/content/24/0313/11/36367108_1117028387.shtml)
