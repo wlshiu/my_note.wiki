@@ -5,19 +5,7 @@
 
 + git clone https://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@github.com/
 
-+ TI FOC
-    - [InstaSPIN-FOC™ 和InstaSPIN-MOTION](https://www.ti.com.cn/cn/lit/ug/zhcu083i/zhcu083i.pdf)
-+ FOC-CORDIC
-    - [atan\_lookup/atan.cpp at master · xiezhq-hermann/atan\_lookup](https://github.com/xiezhq-hermann/atan_lookup/blob/master/atan.cpp)
-    - [FOC-CORDIC坐標旋轉數字計算方法](http://www.360doc.com/content/24/0313/11/36367108_1117028387.shtml)
-
-    - [反正切CORDIC計算單晶片-無刷電機單晶片365](http://www.dpj365.com/?p=854)
-    - [SimpleFOC原始碼閱讀學習筆記：快速反正切函數 | YiguiDing的Blog小站](https://dingdingdang.online/%E7%94%B5%E5%AD%90/SimpleFOC%E6%BA%90%E7%A0%81%E9%98%85%E8%AF%BB%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/%E5%BF%AB%E9%80%9F%E5%8F%8D%E6%AD%A3%E5%88%87%E8%AE%A1%E7%AE%97.html)
-
-+ SMO
-    - [徹底吃透滑模觀測器（PMSM無感演算法）（理論精講+推導+演算法+調參+硬體運行） - 知乎](https://zhuanlan.zhihu.com/p/416224632)
-    - [整體擼一遍PMSM的滑模觀測器（SMO）公式+模型+程式碼\_滑膜觀測器-CSDN部落格](https://blog.csdn.net/sy243772901/article/details/131270372)
-
+# FOC 
 + [FOC 演算法 | Arduino-FOC](https://docs.simplefoc.com/docs_chinese/foc_implementation)
 + [手把手学电控系列第二篇：FOC控制理论——从根源上解释电流环PI参数如何设计\_运动控制系统陈伯时-CSDN博客](https://blog.csdn.net/sy243772901/article/details/143486257)
 + [ebf\_motor\_tutorial\_stm32f407/improve\_part/PID\_detailed.rst at master · Embedfire-motor/ebf\_motor\_tutorial\_stm32f407](https://github.com/Embedfire-motor/ebf_motor_tutorial_stm32f407/blob/master/improve_part/PID_detailed.rst)
@@ -29,4 +17,21 @@
 + [電機控制中載波頻率大小的確定 - 知乎](https://zhuanlan.zhihu.com/p/483801715)
 
 + [FOC學習筆記（八）—–SVPWM相鄰向量作用時長計算 - 侯先生的技術小站](https://jianwei.fun/?p=2140)
+
+
+## TI FOC
+    - [InstaSPIN-FOC™ 和InstaSPIN-MOTION](https://www.ti.com.cn/cn/lit/ug/zhcu083i/zhcu083i.pdf)
+    - [TI INSTASPIN FOC 使用心得 - HackMD](https://hackmd.io/@TomT0329/Bk1gODIjj)
+
+## FOC-CORDIC
+    - [atan\_lookup/atan.cpp at master · xiezhq-hermann/atan\_lookup](https://github.com/xiezhq-hermann/atan_lookup/blob/master/atan.cpp)
+    - [FOC-CORDIC坐標旋轉數字計算方法](http://www.360doc.com/content/24/0313/11/36367108_1117028387.shtml)
+
+    - [反正切CORDIC計算單晶片-無刷電機單晶片365](http://www.dpj365.com/?p=854)
+    - [SimpleFOC原始碼閱讀學習筆記：快速反正切函數 | YiguiDing的Blog小站](https://dingdingdang.online/%E7%94%B5%E5%AD%90/SimpleFOC%E6%BA%90%E7%A0%81%E9%98%85%E8%AF%BB%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/%E5%BF%AB%E9%80%9F%E5%8F%8D%E6%AD%A3%E5%88%87%E8%AE%A1%E7%AE%97.html)
+
+## SMO
+    - [徹底吃透滑模觀測器（PMSM無感演算法）（理論精講+推導+演算法+調參+硬體運行） - 知乎](https://zhuanlan.zhihu.com/p/416224632)
+    - [整體擼一遍PMSM的滑模觀測器（SMO）公式+模型+程式碼\_滑膜觀測器-CSDN部落格](https://blog.csdn.net/sy243772901/article/details/131270372)
+
 
