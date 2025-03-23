@@ -11,6 +11,8 @@
 
     - [5.5 STM32驅動開發-通用與高級定時器](https://microdynamics.github.io/1.%20Breeze%20Mini%E5%9B%9B%E8%BD%B4%E9%A3%9E%E8%A1%8C%E5%99%A8/5.5%20STM32%E9%A9%B1%E5%8A%A8%E5%BC%80%E5%8F%91-%E9%80%9A%E7%94%A8%E4%B8%8E%E9%AB%98%E7%BA%A7%E5%AE%9A%E6%97%B6%E5%99%A8/)
 
+    - [STM32F103C8T6 TIM4 同時組態4路PWM輸出](https://www.rymcu.com/article/9)
+
 # FOC 
 + [FOC 演算法 | Arduino-FOC](https://docs.simplefoc.com/docs_chinese/foc_implementation)
 + [手把手学电控系列第二篇：FOC控制理论——从根源上解释电流环PI参数如何设计\_运动控制系统陈伯时-CSDN博客](https://blog.csdn.net/sy243772901/article/details/143486257)
