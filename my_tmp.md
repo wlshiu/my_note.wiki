@@ -51,6 +51,7 @@
 ## SMO
 + [徹底吃透滑模觀測器（PMSM無感演算法）（理論精講+推導+演算法+調參+硬體運行） - 知乎](https://zhuanlan.zhihu.com/p/416224632)
 + [整體擼一遍PMSM的滑模觀測器（SMO）公式+模型+程式碼\_滑膜觀測器-CSDN部落格](https://blog.csdn.net/sy243772901/article/details/131270372)
++ [基於滑模觀測器誤差補償的永磁同步電機無位置感測器控制策略](https://dgjsxb.ces-transaction.com/fileup/HTML/2023-2-398.htm)
 
 + [電機控制-滑模觀測器（SWO）原理\_滑模觀測器原理-CSDN部落格](https://blog.csdn.net/qq_27158179/article/details/83658950)
 
@@ -60,6 +61,10 @@
 + [怎樣對無感FOC電機的參數進行測量 - 黃工無刷電機學習 - 電子技術論壇 - 廣受歡迎的專業電子論壇!](https://bbs.elecfans.com/jishu_2142285_1_1.html)
 + [基于滑模观测器的无位置传感器 PMSM 控制系统](https://www.ti.com/cn/lit/an/zhca521/zhca521.pdf?ts=1742728462156&ref_url=https%253A%252F%252Fwww.google.com%252F)
 + [很受用！無刷電機參數測量方法 - 知乎](https://zhuanlan.zhihu.com/p/510931812)
++ [[CN103869170A - 電機中電阻的估算](https://patents.google.com/patent/CN103869170A/zh)](https://patents.google.com/patent/CN103869170A/zh)
+
+
+
 
 
 
