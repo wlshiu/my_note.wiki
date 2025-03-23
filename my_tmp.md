@@ -13,6 +13,7 @@
 
     - [STM32F103C8T6 TIM4 同時組態4路PWM輸出](https://www.rymcu.com/article/9)
     - [STM32 TIM高級定時器死區時間的計算](http://www.360doc.com/content/20/0706/19/6973384_922649213.shtml)
+    - [使用STM32F30x/31x PWM 剎車特性進行電機控制](https://www.st.com.cn/resource/zh/application_note/an4277-how-to-use-pwm-shutdown-for-motor-control-and-digital-power-conversion-on-stm32-mcus-stmicroelectronics.pdf)
 
 # FOC 
 + [FOC 演算法 | Arduino-FOC](https://docs.simplefoc.com/docs_chinese/foc_implementation)
