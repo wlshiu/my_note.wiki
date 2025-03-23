@@ -1,9 +1,15 @@
+
++ git clone https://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@github.com/
+
 # PWM
 + [pwm-project/pwm](https://github.com/pwm-project/pwm/)
 + [PWM Generation Code](https://bradysalz.com/technical/pwm-generator/)
 + [How to generate PWM using python](https://stackoverflow.com/questions/36726384/how-to-generate-pwm-using-python)
 
-+ git clone https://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@github.com/
++ STM32
+    - [PWM 生成 - Elec Wiki](https://elec.alampy.com/stm32/timer/pwm_generation/)
+
+    - [5.5 STM32驅動開發-通用與高級定時器](https://microdynamics.github.io/1.%20Breeze%20Mini%E5%9B%9B%E8%BD%B4%E9%A3%9E%E8%A1%8C%E5%99%A8/5.5%20STM32%E9%A9%B1%E5%8A%A8%E5%BC%80%E5%8F%91-%E9%80%9A%E7%94%A8%E4%B8%8E%E9%AB%98%E7%BA%A7%E5%AE%9A%E6%97%B6%E5%99%A8/)
 
 # FOC 
 + [FOC 演算法 | Arduino-FOC](https://docs.simplefoc.com/docs_chinese/foc_implementation)
