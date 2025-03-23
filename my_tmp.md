@@ -52,7 +52,7 @@
 + [徹底吃透滑模觀測器（PMSM無感演算法）（理論精講+推導+演算法+調參+硬體運行） - 知乎](https://zhuanlan.zhihu.com/p/416224632)
 + [整體擼一遍PMSM的滑模觀測器（SMO）公式+模型+程式碼\_滑膜觀測器-CSDN部落格](https://blog.csdn.net/sy243772901/article/details/131270372)
 
-
++ [電機控制-滑模觀測器（SWO）原理\_滑模觀測器原理-CSDN部落格](https://blog.csdn.net/qq_27158179/article/details/83658950)
 
 
 
