@@ -236,6 +236,33 @@ C99
 
 # Cortex-M
 
++ `__SSAT`
+
+    ```
+    #if defined  (__GNUC__)
+        static inline int __SSAT_GUN(int32_t VAL, int32_t BITPOS) {
+            int32_t min = -(1<<(BITPOS-1));
+            int32_t max = (1<<(BITPOS-1)) - 1;
+            if (VAL < min)
+                return min;
+            else if (VAL > max)
+                return max;
+            else
+                return VAL;
+        }
+        #define __SSAT(VAL, BITPOS)     __SSAT_GUN(VAL,BITPOS)
+    #else
+        #define __SSAT(VAL, BITPOS)     _ssatl(VAL , 0, BITPOS)
+    #endif
+     
+    #if defined(__GNUC__)
+        #define __CLZ   __builtin_clz
+    #else
+         #define __CLZ  __clz
+    #endif
+    ```
+
+
 + get PC register
 
 ```c
