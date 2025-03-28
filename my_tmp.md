@@ -49,6 +49,10 @@
 + software
     - [WhitneyDluhosh/CORDIC: SENG440-Project](https://github.com/WhitneyDluhosh/CORDIC)
     - [cassuto/CORDIC-all-in-one-verilog: FPGA version of CORDIC algorithm that evaluates all the trigonometric and anti-trigonometric functions.](https://github.com/cassuto/CORDIC-all-in-one-verilog/tree/master)
+    - [AF754/src/cordic.c at main · johnmaxrin/AF754](https://github.com/johnmaxrin/AF754/blob/main/src/cordic.c)
+
+
+
 
 ## SMO
 + [徹底吃透滑模觀測器（PMSM無感演算法）（理論精講+推導+演算法+調參+硬體運行） - 知乎](https://zhuanlan.zhihu.com/p/416224632)
