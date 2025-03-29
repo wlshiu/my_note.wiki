@@ -51,7 +51,8 @@
     - [cassuto/CORDIC-all-in-one-verilog: FPGA version of CORDIC algorithm that evaluates all the trigonometric and anti-trigonometric functions.](https://github.com/cassuto/CORDIC-all-in-one-verilog/tree/master)
     - [AF754/src/cordic.c at main · johnmaxrin/AF754](https://github.com/johnmaxrin/AF754/blob/main/src/cordic.c)
 
-
+    - [lib/cordic.c - linux-imx - Git at Google](https://coral.googlesource.com/linux-imx/+/refs/tags/6-3/lib/cordic.c)
+    - [include/linux/cordic.h - linux-imx - Git at Google](https://coral.googlesource.com/linux-imx/+/refs/tags/6-3/include/linux/cordic.h)
 
 
 ## SMO
