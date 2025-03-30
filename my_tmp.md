@@ -64,6 +64,9 @@
 + [電機控制-滑模觀測器（SWO）原理\_滑模觀測器原理-CSDN部落格](https://blog.csdn.net/qq_27158179/article/details/83658950)
 + [基于滑模观测器的无位置传感器 PMSM 控制系统](https://www.ti.com/cn/lit/an/zhca521/zhca521.pdf?ts=1742728462156&ref_url=https%253A%252F%252Fwww.google.com%252F)
 
++ [*foc控制演算法及原理詳解](http://www.360doc.com/content/20/0526/01/25614_914556982.shtml)
+
+
 ## 參數的測量
 
 + [無刷電機一些關鍵參數的測量 - 知乎](https://zhuanlan.zhihu.com/p/107119880)
