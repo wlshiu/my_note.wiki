@@ -65,7 +65,7 @@
 + [基于滑模观测器的无位置传感器 PMSM 控制系统](https://www.ti.com/cn/lit/an/zhca521/zhca521.pdf?ts=1742728462156&ref_url=https%253A%252F%252Fwww.google.com%252F)
 
 + [*foc控制演算法及原理詳解](http://www.360doc.com/content/20/0526/01/25614_914556982.shtml)
-
++ [PMSM/Motor Driver Code/PMSMx/atan2CORDIC.s at master · FrauBluher/PMSM](https://github.com/FrauBluher/PMSM/blob/master/Motor%20Driver%20Code/PMSMx/atan2CORDIC.s)
 
 ## 參數的測量
 
