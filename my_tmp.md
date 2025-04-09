@@ -1,6 +1,8 @@
 
 + git clone https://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@github.com/
 
++ [How to read safely from stdin in C | Alexandra Zaharia](https://alexandra-zaharia.github.io/posts/how-to-read-safely-from-stdin-in-c/)
+
 # PWM
 + [pwm-project/pwm](https://github.com/pwm-project/pwm/)
 + [PWM Generation Code](https://bradysalz.com/technical/pwm-generator/)
