@@ -37,9 +37,16 @@
 
 + [FOC學習筆記（八）—–SVPWM相鄰向量作用時長計算 - 侯先生的技術小站](https://jianwei.fun/?p=2140)
 
+
+
+
 ## ESP32
 + [iqmath](https://github.com/espressif/idf-extra-components/tree/master/iqmath)
 + [pid_ctrl](https://github.com/espressif/idf-extra-components/tree/master/pid_ctrl)
+
+
+
+
 
 ## TI FOC
 + [InstaSPIN-FOC™ 和InstaSPIN-MOTION](https://www.ti.com.cn/cn/lit/ug/zhcu083i/zhcu083i.pdf)
@@ -47,6 +54,13 @@
 + [ReikoR/instaspin-bldc-driver-firmware](https://github.com/ReikoR/instaspin-bldc-driver-firmware/tree/master)
 + [TI INSTASPIN FOC 使用心得 - HackMD](https://hackmd.io/@TomT0329/Bk1gODIjj)
 + [InstaSPIN-FOC™ 和InstaSPIN-MOTION™ User’s Guide](https://www.ti.com.cn/cn/lit/ug/zhcu083i/zhcu083i.pdf)
+
+## Microchip
++ [lvmc-dspic33ck256mp508-an1078: Sensorless Field Oriented Control of a PMSM with sliding mode observer](https://github.com/microchip-pic-avr-solutions/lvmc-dspic33ck256mp508-an1078/tree/main)
++ [mchv3-dspic33ck256mp508-an1206: Sensorless FOC (PLL estimator) of AC induction motor with field weakening](https://github.com/microchip-pic-avr-solutions/mchv3-dspic33ck256mp508-an1206/tree/main)
+
+
+
 
 
 ## FOC-CORDIC
