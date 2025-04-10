@@ -3,6 +3,9 @@
 
 + [How to read safely from stdin in C | Alexandra Zaharia](https://alexandra-zaharia.github.io/posts/how-to-read-safely-from-stdin-in-c/)
 
++ [ATC MCU电机控制算法介绍.pdf](https://www.autochips.com/uploads/file/20230803/2023080317070268.pdf)
+
+
 # PWM
 + [pwm-project/pwm](https://github.com/pwm-project/pwm/)
 + [PWM Generation Code](https://bradysalz.com/technical/pwm-generator/)
@@ -38,7 +41,8 @@
 + [InstaSPIN-FOC™ 和InstaSPIN-MOTION](https://www.ti.com.cn/cn/lit/ug/zhcu083i/zhcu083i.pdf)
 + [TI INSTASPIN FOC 使用心得 - HackMD](https://hackmd.io/@TomT0329/Bk1gODIjj)
 + [ReikoR/instaspin-bldc-driver-firmware](https://github.com/ReikoR/instaspin-bldc-driver-firmware/tree/master)
-
++ [TI INSTASPIN FOC 使用心得 - HackMD](https://hackmd.io/@TomT0329/Bk1gODIjj)
++ [InstaSPIN-FOC™ 和InstaSPIN-MOTION™ User’s Guide](https://www.ti.com.cn/cn/lit/ug/zhcu083i/zhcu083i.pdf)
 
 
 ## FOC-CORDIC
