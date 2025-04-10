@@ -61,8 +61,8 @@
 
 ## Microchip
 + [microchip-pic-avr-solutions](https://github.com/orgs/microchip-pic-avr-solutions/repositories)
-+ [lvmc-dspic33ck256mp508-an1078: Sensorless Field Oriented Control of a PMSM with sliding mode observer](https://github.com/microchip-pic-avr-solutions/lvmc-dspic33ck256mp508-an1078/tree/main)
-+ [mchv3-dspic33ck256mp508-an1206: Sensorless FOC (PLL estimator) of AC induction motor with field weakening](https://github.com/microchip-pic-avr-solutions/mchv3-dspic33ck256mp508-an1206/tree/main)
++ [an1078: Sensorless Field Oriented Control of a PMSM with sliding mode observer](https://github.com/microchip-pic-avr-solutions/lvmc-dspic33ck256mp508-an1078/tree/main)
++ [an1206: Sensorless FOC (PLL estimator) of AC induction motor with field weakening](https://github.com/microchip-pic-avr-solutions/mchv3-dspic33ck256mp508-an1206/tree/main)
 
 
 
