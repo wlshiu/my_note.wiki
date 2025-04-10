@@ -85,7 +85,18 @@
     - [include/linux/cordic.h - linux-imx - Git at Google](https://coral.googlesource.com/linux-imx/+/refs/tags/6-3/include/linux/cordic.h)
 
 
-## SMO
+
+
+
+
+## Oberser
+
++ [觀測器篇1，如何徹底理解反電動勢觀測器？ - 知乎](https://zhuanlan.zhihu.com/p/647411311)
++ [電壓型磁鏈觀測器和電流型磁鏈觀測器 - 知乎](https://zhuanlan.zhihu.com/p/667387527)
+
+
+
+### SMO
 + [徹底吃透滑模觀測器（PMSM無感演算法）（理論精講+推導+演算法+調參+硬體運行） - 知乎](https://zhuanlan.zhihu.com/p/416224632)
 + [整體擼一遍PMSM的滑模觀測器（SMO）公式+模型+程式碼\_滑膜觀測器-CSDN部落格](https://blog.csdn.net/sy243772901/article/details/131270372)
 + [基於滑模觀測器誤差補償的永磁同步電機無位置感測器控制策略](https://dgjsxb.ces-transaction.com/fileup/HTML/2023-2-398.htm)
