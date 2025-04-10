@@ -90,7 +90,7 @@
 
 
 ## Oberser
-
++ [【永磁同步電機（PMSM）】 8. 位置觀測器的原理與模擬模型-CSDN部落格](https://blog.csdn.net/youcans/article/details/142528528)
 + [觀測器篇1，如何徹底理解反電動勢觀測器？ - 知乎](https://zhuanlan.zhihu.com/p/647411311)
 + [電壓型磁鏈觀測器和電流型磁鏈觀測器 - 知乎](https://zhuanlan.zhihu.com/p/667387527)
 
