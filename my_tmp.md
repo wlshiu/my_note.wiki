@@ -39,6 +39,13 @@
 
 ### simulation
 + [Pete9008/IPMMotorSim: IPM Motor Simulator for use with OpenInverter FOC build of stm32-sine](https://github.com/Pete9008/IPMMotorSim/tree/main)
++ [dbking77/foc\_sim: Field-oriented controller simulator](https://github.com/dbking77/foc_sim)
++ [Embedded - Mastering motor control: implementation in C++](https://www.embedded.com/mastering-motor-control-implementation-in-c/)
+
+
+
+
+
 
 
 ## ESP32
