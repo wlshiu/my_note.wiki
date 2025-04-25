@@ -37,7 +37,8 @@
 
 + [FOC學習筆記（八）—–SVPWM相鄰向量作用時長計算 - 侯先生的技術小站](https://jianwei.fun/?p=2140)
 
-
+### simulation
++ [Pete9008/IPMMotorSim: IPM Motor Simulator for use with OpenInverter FOC build of stm32-sine](https://github.com/Pete9008/IPMMotorSim/tree/main)
 
 
 ## ESP32
