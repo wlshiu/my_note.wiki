@@ -10,8 +10,8 @@
 
 # Pre-Unit (標幺值, PU)
 + [標幺值究竟是何方神聖？為什麼聽著名字怪怪的？\_單位制\_下圖\_元件](https://www.sohu.com/a/579933065_120098911)
-+ [機電人生 EMLife: 標麼制](https://e-m-life.blogspot.com/search/label/%E6%A8%99%E9%BA%BC%E5%88%B6)
-
++ [機電人生 EMLife: 標幺制](https://e-m-life.blogspot.com/search/label/%E6%A8%99%E9%BA%BC%E5%88%B6)
++ [常用電力電子標幺化公式彙總 - 知乎](https://zhuanlan.zhihu.com/p/578948423)
 
 
 # PWM
