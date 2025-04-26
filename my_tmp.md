@@ -7,6 +7,10 @@
 
 + [vedderb/bldc: The VESC motor control firmware](https://github.com/vedderb/bldc)
 
+# Pre-Unit (標幺值, PU)
+[標幺值究竟是何方神聖？為什麼聽著名字怪怪的？\_單位制\_下圖\_元件](https://www.sohu.com/a/579933065_120098911)
+
+
 
 
 # PWM
