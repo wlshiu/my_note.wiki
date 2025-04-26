@@ -20,14 +20,19 @@
 + [How to generate PWM using python](https://stackoverflow.com/questions/36726384/how-to-generate-pwm-using-python)
 
 
-+ STM32
-    - [PWM 生成 - Elec Wiki](https://elec.alampy.com/stm32/timer/pwm_generation/)
+## STM32
++ [PWM 生成 - Elec Wiki](https://elec.alampy.com/stm32/timer/pwm_generation/)
 
-    - [5.5 STM32驅動開發-通用與高級定時器](https://microdynamics.github.io/1.%20Breeze%20Mini%E5%9B%9B%E8%BD%B4%E9%A3%9E%E8%A1%8C%E5%99%A8/5.5%20STM32%E9%A9%B1%E5%8A%A8%E5%BC%80%E5%8F%91-%E9%80%9A%E7%94%A8%E4%B8%8E%E9%AB%98%E7%BA%A7%E5%AE%9A%E6%97%B6%E5%99%A8/)
++ [5.5 STM32驅動開發-通用與高級定時器](https://microdynamics.github.io/1.%20Breeze%20Mini%E5%9B%9B%E8%BD%B4%E9%A3%9E%E8%A1%8C%E5%99%A8/5.5%20STM32%E9%A9%B1%E5%8A%A8%E5%BC%80%E5%8F%91-%E9%80%9A%E7%94%A8%E4%B8%8E%E9%AB%98%E7%BA%A7%E5%AE%9A%E6%97%B6%E5%99%A8/)
 
-    - [STM32F103C8T6 TIM4 同時組態4路PWM輸出](https://www.rymcu.com/article/9)
-    - [STM32 TIM高級定時器死區時間的計算](http://www.360doc.com/content/20/0706/19/6973384_922649213.shtml)
-    - [使用STM32F30x/31x PWM 剎車特性進行電機控制](https://www.st.com.cn/resource/zh/application_note/an4277-how-to-use-pwm-shutdown-for-motor-control-and-digital-power-conversion-on-stm32-mcus-stmicroelectronics.pdf)
++ [STM32F103C8T6 TIM4 同時組態4路PWM輸出](https://www.rymcu.com/article/9)
++ [STM32 TIM高級定時器死區時間的計算](http://www.360doc.com/content/20/0706/19/6973384_922649213.shtml)
++ [使用STM32F30x/31x PWM 剎車特性進行電機控制](https://www.st.com.cn/resource/zh/application_note/an4277-how-to-use-pwm-shutdown-for-motor-control-and-digital-power-conversion-on-stm32-mcus-stmicroelectronics.pdf)
++ [再探FOC——讀一讀St電機庫原始碼 - Fun\_Cheong's](https://funcheong.cn/index.php/archives/20/)
+
+
+
+
 
 # FOC 
 + [FOC 演算法 | Arduino-FOC](https://docs.simplefoc.com/docs_chinese/foc_implementation)
