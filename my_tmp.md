@@ -29,7 +29,7 @@
 + [STM32 TIM高級定時器死區時間的計算](http://www.360doc.com/content/20/0706/19/6973384_922649213.shtml)
 + [使用STM32F30x/31x PWM 剎車特性進行電機控制](https://www.st.com.cn/resource/zh/application_note/an4277-how-to-use-pwm-shutdown-for-motor-control-and-digital-power-conversion-on-stm32-mcus-stmicroelectronics.pdf)
 + [再探FOC——讀一讀St電機庫原始碼 - Fun\_Cheong's](https://funcheong.cn/index.php/archives/20/)
-
++ [haotianh9/DengFOC\_on\_STM32: My implementation of Field-Oriented Control(FOC) on STM32 following DengFOC's tutorial](https://github.com/haotianh9/DengFOC_on_STM32/tree/main)
 
 
 
