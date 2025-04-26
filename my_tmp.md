@@ -14,10 +14,16 @@
 + [常用電力電子標幺化公式彙總 - 知乎](https://zhuanlan.zhihu.com/p/578948423)
 
 
+
+
+
 # PWM
 + [pwm-project/pwm](https://github.com/pwm-project/pwm/)
 + [PWM Generation Code](https://bradysalz.com/technical/pwm-generator/)
 + [How to generate PWM using python](https://stackoverflow.com/questions/36726384/how-to-generate-pwm-using-python)
+
+
+
 
 
 ## STM32
@@ -34,6 +40,11 @@
 + [Aiano/FOC\_Driver at 37c4014dde37f5fee8032fe9aadb306817a4dfd5](https://github.com/Aiano/FOC_Driver/tree/37c4014dde37f5fee8032fe9aadb306817a4dfd5)
 
 
+
+
+
+
+
 # FOC 
 + [FOC 演算法 | Arduino-FOC](https://docs.simplefoc.com/docs_chinese/foc_implementation)
 + [手把手学电控系列第二篇：FOC控制理论——从根源上解释电流环PI参数如何设计\_运动控制系统陈伯时-CSDN博客](https://blog.csdn.net/sy243772901/article/details/143486257)
@@ -47,10 +58,17 @@
 
 + [FOC學習筆記（八）—–SVPWM相鄰向量作用時長計算 - 侯先生的技術小站](https://jianwei.fun/?p=2140)
 
+
+
+
+
+
+
 ### simulation
 + [Pete9008/IPMMotorSim: IPM Motor Simulator for use with OpenInverter FOC build of stm32-sine](https://github.com/Pete9008/IPMMotorSim/tree/main)
 + [dbking77/foc\_sim: Field-oriented controller simulator](https://github.com/dbking77/foc_sim)
 + [Embedded - Mastering motor control: implementation in C++](https://www.embedded.com/mastering-motor-control-implementation-in-c/)
++ [markisus/motor\_sim: BLDC and PMSM Motor Simulation](https://github.com/markisus/motor_sim/tree/master)
 
 
 
@@ -124,6 +142,10 @@
 
 + [*foc控制演算法及原理詳解](http://www.360doc.com/content/20/0526/01/25614_914556982.shtml)
 + [PMSM/Motor Driver Code/PMSMx/atan2CORDIC.s at master · FrauBluher/PMSM](https://github.com/FrauBluher/PMSM/blob/master/Motor%20Driver%20Code/PMSMx/atan2CORDIC.s)
+
+
+
+
 
 ## 參數的測量
 
