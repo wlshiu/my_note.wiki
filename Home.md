@@ -199,6 +199,13 @@ Welcome to the my_note wiki!
     - [ldma_single_transfer](https://github.com/SiliconLabs/gos-emlib-examples/tree/master/ldma_single_transfer)
     - [Gecko SDK](https://github.com/SiliconLabs/sdk_support)
     - [EFM32-Library](https://github.com/hrshygoodness/EFM32-Library)
++ Microchip
+    - [Microchip MPLAB Harmony - GitHub](https://github.com/Microchip-MPLAB-Harmony)
+    - [Microchip-MPLAB-Harmony/motor_control: Harmony 3 Motor Control Library](https://github.com/Microchip-MPLAB-Harmony/motor_control)
+    - [Microchip-MPLAB-Harmony/mc_apps_sam_c2x](https://github.com/Microchip-MPLAB-Harmony/mc_apps_sam_c2x/tree/master)
+
+
+
 
 ## Google
 + [Google](https://github.com/google)
