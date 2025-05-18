@@ -6,7 +6,7 @@
 + [ATC MCU电机控制算法介绍.pdf](https://www.autochips.com/uploads/file/20230803/2023080317070268.pdf)
 
 + [vedderb/bldc: The VESC motor control firmware](https://github.com/vedderb/bldc)
-
++ [RV-Link](git@gitlab.com:zbitsemi/rv_link.git)
 
 # Pre-Unit (標幺值, PU)
 + [標幺值究竟是何方神聖？為什麼聽著名字怪怪的？\_單位制\_下圖\_元件](https://www.sohu.com/a/579933065_120098911)
