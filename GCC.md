@@ -234,6 +234,21 @@ C99
         ./src/XlibInt.c:void *_XGetRequest(Display *dpy, CARD8 type, size_t len)
         ```
 
+## binutils
+
++ output disassemble 
+    > [objdump(1) - Linux manual page](https://man7.org/linux/man-pages/man1/objdump.1.html)
+
+    ```
+    $ objdump -Sx app.elf > app.disa
+    ```
++ elf to bin
+    > [objcopy(1) - Linux manual page](https://man7.org/linux/man-pages/man1/objcopy.1.html)
+
+    ```
+    $ objcopy -O binary -S app.elf app.bin
+    ```
+
 # Cortex-M
 
 + `__SSAT`
