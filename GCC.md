@@ -233,6 +233,11 @@ C99
         $ grep -RI _XGetRequest .
         ./src/XlibInt.c:void *_XGetRequest(Display *dpy, CARD8 type, size_t len)
         ```
++ disable waning message when compile
+
+    ```
+    -Wno-xxxx
+    ```
 
 ## binutils
 
