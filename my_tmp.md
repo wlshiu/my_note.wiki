@@ -183,6 +183,8 @@
 + [VirtualBox中的E\_FAIL 0x80004005錯誤-原因和解決方案](https://ik4.es/zh-TW/e_fail-0x80004005-error-en-virtualbox-causas-y-soluciones/)
 + [6 Ways to Fix VirtualBox Result Code: E\_FAIL (0x80004005) Error in Windows](https://helpdeskgeek.com/6-ways-to-fix-virtualbox-result-code-e_fail-0x80004005-error-in-windows/)
 + [Virtual box 6.1 0x80004005 错误\_组件: machinewrap-CSDN博客](https://blog.csdn.net/lzgeye/article/details/104637611?utm_medium=distribute.pc_relevant.none-task-blog-2~default~baidujs_baidulandingword~default-4-104637611-blog-126877660.235^v43^control&spm=1001.2101.3001.4242.3&utm_relevant_index=7)
++ [如何完全解除安裝virtualbox\_virtualbox怎麼解除安裝-CSDN部落格](https://blog.csdn.net/AD_00001/article/details/135150460)
++ [如何清除 VirtualBox 快取以提高效能](https://www.imymac.tw/powermymac/clear-virtualbox-cache.html)
 
 
 
