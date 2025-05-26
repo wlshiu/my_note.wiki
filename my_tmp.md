@@ -177,6 +177,11 @@
 
 + [VirtualBox中的E\_FAIL 0x80004005錯誤-原因和解決方案](https://ik4.es/zh-TW/e_fail-0x80004005-error-en-virtualbox-causas-y-soluciones/)
 + [6 Ways to Fix VirtualBox Result Code: E\_FAIL (0x80004005) Error in Windows](https://helpdeskgeek.com/6-ways-to-fix-virtualbox-result-code-e_fail-0x80004005-error-in-windows/)
++ [Virtual box 6.1 0x80004005 错误\_组件: machinewrap-CSDN博客](https://blog.csdn.net/lzgeye/article/details/104637611?utm_medium=distribute.pc_relevant.none-task-blog-2~default~baidujs_baidulandingword~default-4-104637611-blog-126877660.235^v43^control&spm=1001.2101.3001.4242.3&utm_relevant_index=7)
+
+
+
+
 
 
 
@@ -187,5 +192,6 @@
 
 + [示範在 Hyper-V 安裝 Ubuntu 20.04 LTS 伺服器版本的完整過程 - YouTube](https://www.youtube.com/watch?v=8KLa6_6Vyiw&ab_channel=Will%E4%BF%9D%E5%93%A5)
 
++ 
 
 
