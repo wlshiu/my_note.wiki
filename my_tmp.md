@@ -169,6 +169,9 @@
 
 
 
+## VirtualBOX issues
++ [vm virtualBOX啟動Ubuntu等 虛擬機器報錯0X80004005\_virtualbox 0x80004005-CSDN部落格](https://blog.csdn.net/weixin_42192884/article/details/146921254?spm=1001.2101.3001.6650.4&utm_medium=distribute.pc_relevant.none-task-blog-2%7Edefault%7EYuanLiJiHua%7EPosition-4-146921254-blog-127206629.235%5Ev43%5Econtrol&depth_1-utm_source=distribute.pc_relevant.none-task-blog-2%7Edefault%7EYuanLiJiHua%7EPosition-4-146921254-blog-127206629.235%5Ev43%5Econtrol&utm_relevant_index=8)
+
 
 
 
