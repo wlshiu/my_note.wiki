@@ -77,7 +77,6 @@
 
 
 
-
 ## ESP32
 + [iqmath](https://github.com/espressif/idf-extra-components/tree/master/iqmath)
 + [pid_ctrl](https://github.com/espressif/idf-extra-components/tree/master/pid_ctrl)
@@ -158,6 +157,14 @@
 + [[CN103869170A - 電機中電阻的估算](https://patents.google.com/patent/CN103869170A/zh)](https://patents.google.com/patent/CN103869170A/zh)
 
 
+
+
+
+
+
+## VMware 
++ [How to Install Ubuntu 22.04 LTS on VMware Workstation Player On Windows 11 - YouTube](https://www.youtube.com/watch?v=NhlhJFKmzpk&ab_channel=ProgrammingKnowledge)
++ [使用 Samba 把VMware 裡的Ubuntu 20.04 的目錄共享給Windows](https://www.skfwe.cn/p/%E4%BD%BF%E7%94%A8-samba-%E6%8A%8Avmware-%E9%87%8C%E7%9A%84ubuntu-20.04-%E7%9A%84%E7%9B%AE%E5%BD%95%E5%85%B1%E4%BA%AB%E7%BB%99windows/)
 
 
 
