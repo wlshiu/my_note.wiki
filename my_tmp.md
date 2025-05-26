@@ -180,5 +180,14 @@
 
 
 
+## Hyper-V 
+
++ [如何在 Win10 / Win11 家用版安裝 Hyper-V 虛擬機器？ - 理財工程師 Mars](https://blog.hungwin.com.tw/windows-home-hyper-v/)
++ [Hyper-V在Windows 11部署本地Ubuntu虛擬機器\_hyper-v ubuntu-CSDN部落格](https://blog.csdn.net/ChaimMacTavish/article/details/140281754)
+
++ [示範在 Hyper-V 安裝 Ubuntu 20.04 LTS 伺服器版本的完整過程 - YouTube](https://www.youtube.com/watch?v=8KLa6_6Vyiw&ab_channel=Will%E4%BF%9D%E5%93%A5)
+
+
+
 
 
