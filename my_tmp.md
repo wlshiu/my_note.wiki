@@ -176,7 +176,7 @@
 + [[已解決]virtualbox出現報錯 提示：E\_FAIL (0x80004005)\_virtualbox 0x80004005-CSDN部落格](https://blog.csdn.net/LHZ233/article/details/139861378?spm=1001.2101.3001.6650.6&utm_medium=distribute.pc_relevant.none-task-blog-2%7Edefault%7EBlogCommendFromBaidu%7ERate-6-139861378-blog-127206629.235%5Ev43%5Econtrol&depth_1-utm_source=distribute.pc_relevant.none-task-blog-2%7Edefault%7EBlogCommendFromBaidu%7ERate-6-139861378-blog-127206629.235%5Ev43%5Econtrol&utm_relevant_index=12) 
 
 + [VirtualBox中的E\_FAIL 0x80004005錯誤-原因和解決方案](https://ik4.es/zh-TW/e_fail-0x80004005-error-en-virtualbox-causas-y-soluciones/)
-
++ [6 Ways to Fix VirtualBox Result Code: E\_FAIL (0x80004005) Error in Windows](https://helpdeskgeek.com/6-ways-to-fix-virtualbox-result-code-e_fail-0x80004005-error-in-windows/)
 
 
 
