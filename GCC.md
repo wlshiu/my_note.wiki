@@ -135,6 +135,7 @@ C99
 
     ```
     $ gcc -E -dM - < /dev/null
+    $ xxx-gcc -E -dM - < /dev/null | grep yyy
     ```
 
 + GCC 展開巨集 (macro)
