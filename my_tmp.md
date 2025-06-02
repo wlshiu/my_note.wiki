@@ -207,5 +207,6 @@
 + [2吋大頭照產生器，免費使用和下載！](https://www.aipassportphotos.com/zh-tw/photo-35x45-milimetres)
 + [線上證件照產生器：免費自製證件照和大頭照，五秒去背換白背景 - MyEdit](https://myedit.online/tw/photo-editor/passport-photo-maker)
 + [證件照尺寸規定：手機就可當大頭照產生器，自製1吋及2吋照片](https://tw.cyberlink.com/blog/photo-editing-tips/2009/id-photo-app)
++ [2025 免費快速【自製證件大頭照】8個方法－App/電腦/線上](https://www.pkstep.com/diy-passport-photo/)
 + [PicWish- AI 線上製作證件照](https://cfcdn.apowersoft.info/astro/picwish/_astro/tryNow-bg@2880w.96efde77.avif)
 + [使用【証件大頭照APP】來製作二吋正面半身脫帽照片檔](https://reg.aca.stu.edu.tw/archives/8913)
