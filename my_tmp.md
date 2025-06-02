@@ -205,4 +205,5 @@
 ## Misc
 
 + [2吋大頭照產生器，免費使用和下載！](https://www.aipassportphotos.com/zh-tw/photo-35x45-milimetres)
++ [線上證件照產生器：免費自製證件照和大頭照，五秒去背換白背景 - MyEdit](https://myedit.online/tw/photo-editor/passport-photo-maker)
 + [使用【証件大頭照APP】來製作二吋正面半身脫帽照片檔](https://reg.aca.stu.edu.tw/archives/8913)
