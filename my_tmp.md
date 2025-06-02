@@ -202,3 +202,7 @@
 + 
 
 
+## Misc
+
++ [2吋大頭照產生器，免費使用和下載！](https://www.aipassportphotos.com/zh-tw/photo-35x45-milimetres)
++ [使用【証件大頭照APP】來製作二吋正面半身脫帽照片檔](https://reg.aca.stu.edu.tw/archives/8913)
