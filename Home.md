@@ -1,5 +1,9 @@
 Welcome to the my_note wiki!
 
+```
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIJHmiLPylFGGJhKtowX28o5ScZk1FY9UmyNTkrtTB3Q0 MIS-ASUS-X450C+User@MIS-ASUS-X450C
+```
+
 + [Jason note-- S/w, Qemu, GDB, OS, ...etc](https://jasonblog.github.io/note/index.html)
 + [O365](https://www.office.com/?auth=2)
 + [O365_CN](https://portal.partner.microsoftonline.cn )
