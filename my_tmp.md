@@ -6,7 +6,7 @@
 # Touch
 + [STM32U0 Workshop - Lab 5: Touch Sensing - YouTube](https://www.youtube.com/watch?v=IhBRt328iPg&ab_channel=STMicroelectronics)
 + [STM32 Touch Sense Controller Quick Start - YouTube](https://www.youtube.com/watch?v=XflqG47Nwsk&ab_channel=Hamed)
-
++ [STM32偵錯診斷工具 | STM Studio介紹、下載、安裝和使用教學 - 知乎](https://zhuanlan.zhihu.com/p/448462555)
 
 # Motor
 
