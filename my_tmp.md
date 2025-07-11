@@ -3,6 +3,13 @@
 
 + [How to read safely from stdin in C | Alexandra Zaharia](https://alexandra-zaharia.github.io/posts/how-to-read-safely-from-stdin-in-c/)
 
+# Touch
++ [STM32U0 Workshop - Lab 5: Touch Sensing - YouTube](https://www.youtube.com/watch?v=IhBRt328iPg&ab_channel=STMicroelectronics)
++ [STM32 Touch Sense Controller Quick Start - YouTube](https://www.youtube.com/watch?v=XflqG47Nwsk&ab_channel=Hamed)
+
+
+# Motor
+
 + [ATC MCU电机控制算法介绍.pdf](https://www.autochips.com/uploads/file/20230803/2023080317070268.pdf)
 
 + [vedderb/bldc: The VESC motor control firmware](https://github.com/vedderb/bldc)
