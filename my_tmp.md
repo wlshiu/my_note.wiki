@@ -11,6 +11,8 @@
 
 ### Goertzel
 + [Programs/c/goertzel at master · Harvie/Programs](https://github.com/Harvie/Programs/tree/master/c/goertzel)
+    - [embedded - Implementation of Goertzel algorithm in C - Stack Overflow](https://stackoverflow.com/questions/11579367/implementation-of-goertzel-algorithm-in-c)
+
 
 # Motor
 
