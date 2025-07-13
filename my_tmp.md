@@ -9,6 +9,9 @@
 + [STM32 Touch Sense Controller Quick Start - YouTube](https://www.youtube.com/watch?v=XflqG47Nwsk&ab_channel=Hamed)
 + [STM32偵錯診斷工具 | STM Studio介紹、下載、安裝和使用教學 - 知乎](https://zhuanlan.zhihu.com/p/448462555)
 
+### Goertzel
++ [Programs/c/goertzel at master · Harvie/Programs](https://github.com/Harvie/Programs/tree/master/c/goertzel)
+
 # Motor
 
 + [ATC MCU电机控制算法介绍.pdf](https://www.autochips.com/uploads/file/20230803/2023080317070268.pdf)
