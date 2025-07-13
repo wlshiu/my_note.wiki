@@ -10,6 +10,7 @@
 + [STM32偵錯診斷工具 | STM Studio介紹、下載、安裝和使用教學 - 知乎](https://zhuanlan.zhihu.com/p/448462555)
 
 ### Goertzel
++ [*A Fixed-Point Implementation of the Goertzel Algorithm in C](https://remcycles.net/blog/goertzel.html)
 + [Programs/c/goertzel at master · Harvie/Programs](https://github.com/Harvie/Programs/tree/master/c/goertzel)
     - [embedded - Implementation of Goertzel algorithm in C - Stack Overflow](https://stackoverflow.com/questions/11579367/implementation-of-goertzel-algorithm-in-c)
 
