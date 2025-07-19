@@ -3,6 +3,9 @@
 
 + [How to read safely from stdin in C | Alexandra Zaharia](https://alexandra-zaharia.github.io/posts/how-to-read-safely-from-stdin-in-c/)
 + [UART波形詳解-電子工程專輯](https://www.eet-china.com/mp/a38253.html)
++ [STM32CubeMX學習筆記（18）——DAC介面使用（輸出電壓）\_dac輸出電壓-CSDN部落格](https://blog.csdn.net/qq_36347513/article/details/114702071)
+
+
 
 # Touch
 + [STM32U0 Workshop - Lab 5: Touch Sensing - YouTube](https://www.youtube.com/watch?v=IhBRt328iPg&ab_channel=STMicroelectronics)
