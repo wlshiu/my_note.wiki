@@ -5,6 +5,7 @@
 + [UART波形詳解-電子工程專輯](https://www.eet-china.com/mp/a38253.html)
 
 ### DAC
++ [STM32DAC輸出可調電壓、三角波、正弦波\_stm32 dac輸出電壓-CSDN部落格](https://blog.csdn.net/weixin_67907028/article/details/134751128?utm_medium=distribute.pc_relevant.none-task-blog-2~default~baidujs_baidulandingword~default-1-134751128-blog-114702071.235^v43^control&spm=1001.2101.3001.4242.2&utm_relevant_index=3)
 + [STM32CubeMX學習筆記（18）——DAC介面使用（輸出電壓）\_dac輸出電壓-CSDN部落格](https://blog.csdn.net/qq_36347513/article/details/114702071)
 + [matthiasbock/libad53x4: C library to control an Analog Devices AD5304/AD5314/AD5324 Digital-Analog-Converter via SPI](https://github.com/matthiasbock/libad53x4/tree/master)
 + [DAC輸出有毛刺，如何消除，大牛來解釋！ - 每日頭條](https://kknews.cc/zh-tw/news/p2byzj8.html)
