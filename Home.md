@@ -421,6 +421,12 @@ killall qemu-system-arm
 
 # Windows
 ----
+## Windows 11
++ 顯示完整右鍵選單
+
+    ```
+    > reg add "HKCU\Software\Classes\CLSID\{86ca1aa0-34aa-4e8b-a509-50c905bae2a2}\InprocServer32" /f /ve
+    ```
 
 ## FTDI
 + [FT4222H](https://www.ftdichip.cn/Products/ICs/FT4222H.html)
