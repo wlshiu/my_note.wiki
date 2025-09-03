@@ -19,3 +19,11 @@
         # ubunbu
         $ JLinkExe -AutoConnect 1 -Device STM32F103C8 -If SWD -Speed 4000 -CommandFile stm32F1_flash.jlink
         ```
+
+    - `z_jlink_download.bat`
+
+        ```
+        set PATH=D:/Keil_v5/Arm/Segger/; 
+        JLink.exe -autoconnect 1 -device STM32F103C8 -If swd -Speed 4000 -CommandFile .\stm32F1_flash.jlink
+        ```
+
