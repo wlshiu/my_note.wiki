@@ -9,7 +9,7 @@
         exit
         ```
 
-    - 
+    - 使用 Command-Line 結合 JLink 自動下載韌體
 
         ```
         # windows
