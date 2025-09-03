@@ -5,4 +5,16 @@
         r
         halt
         loadfile D:\Project.bin 0x08000000
+        go # trigger Target-Device run 
+        exit
+        ```
+
+    - 
+
+        ```
+        # windows
+        > JLink.exe -AutoConnect 1 -Device STM32F103C8 -If SWD -Speed 4000 -CommandFile stm32F1_flash.jlink
+
+        # ubunbu
+        $ JLinkExe -AutoConnect 1 -Device STM32F103C8 -If SWD -Speed 4000 -CommandFile stm32F1_flash.jlink
         ```
