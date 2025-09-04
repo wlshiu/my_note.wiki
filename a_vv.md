@@ -1,7 +1,10 @@
 + [bitbank2/BitBang\_I2C: A software I2C implementation to run on any GPIO pins on any system](https://github.com/bitbank2/BitBang_I2C/tree/master)
 + [bitbank2/Multi\_BitBang: A software I2C implementation to create multiple I2C buses using GPIO lines](https://github.com/bitbank2/Multi_BitBang/tree/master)
+
 + [24. SoftI2C—讀寫EEPROM — [野火]STM32庫開發實戰指南——基於野火MINI開發板 文件](https://doc.embedfire.com/mcu/stm32/f103mini/std/zh/latest/book/I2C.html)
     - [ebf\_stm32f103\_mini\_hal\_code/23-I2C-讀寫EEPROM/User/i2c/bsp\_i2c\_gpio.c at master · Embedfire-stm32f103-mini/ebf\_stm32f103\_mini\_hal\_code](https://github.com/Embedfire-stm32f103-mini/ebf_stm32f103_mini_hal_code/blob/master/23-I2C-%E8%AF%BB%E5%86%99EEPROM/User/i2c/bsp_i2c_gpio.c)
+    - [ebf\_stm32f103\_mini\_std\_code/24-I2C—讀寫EEPROM at master · Embedfire-stm32f103-mini/ebf\_stm32f103\_mini\_std\_code](https://github.com/Embedfire-stm32f103-mini/ebf_stm32f103_mini_std_code/tree/master/24-I2C%E2%80%94%E8%AF%BB%E5%86%99EEPROM)
+
 + [zephyr/drivers/i2c/i2c\_gpio.c at main · zephyrproject-rtos/zephyr](https://github.com/zephyrproject-rtos/zephyr/blob/main/drivers/i2c/i2c_gpio.c)
 + [[M480] EEPROM Access Using I2C - MCU BSP & Example Code | Nuvoton NuForum](https://forum.nuvoton.com/en/mcu-nudeveloper-ecosystem/bsp-example-code/8274)
 + [使用GPIO口模擬I2C匯流排並掛載裝置\_stm32 gpio模擬多路i2c匯流排同型號多裝置平行訪問-CSDN部落格](https://blog.csdn.net/Android_Man/article/details/5968430)
