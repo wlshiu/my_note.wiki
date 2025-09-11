@@ -237,7 +237,7 @@
 
 + [rv32emu 開發紀錄 - HackMD](https://hackmd.io/@Risheng/rv32emu)
 + [riscv-tests的使用 - 国内芯片技术交流 - RISC-V单片机中文网——全球首家只专注于RISC-V单片机行业应用的中文网站](https://www.risc-v1.com/thread-854-1-1.html)
-+ [建立自己的RISC-V彙編編譯環境如何建立自己的RISC-V編譯環境--彙編? 1．RISC-V編譯環境框架 這是我RI - 掘金](https://juejin.cn/post/7087541027900227597)
++ [建立自己的RISC-V彙編編譯環境 - 掘金](https://juejin.cn/post/7087541027900227597)
 + [Day 28 - 真正執行risc-v test、跑過第一支elf、及regression環境 - iT 邦幫忙::一起幫忙解決難題，拯救 IT 人的一天](https://ithelp.ithome.com.tw/articles/10339177)
 
 
