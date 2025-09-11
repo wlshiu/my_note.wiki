@@ -110,7 +110,7 @@
 + [使用riscv-tests進行指令測試（二）-CSDN部落格](https://blog.csdn.net/zyhse/article/details/138184267?spm=1001.2101.3001.6650.6&utm_medium=distribute.pc_relevant.none-task-blog-2%7Edefault%7EBlogCommendFromBaidu%7ERate-6-138184267-blog-109026113.235%5Ev43%5Econtrol&depth_1-utm_source=distribute.pc_relevant.none-task-blog-2%7Edefault%7EBlogCommendFromBaidu%7ERate-6-138184267-blog-109026113.235%5Ev43%5Econtrol&utm_relevant_index=11)
 + [【親測免費】 RISC-V 測試項目使用教學-CSDN部落格](https://blog.csdn.net/gitblog_00428/article/details/142776481?utm_medium=distribute.pc_relevant.none-task-blog-2~default~baidujs_baidulandingword~default-9-142776481-blog-140288413.235^v43^control&spm=1001.2101.3001.4242.6&utm_relevant_index=12)
 + [iT 邦幫忙::一起幫忙解決難題，拯救 IT 人的一天](https://ithelp.ithome.com.tw/m/articles/10327695)
-
++ [基于开源工具的 RISC-V 处理器核验证.pdf](https://dvcon-proceedings.org/wp-content/uploads/no-003-%E5%9F%BA%E4%BA%8E%E5%BC%80%E6%BA%90%E5%B7%A5%E5%85%B7%E7%9A%84risc-v%E5%A4%84%E7%90%86%E5%99%A8%E6%A0%B8%E9%AA%8C%E8%AF%81.pdf)
 
 
 ## TI FOC
