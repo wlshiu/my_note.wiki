@@ -115,6 +115,7 @@
 + [基于开源工具的 RISC-V 处理器核验证.pdf](https://dvcon-proceedings.org/wp-content/uploads/no-003-%E5%9F%BA%E4%BA%8E%E5%BC%80%E6%BA%90%E5%B7%A5%E5%85%B7%E7%9A%84risc-v%E5%A4%84%E7%90%86%E5%99%A8%E6%A0%B8%E9%AA%8C%E8%AF%81.pdf)
 + [使用riscv-tests進行指令測試（一）-CSDN部落格](https://blog.csdn.net/zyhse/article/details/138160571#41_ELFRAW_116)
 
++ [rv32emu 開發紀錄 - HackMD](https://hackmd.io/@Risheng/rv32emu)
 
 
 
