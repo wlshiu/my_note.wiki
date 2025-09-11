@@ -105,7 +105,9 @@
 + [pid_ctrl](https://github.com/espressif/idf-extra-components/tree/master/pid_ctrl)
 
 
-
+## RISC-V
++ [CPU系統級驗證——測試激勵——riscv-tests程式碼結構分析-CSDN部落格](https://blog.csdn.net/qq_39815222/article/details/109026113)
++ [使用riscv-tests進行指令測試（二）-CSDN部落格](https://blog.csdn.net/zyhse/article/details/138184267?spm=1001.2101.3001.6650.6&utm_medium=distribute.pc_relevant.none-task-blog-2%7Edefault%7EBlogCommendFromBaidu%7ERate-6-138184267-blog-109026113.235%5Ev43%5Econtrol&depth_1-utm_source=distribute.pc_relevant.none-task-blog-2%7Edefault%7EBlogCommendFromBaidu%7ERate-6-138184267-blog-109026113.235%5Ev43%5Econtrol&utm_relevant_index=11)
 
 
 ## TI FOC
