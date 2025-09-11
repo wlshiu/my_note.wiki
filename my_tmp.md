@@ -106,6 +106,7 @@
 
 
 ## RISC-V
++ [安裝使用riscv-tests測試工具包 | RCore](https://rcore.netlify.app/trouble/riscv-test.html)
 + [CPU系統級驗證——測試激勵——riscv-tests程式碼結構分析-CSDN部落格](https://blog.csdn.net/qq_39815222/article/details/109026113)
 + [使用riscv-tests進行指令測試（二）-CSDN部落格](https://blog.csdn.net/zyhse/article/details/138184267?spm=1001.2101.3001.6650.6&utm_medium=distribute.pc_relevant.none-task-blog-2%7Edefault%7EBlogCommendFromBaidu%7ERate-6-138184267-blog-109026113.235%5Ev43%5Econtrol&depth_1-utm_source=distribute.pc_relevant.none-task-blog-2%7Edefault%7EBlogCommendFromBaidu%7ERate-6-138184267-blog-109026113.235%5Ev43%5Econtrol&utm_relevant_index=11)
 + [【親測免費】 RISC-V 測試項目使用教學-CSDN部落格](https://blog.csdn.net/gitblog_00428/article/details/142776481?utm_medium=distribute.pc_relevant.none-task-blog-2~default~baidujs_baidulandingword~default-9-142776481-blog-140288413.235^v43^control&spm=1001.2101.3001.4242.6&utm_relevant_index=12)
