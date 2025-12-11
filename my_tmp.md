@@ -8,7 +8,7 @@
 + Button
     - [MaJerle/lwbtn: Lightweight button handler for embedded systems](https://github.com/MaJerle/lwbtn)
     - [AHardworkingPig/stm32-button: 嵌入式STM32按键功能库](https://github.com/AHardworkingPig/stm32-button)
-    - [MaJerle/lwbtn: Lightweight button handler for embedded systems](https://github.com/MaJerle/lwbtn)
+    - [0x1abin/MultiButton: Button driver for embedded system](https://github.com/0x1abin/MultiButton)
 
 ### Protothreads 
 + [LarryRuane/protothread: Automatically exported from code.google.com/p/protothread](https://github.com/LarryRuane/protothread/tree/master)
