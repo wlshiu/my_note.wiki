@@ -10,6 +10,9 @@
     - [AHardworkingPig/stm32-button: 嵌入式STM32按键功能库](https://github.com/AHardworkingPig/stm32-button)
     - [0x1abin/MultiButton: Button driver for embedded system](https://github.com/0x1abin/MultiButton)
 
++ libusb
+    - [GitHub - tytouf/libusb-cdc-example: USB CDC examples using libusb](https://github.com/tytouf/libusb-cdc-example/tree/master)
+
 ### Protothreads 
 + [LarryRuane/protothread: Automatically exported from code.google.com/p/protothread](https://github.com/LarryRuane/protothread/tree/master)
 + [RP2040 ProtoThreads](https://people.ece.cornell.edu/land/courses/ece4760/RP2040/C_SDK_protothreads/index_Protothreads.html)
