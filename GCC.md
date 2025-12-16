@@ -519,6 +519,45 @@ C99
     - [Overlay Description](https://www.cnblogs.com/HiDark/p/18166817#369-overlay-description)
     - [sifive/riscv-overlay-example: A RISC-V overlay example](https://github.com/sifive/riscv-overlay-example/tree/main)
 
+    - overlay section table
+        ```
+        MEMORY
+        {
+            flash (rxa!w) : ORIGIN = 0x00000000, LENGTH = 0x10000
+            sram (wxa!r)  : ORIGIN = 0x20000000, LENGTH = 0x1000
+            ovly (wxa!r)  : ORIGIN = 0x20000C00, LENGTH = 0x400
+        }
+
+        SECTIONS
+        {
+            /* overlays */
+            OVERLAY : NOCROSSREFS
+            {
+                .ovly0  { overlay0.o(.text .data) }
+                .ovly1  { overlay1.o(.text .data) }
+            } >ovly AT>flash
+          
+          ...
+
+            .data   :
+            {
+                . = ALIGN(4);
+                
+                /**
+                 *  In C code:
+                 *      extern uint32_t __ovly_table[2][3];
+                 *  In Compile time:
+                 *      assign the values to __ovly_table[2][3]
+                 */
+                __ovly_table = .; 
+                    LONG(ABSOLUTE(ADDR(.ovly0))); LONG(SIZEOF(.ovly0)); LONG(LOADADDR(.ovly0));
+                    LONG(ABSOLUTE(ADDR(.ovly1))); LONG(SIZEOF(.ovly1)); LONG(LOADADDR(.ovly1));
+            } >sram AT>flash
+          
+        }
+        ```
+
+
 # compile error
 
 + ` relocation truncated to fit: xxxx`
