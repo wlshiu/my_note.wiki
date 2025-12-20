@@ -13,6 +13,9 @@
 + libusb
     - [GitHub - tytouf/libusb-cdc-example: USB CDC examples using libusb](https://github.com/tytouf/libusb-cdc-example/tree/master)
 
++ Tool
+    - [d8208/HexMergeTool-intall-V1.00.03-20221029.7z · 开源工具包/HexMergeTool资源文件下载 - AtomGit | GitCode](https://gitcode.com/open-source-toolkit/d8208/blob/main/HexMergeTool-intall-V1.00.03-20221029.7z)
+
 ### Protothreads 
 + [LarryRuane/protothread: Automatically exported from code.google.com/p/protothread](https://github.com/LarryRuane/protothread/tree/master)
 + [RP2040 ProtoThreads](https://people.ece.cornell.edu/land/courses/ece4760/RP2040/C_SDK_protothreads/index_Protothreads.html)
