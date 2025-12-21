@@ -21,7 +21,7 @@
 ### Google Gemini 
 + [Gemini official web](https://gemini.google.com/app)
 + [Vibe Coding 是什麼？Gemini 3 入門教學：6 步驟生成可互動網頁 (含參考指令) - Grenade 手榴彈](https://grenade.tw/blog/vibe-coding-gemini-3/)
-
++ [Gemini 是什麼？分析 Gemini 16 個使用技巧、模型特色、價格 | 白話文商學院](https://frankchiu.io/ai-gemini-intro/)
 
 ### Protothreads 
 + [LarryRuane/protothread: Automatically exported from code.google.com/p/protothread](https://github.com/LarryRuane/protothread/tree/master)
