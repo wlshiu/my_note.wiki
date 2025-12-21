@@ -1,3 +1,5 @@
+> [linux-4.14.334 source code](https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git/tag/?h=v4.14.334)
+
 ## [從零開始的開源地下城](https://hackmd.io/@combo-tw)
 + [從零開始的開源地下城 - HackMD](https://hackmd.io/@combo-tw)
 + [combo-tw/LinuxBookClub: Linux 讀書會](https://github.com/combo-tw/LinuxBookClub)
