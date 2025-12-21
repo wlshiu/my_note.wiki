@@ -13,6 +13,8 @@
 + [linux内核与驱动调试-使用GDB+Qemu调试Linux 内核与驱动 - robotech\_erx - 博客园](https://www.cnblogs.com/robotech/p/16251920.html)
 + [使用QEMU和GDB调试Linux内核 | Consen](https://consen.github.io/2018/01/17/debug-linux-kernel-with-qemu-and-gdb/)
 + [VSCode+GDB+Qemu调试ARM64 linux内核 - 知乎](https://zhuanlan.zhihu.com/p/510289859)
++ [QEMU EDU 设备驱动 | jklincn](https://jklincn.com/posts/qemu-edu-driver/)
+
 
 
 ## MISC
