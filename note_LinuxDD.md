@@ -7,6 +7,8 @@
 
 + [奔跑吧-linux內核-qemu調試內核 | Jason note](https://jasonblog.github.io/note/qemu/ben_pao_5427-_linux_nei_6838-_qemu_diao_shi_nei_he.html)
 + [奔跑 linux kernel GDB 使用 | Jason note](https://jasonblog.github.io/note/qemu/ben_pao_linux_kernel_gdb_shi_yong.html)
++ [QEMU-在内核中增加驱动(6)\_qemu没有核显驱动-CSDN博客](https://blog.csdn.net/Jun626/article/details/117660746)
++ [linux内核与驱动调试-使用GDB+Qemu调试Linux 内核与驱动 - robotech\_erx - 博客园](https://www.cnblogs.com/robotech/p/16251920.html)
 
 ## MISC
 + [Scott31393/linux\_device\_driver\_examples: Linux device driver examples](https://github.com/Scott31393/linux_device_driver_examples)
