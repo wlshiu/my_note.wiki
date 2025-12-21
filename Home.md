@@ -280,8 +280,11 @@ Welcome to the my_note wiki!
 + [用QEMU模擬運行uboot從SD卡啟動Linux](https://www.cnblogs.com/pengdonglin137/p/12194548.html)
 + [qemu實踐一：arm + linux + u-boot + NFS](https://www.twblogs.net/a/5b85bf122b71775d1cd3e42d)
 + [QEMU 運行uboot，動態加載內核與文件系統](https://www.cnblogs.com/schips/p/12347820.html)
++ [QEMU 模拟器 - ESP32 - — ESP-IDF 编程指南 v5.5.1 文档](https://docs.espressif.com/projects/esp-idf/zh_CN/stable/esp32/api-guides/tools/qemu.html)
 + [用buildroot編譯整個系統，用qemu仿真vexpressa9](https://www.jianshu.com/p/a0d166bfe21f)
 + [基於 QEMU進行 arm 仿真開發 (以 vexpress-a9 為例)](https://www.cnblogs.com/schips/archive/2004/01/13/12345431.html)
+
+
 
 ```shell
 # -append "root=/dev/mmcblk0 console=ttyAMA0 loglevel=8"
