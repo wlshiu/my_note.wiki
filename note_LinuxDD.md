@@ -14,7 +14,7 @@
 + [使用QEMU和GDB调试Linux内核 | Consen](https://consen.github.io/2018/01/17/debug-linux-kernel-with-qemu-and-gdb/)
 + [VSCode+GDB+Qemu调试ARM64 linux内核 - 知乎](https://zhuanlan.zhihu.com/p/510289859)
 + [QEMU EDU 设备驱动 | jklincn](https://jklincn.com/posts/qemu-edu-driver/)
-
++ [d0u9/Linux-Device-Driver: Advanced examples of Linux Device Drivers (LDD3) and detailed manual for running examples in QEMU which is patched with virtual PCI, USB, serial devices. I am actively composing a new book about Driver Development in Linux Kernel.](https://github.com/d0u9/Linux-Device-Driver/tree/master)
 
 
 ## MISC
