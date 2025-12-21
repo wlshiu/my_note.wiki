@@ -18,6 +18,9 @@
 
     - [醉裡挑燈看Code: Linux + Vim + diff 真是絕配](https://tylpk.blogspot.com/2025/07/linux-vim.html?m=1)
 
+### Google Gemini 
++ [Gemini official web](https://gemini.google.com/app)
+
 ### Protothreads 
 + [LarryRuane/protothread: Automatically exported from code.google.com/p/protothread](https://github.com/LarryRuane/protothread/tree/master)
 + [RP2040 ProtoThreads](https://people.ece.cornell.edu/land/courses/ece4760/RP2040/C_SDK_protothreads/index_Protothreads.html)
