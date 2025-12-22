@@ -21,3 +21,4 @@
 + [Scott31393/linux\_device\_driver\_examples: Linux device driver examples](https://github.com/Scott31393/linux_device_driver_examples)
 + [Linux 内核驱动模块在kernel内核源码外部编译的方法\_跨内核编译驱动-CSDN博客](https://blog.csdn.net/tcjy1000/article/details/128960066)
 + [2025 iThome 鐵人賽 Linux kernel模組的開發](https://ithelp.ithome.com.tw/2020ironman/articles/958?page=1)
+
