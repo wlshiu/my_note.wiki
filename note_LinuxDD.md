@@ -15,7 +15,7 @@
 + [VSCode+GDB+Qemu调试ARM64 linux内核 - 知乎](https://zhuanlan.zhihu.com/p/510289859)
 + [QEMU EDU 设备驱动 | jklincn](https://jklincn.com/posts/qemu-edu-driver/)
 + [d0u9/Linux-Device-Driver: Advanced examples of Linux Device Drivers (LDD3) and detailed manual for running examples in QEMU which is patched with virtual PCI, USB, serial devices. I am actively composing a new book about Driver Development in Linux Kernel.](https://github.com/d0u9/Linux-Device-Driver/tree/master)
-
++ [arm64 linux+busybox 内核编译\_busybox arm-CSDN博客](https://blog.csdn.net/weiwenzem/article/details/139501481)
 
 ## MISC
 + [Scott31393/linux\_device\_driver\_examples: Linux device driver examples](https://github.com/Scott31393/linux_device_driver_examples)
