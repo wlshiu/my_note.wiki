@@ -6,6 +6,8 @@
 
 ### Tmp
 
++ Redmine
+    - [[Part 4: Redmine 專案進度掌握] 版本管理：管理專案版本，有效整體規劃 - iT 邦幫忙::一起幫忙解決難題，拯救 IT 人的一天](https://ithelp.ithome.com.tw/articles/10318614)
 + Call Frame Information
     - [apps-tools-software@lists.riscv.org | Limitation with Zcmp push/pop instructions and frame pointer](https://lists.riscv.org/g/apps-tools-software/topic/limitation_with_zcmp_push_pop/105865425)
     - [RISC-V 编程之 Frame Pointer和 backtrace\_嵌入式系统的技术博客\_51CTO博客](https://blog.51cto.com/zoomdy/5872105)
