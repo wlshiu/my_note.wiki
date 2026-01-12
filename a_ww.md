@@ -6,3 +6,8 @@
 
 ]}
 ```
+
+
+```
+$ sudo apt install libmpc-dev libgmp-dev libmpfr-dev
+```
