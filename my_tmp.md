@@ -6,6 +6,12 @@
 
 ### Tmp
 
++ LDD
+    - [用 gdb debug 在 QEMU 上跑的 Linux Kernel - AusTinTin](https://blog.austint.in/2022/01/16/run-and-debug-linux-kernel-in-qemu-vm.html)
+    - [Quick QEMU setup for Linux kernel module debugging - DEV Community](https://dev.to/alexeyden/quick-qemu-setup-for-linux-kernel-module-debugging-2nde)
+    - [Linux kernel module debug方案总结（QEMU VM版）\_内核模块debug-CSDN博客](https://blog.csdn.net/qq_26907291/article/details/129403236)
+    - [通過gdb調試內核和模塊 — The Linux Kernel documentation](https://docs.kernel.org/translations/zh_TW/dev-tools/gdb-kernel-debugging.html)
+
 + Qemu
     - [用QEMU来体会PCI/PCIE设备 | Yi颗烂樱桃](https://www.owalle.com/2021/12/09/qemu-pci/)
     - [luizinhosuraty/pciemu: PCIe Device Emulation in QEMU](https://github.com/luizinhosuraty/pciemu/tree/master)
