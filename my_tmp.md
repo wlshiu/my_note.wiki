@@ -9,6 +9,7 @@
 + Qemu
     - [用QEMU来体会PCI/PCIE设备 | Yi颗烂樱桃](https://www.owalle.com/2021/12/09/qemu-pci/)
     - [luizinhosuraty/pciemu: PCIe Device Emulation in QEMU](https://github.com/luizinhosuraty/pciemu/tree/master)
+    - [QEMU EDU 设备驱动 - 知乎](https://zhuanlan.zhihu.com/p/720901893)
 
 + Redmine
     - [[Part 4: Redmine 專案進度掌握] 版本管理：管理專案版本，有效整體規劃 - iT 邦幫忙::一起幫忙解決難題，拯救 IT 人的一天](https://ithelp.ithome.com.tw/articles/10318614)
