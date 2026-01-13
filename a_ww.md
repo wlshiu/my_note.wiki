@@ -11,3 +11,6 @@
 ```
 $ sudo apt install libmpc-dev libgmp-dev libmpfr-dev
 ```
+
+
++ [luizinhosuraty/pciemu: PCIe Device Emulation in QEMU](https://github.com/luizinhosuraty/pciemu/tree/master)
