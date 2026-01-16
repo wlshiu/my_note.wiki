@@ -14,3 +14,7 @@ $ sudo apt install libmpc-dev libgmp-dev libmpfr-dev
 
 
 + [luizinhosuraty/pciemu: PCIe Device Emulation in QEMU](https://github.com/luizinhosuraty/pciemu/tree/master)
+
++ [07步：挂载NFS根文件系统 - QEMU教程 | 宅学部落](https://www.zhaixue.cc/qemu/qemu-mount_nfs_rootfs.html)
++ [在Ubuntu18.04下安装qemu，搭建u-boot+Linux+NFS学习环境 - 知乎](https://zhuanlan.zhihu.com/p/262274834)
+
