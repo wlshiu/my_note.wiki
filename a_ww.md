@@ -20,6 +20,8 @@ $ sudo apt install libmpc-dev libgmp-dev libmpfr-dev
 + [在Ubuntu18.04下安装qemu，搭建u-boot+Linux+NFS学习环境 - 知乎](https://zhuanlan.zhihu.com/p/262274834)
 + [Qemu搭建ARM vexpress开发环境(三)----NFS网络根文件系统\_历史上今天-电子工程世界](https://www.eeworld.com.cn/mcu/hisic488238.html)
 + [Mastering-Embedded-Linux-Programming-Second-Edition/Chapter05/run-qemu-nfsroot.sh at master · PacktPublishing/Mastering-Embedded-Linux-Programming-Second-Edition](https://github.com/PacktPublishing/Mastering-Embedded-Linux-Programming-Second-Edition/blob/master/Chapter05/run-qemu-nfsroot.sh)
++ [qemu模拟vexpress编译linux内核(四)[完结篇] - 知乎](https://zhuanlan.zhihu.com/p/686924703)
+
 
 
 
