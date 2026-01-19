@@ -6,9 +6,9 @@
 
 ### Tmp
 
-+IPC
++ IPC
     - [IPC: Shared Memory Example](https://neokentblog.blogspot.com/2014/10/ipc-shared-memory-example.html)
-
+    - [超详细的linux进程间通信及其优缺点 - 知乎](https://zhuanlan.zhihu.com/p/671006475)
 
 + LDD
     - [用 gdb debug 在 QEMU 上跑的 Linux Kernel - AusTinTin](https://blog.austint.in/2022/01/16/run-and-debug-linux-kernel-in-qemu-vm.html)
