@@ -6,6 +6,10 @@
 
 ### Tmp
 
++IPC
+    - [IPC: Shared Memory Example](https://neokentblog.blogspot.com/2014/10/ipc-shared-memory-example.html)
+
+
 + LDD
     - [用 gdb debug 在 QEMU 上跑的 Linux Kernel - AusTinTin](https://blog.austint.in/2022/01/16/run-and-debug-linux-kernel-in-qemu-vm.html)
     - [Quick QEMU setup for Linux kernel module debugging - DEV Community](https://dev.to/alexeyden/quick-qemu-setup-for-linux-kernel-module-debugging-2nde)
