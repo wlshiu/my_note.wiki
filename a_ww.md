@@ -16,6 +16,7 @@ $ sudo apt install libmpc-dev libgmp-dev libmpfr-dev
 + [luizinhosuraty/pciemu: PCIe Device Emulation in QEMU](https://github.com/luizinhosuraty/pciemu/tree/master)
 
 ## NFS
++ [使用QEMU搭建基于aarch64架构的 U-boot+Linux+NFS开发环境\_专栏\_易百纳技术社区](https://www.ebaina.com/articles/140000016889)
 + [ARM64 Linux Kernel and rootfs(busybox or buildroot) via NFS over QEMU with GDB\_基于aarch64-linux-gnu架构开发的代码示例-CSDN博客](https://blog.csdn.net/zhuwade/article/details/127173739)
 
 + [07步：挂载NFS根文件系统 - QEMU教程 | 宅学部落](https://www.zhaixue.cc/qemu/qemu-mount_nfs_rootfs.html)
