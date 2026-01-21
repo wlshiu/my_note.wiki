@@ -12,6 +12,10 @@
 $ sudo apt install libmpc-dev libgmp-dev libmpfr-dev
 ```
 
+```
+$ cpio -iv < initrd
+```
+
 
 + [luizinhosuraty/pciemu: PCIe Device Emulation in QEMU](https://github.com/luizinhosuraty/pciemu/tree/master)
 
