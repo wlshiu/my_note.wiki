@@ -23,6 +23,11 @@ $ cpio -idv < initrd.cpio
 ## RISC-V
 + [RISC-V: 深入淺出從入門到放棄 :: 2022 iThome 鐵人賽](https://ithelp.ithome.com.tw/users/20151385/ironman/5332?page=1)
 
+
+## Telnet
++ [thekamik/Telnet-Client: Basic Telnet Client for Windows](https://github.com/thekamik/Telnet-Client/tree/main)
+
+
 ## NFS
 + [使用QEMU搭建基于aarch64架构的 U-boot+Linux+NFS开发环境\_专栏\_易百纳技术社区](https://www.ebaina.com/articles/140000016889)
 + [ARM64 Linux Kernel and rootfs(busybox or buildroot) via NFS over QEMU with GDB\_基于aarch64-linux-gnu架构开发的代码示例-CSDN博客](https://blog.csdn.net/zhuwade/article/details/127173739)
