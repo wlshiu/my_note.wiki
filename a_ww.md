@@ -26,6 +26,7 @@ $ cpio -idv < initrd.cpio
 
 ## Telnet
 + [thekamik/Telnet-Client: Basic Telnet Client for Windows](https://github.com/thekamik/Telnet-Client/tree/main)
++ [OpenOCD/OpenOCD.py at master · screwer/OpenOCD](https://github.com/screwer/OpenOCD/blob/master/OpenOCD.py)
 
 
 ## NFS
