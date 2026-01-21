@@ -13,7 +13,7 @@ $ sudo apt install libmpc-dev libgmp-dev libmpfr-dev
 ```
 
 ```
-$ cpio -iv < initrd
+$ cpio -iv < initrd.cpio
 ```
 
 
