@@ -30,6 +30,7 @@ $ cpio -idv < initrd.cpio
 + [imjustadog/openocd\_gd32e230\_flash: python scripts to flash GD32E230 with on-board GD-link, openocd](https://github.com/imjustadog/openocd_gd32e230_flash/blob/master/openocd_erase_flash.py)
 
 ## NFS
++ [Linux arm 内核选项和busybox选项 加载tun模块 -- 创建/dev/tun 字符设备\_linux .config tun-CSDN博客](https://blog.csdn.net/weixin_42191545/article/details/113184869)
 + [使用QEMU搭建基于aarch64架构的 U-boot+Linux+NFS开发环境\_专栏\_易百纳技术社区](https://www.ebaina.com/articles/140000016889)
 + [ARM64 Linux Kernel and rootfs(busybox or buildroot) via NFS over QEMU with GDB\_基于aarch64-linux-gnu架构开发的代码示例-CSDN博客](https://blog.csdn.net/zhuwade/article/details/127173739)
 
