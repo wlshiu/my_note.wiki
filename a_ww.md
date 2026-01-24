@@ -30,6 +30,7 @@ $ cpio -idv < initrd.cpio
 + [imjustadog/openocd\_gd32e230\_flash: python scripts to flash GD32E230 with on-board GD-link, openocd](https://github.com/imjustadog/openocd_gd32e230_flash/blob/master/openocd_erase_flash.py)
 
 ## NFS
++ [Ubuntu-20.04 双网卡：qemu桥接+上网配置 - 知乎](https://zhuanlan.zhihu.com/p/433736602)
 + [qemu 对于外部网卡的配置方式qemu 对于外部网卡的配置方式 - 掘金](https://juejin.cn/post/7491899094076866598)
 + [Linux arm 内核选项和busybox选项 加载tun模块 -- 创建/dev/tun 字符设备\_linux .config tun-CSDN博客](https://blog.csdn.net/weixin_42191545/article/details/113184869)
 + [Linux中TUN设备的详细讲解\_linux tun-CSDN博客](https://blog.csdn.net/LONG_Yi_1994/article/details/148154376?spm=1001.2101.3001.6650.2&utm_medium=distribute.pc_relevant.none-task-blog-2%7Edefault%7Ebaidujs_baidulandingword%7ECtr-2-148154376-blog-113184869.235%5Ev43%5Epc_blog_bottom_relevance_base4&depth_1-utm_source=distribute.pc_relevant.none-task-blog-2%7Edefault%7Ebaidujs_baidulandingword%7ECtr-2-148154376-blog-113184869.235%5Ev43%5Epc_blog_bottom_relevance_base4&utm_relevant_index=5)
