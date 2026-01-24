@@ -30,6 +30,7 @@ $ cpio -idv < initrd.cpio
 + [imjustadog/openocd\_gd32e230\_flash: python scripts to flash GD32E230 with on-board GD-link, openocd](https://github.com/imjustadog/openocd_gd32e230_flash/blob/master/openocd_erase_flash.py)
 
 ## NFS
++ [QEMU网络配置\_qemu 网络配置-CSDN博客](https://blog.csdn.net/JiMoKuangXiangQu/article/details/129321664?spm=1001.2101.3001.6650.14&utm_medium=distribute.pc_relevant.none-task-blog-2%7Edefault%7EBlogCommendFromBaidu%7ERate-14-129321664-blog-86426482.235%5Ev43%5Epc_blog_bottom_relevance_base4&depth_1-utm_source=distribute.pc_relevant.none-task-blog-2%7Edefault%7EBlogCommendFromBaidu%7ERate-14-129321664-blog-86426482.235%5Ev43%5Epc_blog_bottom_relevance_base4&utm_relevant_index=25)
 + [qemu arm虚拟机联网\_qemu搭建的虚拟机连不上网-CSDN博客](https://blog.csdn.net/lunhui2016/article/details/123751622)
 + [Ubuntu-20.04 双网卡：qemu桥接+上网配置 - 知乎](https://zhuanlan.zhihu.com/p/433736602)
 + [qemu 对于外部网卡的配置方式qemu 对于外部网卡的配置方式 - 掘金](https://juejin.cn/post/7491899094076866598)
