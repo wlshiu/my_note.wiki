@@ -14,3 +14,12 @@
     ```
 
 + [Jupyter Notebook 介紹、安裝及使用說明 (2023更新版) - SimpleLearn](https://simplelearn.tw/jupyter-notebook-intro-and-tutorial/)
+
+## FreeSimpleGUI
++ [spyoungtech/FreeSimpleGUI: The free-forever GUI library](https://github.com/spyoungtech/FreeSimpleGUI)
++ [PySimpleGUI](https://www.pysimplegui.com/#notice)
+
+
+
+
+
