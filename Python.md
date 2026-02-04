@@ -20,6 +20,7 @@
 + [PySimpleGUI](https://www.pysimplegui.com/#notice)
 + [PySimpleGUI 中文手册（常用部分） | Python 技术论坛](https://learnku.com/articles/48962)
 
-
+## Python OpenOCD
++ [Installation — PyOpenocdClient documentation](https://pyopenocdclient.readthedocs.io/en/latest/installing.html)
 
 
