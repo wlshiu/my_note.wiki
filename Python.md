@@ -18,7 +18,7 @@
 ## FreeSimpleGUI
 + [spyoungtech/FreeSimpleGUI: The free-forever GUI library](https://github.com/spyoungtech/FreeSimpleGUI)
 + [PySimpleGUI](https://www.pysimplegui.com/#notice)
-
++ [PySimpleGUI 中文手册（常用部分） | Python 技术论坛](https://learnku.com/articles/48962)
 
 
 
