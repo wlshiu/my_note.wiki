@@ -1,4 +1,6 @@
- 
+```
+git@gitlab.com:wlhsu/svd2gui.git
+```
 ```
 {signal: [
   {name: 'clk', wave: 'n................................'},
