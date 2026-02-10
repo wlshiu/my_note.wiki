@@ -28,7 +28,23 @@ $ cpio -idv < initrd.cpio
     - [4.3 Target Event使用: iT 邦幫忙](https://ithelp.ithome.com.tw/m/articles/10193006)
     - `stm32f4x.cfg`
         ```
-        $_TARGETNAME configure -event ...
+        $_TARGETNAME configure -event reset-init {
+            # Configure PLL to boost clock to HSI x 4 (64 MHz)
+            mww 0x40023804 0x08012008   ;# RCC_PLLCFGR 16 Mhz /8 (M) * 128 (N) /4(P)
+            mww 0x40023C00 0x00000102   ;# FLASH_ACR = PRFTBE | 2(Latency)
+            mmw 0x40023800 0x01000000 0 ;# RCC_CR |= PLLON
+            sleep 10                    ;# Wait for PLL to lock
+            mmw 0x40023808 0x00001000 0 ;# RCC_CFGR |= RCC_CFGR_PPRE1_DIV2
+            mmw 0x40023808 0x00000002 0 ;# RCC_CFGR |= RCC_CFGR_SW_PLL
+
+            # Boost JTAG frequency
+            adapter speed 8000
+        }
+
+        $_TARGETNAME configure -event reset-start {
+            # Reduce speed since CPU speed will slow down to 16MHz with the reset
+            adapter speed 2000
+        }
         ```
 
 
