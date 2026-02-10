@@ -47,6 +47,7 @@ $ cpio -idv < initrd.cpio
         }
         ```
 
++ [关于openocd的reset\_config配置 - zlyang - 博客园](https://www.cnblogs.com/zl-yang/p/10422676.html)
 
 ## RISC-V
 + [RISC-V: 深入淺出從入門到放棄 :: 2022 iThome 鐵人賽](https://ithelp.ithome.com.tw/users/20151385/ironman/5332?page=1)
