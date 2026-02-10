@@ -22,6 +22,16 @@ $ cpio -idv < initrd.cpio
 + [luizinhosuraty/pciemu: PCIe Device Emulation in QEMU](https://github.com/luizinhosuraty/pciemu/tree/master)
 + [SimpleGUI: 一个面向单色显示屏的开源GUI接口库。](https://gitee.com/Polarix/simplegui)
 
+## OpenOCD
+
++ Target Event
+    - [4.3 Target Event使用: iT 邦幫忙](https://ithelp.ithome.com.tw/m/articles/10193006)
+    - `stm32f4x.cfg`
+        ```
+        $_TARGETNAME configure -event ...
+        ```
+
+
 ## RISC-V
 + [RISC-V: 深入淺出從入門到放棄 :: 2022 iThome 鐵人賽](https://ithelp.ithome.com.tw/users/20151385/ironman/5332?page=1)
 
