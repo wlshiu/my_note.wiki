@@ -1,11 +1,17 @@
  
 + [ARM64 Linux Kernel and rootfs(busybox or buildroot) via NFS over QEMU with GDB\_基于aarch64-linux-gnu架构开发的代码示例-CSDN博客](https://blog.csdn.net/zhuwade/article/details/127173739)
 
-+ [Windows环境下基于Python的PyUSB库开发USB通讯\_notimplementederror: operation not supported or un-CSDN博客](https://blog.csdn.net/weixin_42967006/article/details/108755972)
-
 ```
 /home/nfs *(rw,sync,no_subtree_check,all_squash,insecure,anonuid=1000,anongid=1000)
 ```
+
+## USB
++ [Windows环境下基于Python的PyUSB库开发USB通讯\_notimplementederror: operation not supported or un-CSDN博客](https://blog.csdn.net/weixin_42967006/article/details/108755972)
++ [Using Python and the LIBUSB Library with USB Devices in Linux and Windows based systems.](https://www.ontrak.net/LibUSBPy.htm)
+
+
+
+## rootfs
 
 + z_gen_lite_rootfs.sh
 ```bash
