@@ -11,7 +11,36 @@
 + [Windows环境下基于Python的PyUSB库开发USB通讯\_notimplementederror: operation not supported or un-CSDN博客](https://blog.csdn.net/weixin_42967006/article/details/108755972)
 + [Using Python and the LIBUSB Library with USB Devices in Linux and Windows based systems.](https://www.ontrak.net/LibUSBPy.htm)
 
+## FreeSimpleGUI
 
++ tabgroup
+
+    ```
+    #!/usr/bin/env python
+    import FreeSimpleGUI as sg
+
+    def new_tab(index):
+        return sg.Tab(
+            f'Tab {index}',
+            [[sg.Text(' ~ '.join(f'This is Tab {index}' for k in range(10)))] for j in range(5)],
+            key=f'Tab {index}')
+    tabgroup = sg.TabGroup(
+        [[new_tab(i) for i in range(20)]],
+        key='Tabgroup')
+    layout = [
+        [sg.Column(
+            [[tabgroup]],
+            scrollable=True,                # Scrollable Column
+            vertical_scroll_only=False,     # With both of vrtical and horizontal scrollbar
+            size_subsample_height=1,        # height same as height of tabgroup
+            size_subsample_width=2,         # 1/2 width as width of tabgroup
+            key='Column')],
+    ]
+    window = sg.Window('Scrollable TabGroup', layout, finalize=True)    # window finalized required
+    # Hide the vertical scrollbar if not necessary, no such option for scrollable Column element at this moment
+    window['Column'].vsb.pack_forget()
+    window.read(close=True)
+    ```
 
 ## rootfs
 
