@@ -6,6 +6,7 @@
 ```
 
 ## USB
++ [hidapi · PyPI](https://pypi.org/project/hidapi/)
 + [usbx · PyPI](https://pypi.org/project/usbx/)
 + [Windows环境下基于Python的PyUSB库开发USB通讯\_notimplementederror: operation not supported or un-CSDN博客](https://blog.csdn.net/weixin_42967006/article/details/108755972)
 + [Using Python and the LIBUSB Library with USB Devices in Linux and Windows based systems.](https://www.ontrak.net/LibUSBPy.htm)
