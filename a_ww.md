@@ -52,6 +52,7 @@ $ cpio -idv < initrd.cpio
 
 
 ## Telnet
++ [seanmiddleditch/libtelnet: Simple RFC-complient TELNET implementation as a C library.](https://github.com/seanmiddleditch/libtelnet/tree/develop)
 + [thekamik/Telnet-Client: Basic Telnet Client for Windows](https://github.com/thekamik/Telnet-Client/tree/main)
 + [OpenOCD/OpenOCD.py at master · screwer/OpenOCD](https://github.com/screwer/OpenOCD/blob/master/OpenOCD.py)
 + [imjustadog/openocd\_gd32e230\_flash: python scripts to flash GD32E230 with on-board GD-link, openocd](https://github.com/imjustadog/openocd_gd32e230_flash/blob/master/openocd_erase_flash.py)
