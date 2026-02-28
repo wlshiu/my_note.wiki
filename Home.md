@@ -279,9 +279,16 @@ Welcome to the my_note wiki!
     - [free-pdk/easy-pdk-programmer-software: Easy PDK programmer for PADAUK microcontroller](https://github.com/free-pdk/easy-pdk-programmer-software/tree/master)
         1. [【亲测免费】 Easy PDK Programmer 软件使用教程-CSDN博客](https://blog.csdn.net/gitblog_00447/article/details/142545722)
 + [pdk-temp-pwm-fan/firmware at master · serisman/pdk-temp-pwm-fan](https://github.com/serisman/pdk-temp-pwm-fan/tree/master/firmware)
+
++ CodeBlock with SDCC
+    - [retiredfeline/codeblocks-wizard-pdk: Wizard directory for Padauk projects using SDCC for the code::blocks IDE](https://github.com/retiredfeline/codeblocks-wizard-pdk/tree/master)
+
 + VSCode with SDCC
     - [1500WK1500/platform-padauk](https://github.com/1500WK1500/platform-padauk/tree/master)
     - [分享一个免插件的VSCode开发sdcc-51方法](https://www.stcaimcu.com/forum.php?mod=viewthread&tid=7635&extra=page%3D1)
+
++ [应广单片机开发,介绍编程指南开发案例,IDE&仿真器,烧录器,代码生成器,以及单片机PDF文件下载](http://www.zicoic.com/padauk-technical/)
+
 
 ## Qemu
 + [qemu模擬arm系統vexpress-a9—uboot+uImage](https://www.twblogs.net/a/5b8d8bff2b717718833ed5f2)
