@@ -276,7 +276,8 @@ Welcome to the my_note wiki!
 + [Free PDK Documentation | Free PDK](https://free-pdk.github.io/)
 + [free-pdk repositories](https://github.com/orgs/free-pdk/repositories)
     - [free-pdk/free-pdk-examples: Code Examples for Padauk MCUs using the free-pdk/SDCC toolchain](https://github.com/free-pdk/free-pdk-examples/tree/master)
-    - [【亲测免费】 Easy PDK Programmer 软件使用教程-CSDN博客](https://blog.csdn.net/gitblog_00447/article/details/142545722)
+    - [free-pdk/easy-pdk-programmer-software: Easy PDK programmer for PADAUK microcontroller](https://github.com/free-pdk/easy-pdk-programmer-software/tree/master)
+        1. [【亲测免费】 Easy PDK Programmer 软件使用教程-CSDN博客](https://blog.csdn.net/gitblog_00447/article/details/142545722)
 + [分享一个免插件的VSCode开发sdcc-51方法](https://www.stcaimcu.com/forum.php?mod=viewthread&tid=7635&extra=page%3D1)
 
 ## Qemu
