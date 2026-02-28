@@ -50,6 +50,8 @@ $ cpio -idv < initrd.cpio
 ## RISC-V
 + [RISC-V: 深入淺出從入門到放棄 :: 2022 iThome 鐵人賽](https://ithelp.ithome.com.tw/users/20151385/ironman/5332?page=1)
 
+## SystemC
++ [SystemC: 哈囉，暖個身吧 - iT 邦幫忙::一起幫忙解決難題，拯救 IT 人的一天](https://ithelp.ithome.com.tw/articles/10265558)
 
 ## Telnet
 + [seanmiddleditch/libtelnet: Simple RFC-complient TELNET implementation as a C library.](https://github.com/seanmiddleditch/libtelnet/tree/develop)
