@@ -5,6 +5,10 @@
 /home/nfs *(rw,sync,no_subtree_check,all_squash,insecure,anonuid=1000,anongid=1000)
 ```
 
+## iThome 鐵人賽
++ [猴子都寫得出來的 RISC-V CPU Emulator :: 2021 iThome 鐵人賽](https://ithelp.ithome.com.tw/users/20140342/ironman/4591?page=3)
+    - [以終為始 - iT 邦幫忙::一起幫忙解決難題，拯救 IT 人的一天](https://ithelp.ithome.com.tw/articles/10273775)
+
 ## USB
 + [hidapi · PyPI](https://pypi.org/project/hidapi/)
 + [usbx · PyPI](https://pypi.org/project/usbx/)
