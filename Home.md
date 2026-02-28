@@ -276,7 +276,7 @@ Welcome to the my_note wiki!
 + [Free PDK Documentation | Free PDK](https://free-pdk.github.io/)
 + [free-pdk repositories](https://github.com/orgs/free-pdk/repositories)
     - [free-pdk/free-pdk-examples: Code Examples for Padauk MCUs using the free-pdk/SDCC toolchain](https://github.com/free-pdk/free-pdk-examples/tree/master)
-
++ [分享一个免插件的VSCode开发sdcc-51方法](https://www.stcaimcu.com/forum.php?mod=viewthread&tid=7635&extra=page%3D1)
 
 ## Qemu
 + [qemu模擬arm系統vexpress-a9—uboot+uImage](https://www.twblogs.net/a/5b8d8bff2b717718833ed5f2)
