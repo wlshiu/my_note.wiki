@@ -278,6 +278,7 @@ Welcome to the my_note wiki!
     - [free-pdk/free-pdk-examples: Code Examples for Padauk MCUs using the free-pdk/SDCC toolchain](https://github.com/free-pdk/free-pdk-examples/tree/master)
     - [free-pdk/easy-pdk-programmer-software: Easy PDK programmer for PADAUK microcontroller](https://github.com/free-pdk/easy-pdk-programmer-software/tree/master)
         1. [【亲测免费】 Easy PDK Programmer 软件使用教程-CSDN博客](https://blog.csdn.net/gitblog_00447/article/details/142545722)
++ [SimPad/Toolchain at master · cpldcpu/SimPad](https://github.com/cpldcpu/SimPad/tree/master/Toolchain)
 + [pdk-temp-pwm-fan/firmware at master · serisman/pdk-temp-pwm-fan](https://github.com/serisman/pdk-temp-pwm-fan/tree/master/firmware)
 
 + CodeBlock with SDCC
