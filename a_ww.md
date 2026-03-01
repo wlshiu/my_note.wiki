@@ -16,6 +16,28 @@ $ sudo apt install libmpc-dev libgmp-dev libmpfr-dev
 $ cpio -idv < initrd.cpio
 ```
 
+```
+#!/bin/bash
+
+help()
+{
+    echo "usage: %0 <svd path>"
+    exit -1
+}
+
+if [ $# != 1 ]; then
+    help
+fi
+
+svd_path=$1
+
+svd2gui $svd_path \
+    -peri HWTRIM -peri UID \
+    -peri GPIO -peri AFIO \
+    -peri SYSCFG -peri AMISC
+
+```
+
 
 + [luizinhosuraty/pciemu: PCIe Device Emulation in QEMU](https://github.com/luizinhosuraty/pciemu/tree/master)
 + [SimpleGUI: 一个面向单色显示屏的开源GUI接口库。](https://gitee.com/Polarix/simplegui)
