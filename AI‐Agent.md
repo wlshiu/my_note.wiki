@@ -7,6 +7,9 @@
 
 + [NotebookLM 10個進階提示詞！讓AI一眼抓出資料關鍵、分析產業真正潛力|數位時代 BusinessNext](https://www.bnext.com.tw/article/89924/notebooklm-prompt)
 
++ [Prompt Library](https://www.youtube.com/redirect?event=video_description&redir_token=QUFFLUhqbkotSEZQeTJVY3hxSDdHQnJYZENvdzNYRXFNd3xBQ3Jtc0tsa21sU3Y0XzU4OGZITF9aMjZoNWdyUThEbjY4cjM3eUVCVUtrWS03T0pjV2N2cU5XZURLTkxFZzN0N2JfbjZWZnpaR3VXX1Mwc3Rxbk9JZHVFZ013c2RaMW1xWWdDTmVodGtfNWJvY3Z1WWt0bUNYQQ&q=https%3A%2F%2Fyanger.pse.is%2F8nl685&v=gZOEm3NvIzw)
+    > + [AI提示詞也要系統化](https://www.youtube.com/watch?v=gZOEm3NvIzw)
+ 
 
 
 
