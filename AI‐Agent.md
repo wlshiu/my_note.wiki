@@ -5,6 +5,12 @@
 
 + [用 NotebookLM 讀大量書籍的方法，NotebookLM 使用案例分享 進化村｜助你學會閱讀寫作變現的好幫手](https://evolvingvillage.com/notebooklm/)
 
++ [NotebookLM 10個進階提示詞！讓AI一眼抓出資料關鍵、分析產業真正潛力|數位時代 BusinessNext](https://www.bnext.com.tw/article/89924/notebooklm-prompt)
+
+
+
+
+
 
 
 
