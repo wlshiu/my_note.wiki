@@ -11,7 +11,7 @@
     > + [AI提示詞也要系統化](https://www.youtube.com/watch?v=gZOEm3NvIzw)
  
 + [掌握 NotebookLM: 3 大心法與 9 組實戰提示詞 - by Browny - 《非正式寫作》](https://www.informalwriting.cc/p/notebooklm-3-writing-mindsets-prompts)
-
++ [懶人必學！4 招教你無腦生成神級 Prompt，不用再抄別人的懶人包也能打造專屬提示語，AI 從此聽懂你每句話、自動生成完美答案！｜泛科學院 - YouTube](https://www.youtube.com/watch?v=xqHUrLOJixQ)
 
 
 
