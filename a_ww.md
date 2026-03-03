@@ -38,6 +38,13 @@ svd2gui $svd_path \
 
 ```
 
+```
+#!/bin/bash
+
+cd nuclei-dlink
+make BOARD=gd32vf103v_rvstar clean
+make BOARD=gd32vf103v_rvstar -j dasm
+```
 
 + [luizinhosuraty/pciemu: PCIe Device Emulation in QEMU](https://github.com/luizinhosuraty/pciemu/tree/master)
 + [SimpleGUI: 一个面向单色显示屏的开源GUI接口库。](https://gitee.com/Polarix/simplegui)
