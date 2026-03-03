@@ -41,6 +41,13 @@ svd2gui $svd_path \
 ```
 #!/bin/bash
 
+#
+#// dir architecture
+# nuclei-dlink
+# nuclei-dlink_gdbserver
+# nuclei-sdk
+#
+
 cd nuclei-dlink
 make BOARD=gd32vf103v_rvstar clean
 make BOARD=gd32vf103v_rvstar -j dasm
