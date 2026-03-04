@@ -38,11 +38,12 @@ svd2gui $svd_path \
 
 ```
 
+
 ```
 #!/bin/bash
 
 #
-#// dir architecture
+#// dir architecture (https://gitlab.com/zbitsemi/rv_link.git)
 # nuclei-dlink
 # nuclei-dlink_gdbserver
 # nuclei-sdk
