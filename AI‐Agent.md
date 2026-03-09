@@ -1,6 +1,10 @@
 
 ## NotebookLM
 
++ Key words
+    - 在問題裡加上**具體**、**數據**、**建議**、**差異**這類關鍵字,AI 就知道你要詳細資訊,不是敷衍的摘要。
+
+
 + [結合NotebookLM與Gamma，讓 AI 簡報真正貼合你的教材](https://vocus.cc/article/69738d2bfd89780001002a69)
 
 + [NotebookLM教學圖解包「最新10個超強用法」！怎麼用？3步驟入門、免費方案、應用場景實測 - 今周刊](https://www.businesstoday.com.tw/article/category/183015/post/202512030089/)
