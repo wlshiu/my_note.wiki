@@ -1,6 +1,7 @@
 
 ## NotebookLM
-+ [*NotebookLM 爆火 16 組提示詞，精準提取海量數據精華：20 秒幹完 10 小時的活！徹底告別膚淺總結 ! 研究報告|產品調研|學術研究|商業行銷|一般資訊 🚀快速深挖整合的16 組提示詞 - YouTube](https://www.youtube.com/watch?v=ivlUY5jF0ss)
+
+
 + [NotebookLM教學圖解包「最新10個超強用法」！怎麼用？3步驟入門、免費方案、應用場景實測 - 今周刊](https://www.businesstoday.com.tw/article/category/183015/post/202512030089/)
 + [【NotebookLM 教學】功能最全面的免費 AI 筆記工具，7 種學習＋工作實戰情境全公開！ — 領先時代](https://leadingmrk.com/notebooklm-tutorial/)
 + [萬能AI筆記靠下對指令！NotebookLM創始成員推8用法 | 遠見雜誌](https://www.gvm.com.tw/article/123290)
