@@ -15,6 +15,16 @@
 
 + [Jupyter Notebook 介紹、安裝及使用說明 (2023更新版) - SimpleLearn](https://simplelearn.tw/jupyter-notebook-intro-and-tutorial/)
 
+
+## Python OpenOCD
++ [Installation — PyOpenocdClient documentation](https://pyopenocdclient.readthedocs.io/en/latest/installing.html)
+
+## Python jLink
++ [PyLink：使用 Python 控制您的 J-Link | 技术文章 | 汇顶科技开发者社区](https://developers.goodix.com/zh/bbs/blog_detail/02f8bfe2978746a7b18aa96d568c8f39)
++ [square/pylink: Python Library for device debugging/programming via J-Link](https://github.com/square/pylink)
++ [PyLink完整教程：用Python玩转SEGGER J-Link嵌入式调试-CSDN博客](https://blog.csdn.net/gitblog_00947/article/details/155960129)
+
+
 ## FreeSimpleGUI
 + [spyoungtech/FreeSimpleGUI: The free-forever GUI library](https://github.com/spyoungtech/FreeSimpleGUI)
 + [PySimpleGUI](https://www.pysimplegui.com/#notice)
@@ -72,8 +82,5 @@
 
     window.close()
     ```
-
-## Python OpenOCD
-+ [Installation — PyOpenocdClient documentation](https://pyopenocdclient.readthedocs.io/en/latest/installing.html)
 
 
