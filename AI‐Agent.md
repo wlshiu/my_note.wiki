@@ -26,7 +26,7 @@
 + AI 文獻處理實戰
     - [[DAY 22]AI 文獻處理實戰(1)：使用 PyPDF2、Ollama 和 Chromadb 建立你的自動化流程](https://ithelp.ithome.com.tw/articles/10350235)
     - [[DAY 23]AI 文獻處理實戰(2)：從文獻理解到輸出 Markdown 重點整理 ，程式碼完整解析](https://ithelp.ithome.com.tw/articles/10350239)
-
++ [实验 | 使用本地大模型从论文PDF中提取结构化信息 | 大邓和他的PYTHON](https://textdata.cn/blog/2024-08-03-literature-document-parsing-using-large-language-models-with-code/)
 
 
 
