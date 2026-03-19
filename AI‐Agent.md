@@ -16,6 +16,10 @@
     - Qwen2.5 7B (Instruct): 阿里巴巴出品, 中文能力最強, 且在程式碼和邏輯推理方面表現優異
     - Gemma 2 9B: Google 新架構, 在記憶體使用與推理效能上優化良好
     - DeepSeek-R1-Distill-Qwen-7B/8B: 推理與程式能力優異
+    - CodeLlama: 對 Python/C++/Java 等語言有超高精度,尤其擅長大型專案
+    - DeepSeek-Coder: 記憶體效率高,適合處理長程式碼或多檔案專案
+    - Qwen 2.5 Coder: 輕量級多語言程式設計任務,快速程式碼補全,對中文程式文件產生友好
+    - StarCoder2: 腳本編寫能力強
 
 + 推理、複雜任務與程式碼 `14B ~ 32B+`
     > 適合有高階顯示卡 (12GB VRAM 以上) 的工作站
