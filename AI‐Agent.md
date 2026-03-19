@@ -11,6 +11,8 @@
     > 適合一般電腦、筆電（8GB-16GB RAM），速度快，語境理解能力佳
 
     - Llama 3.1 8B Instruct: Meta 的主力模型, 通用能力最平衡, 支援 128K 超長上下文
+    - Llama-3-Taiwan: 第一個開源台灣繁體中文LLM, 基於`Meta/Llama 系列`的微調模型
+    - Llama-3.2-Taiwan-3B-Instruct
     - Qwen2.5 7B (Instruct): 阿里巴巴出品, 中文能力最強, 且在程式碼和邏輯推理方面表現優異
     - Gemma 2 9B: Google 新架構, 在記憶體使用與推理效能上優化良好
     - DeepSeek-R1-Distill-Qwen-7B/8B: 推理與程式能力優異
@@ -22,6 +24,8 @@
     - DeepSeek-R1 (14B/32B+): 強大的推理模型, 特別適合邏輯推理與困難問題
     - Mistral-Nemo-12B: 指令遵循能力強
     - WizardLM-2 (7B/8x22B): 微軟發布, 在複雜聊天、多語言和推理任務上非常出色
+    - GPT-OSS 20B: 高階推理、工具呼叫、AI Agent工作流程、GPT-4 層次的效能
+    - DeepSeek V3.2-Exp: 高階推理能力、思考模式、數學問題解決能力、程式碼分析能力
 
 ## NotebookLM
 
