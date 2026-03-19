@@ -30,7 +30,7 @@
 
 ## LM Studio
 + [[Data Science] 想在自己電腦上玩大型語言模型？ LM Studio的使用指南](https://tako-analytics.com/2024-12-9-data-science-want-to-run-large-language-models-on-your-own-computer-a-guide-to-using-lm-studio/)
-
++ [使用 LM Studio 本地部署中文摘要模型並整合 n8n 工作流](https://ithelp.ithome.com.tw/m/articles/10383897)
 
 
 
