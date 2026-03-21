@@ -1,3 +1,5 @@
++ [Hung-yi Lee - YouTube](https://www.youtube.com/@HungyiLeeNTU)
+
 ## LLM Module
 > 量化版本(Quantization): 建議選擇名為 q4_k_m 或簡稱 q4 的版本,這是效能與體積的最佳平衡
 
