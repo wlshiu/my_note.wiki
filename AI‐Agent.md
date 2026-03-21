@@ -31,6 +31,11 @@
     - GPT-OSS 20B: 高階推理、工具呼叫、AI Agent工作流程、GPT-4 層次的效能
     - DeepSeek V3.2-Exp: 高階推理能力、思考模式、數學問題解決能力、程式碼分析能力
 
+## OpenClaw 
++ [OpenClaw 安裝教學：5 分鐘讓 AI 助理跑起來 | 好事發生數位](https://ohya.co/blog/openclaw-installation-guide)
++ [如何在Windows安裝 OpenClaw 龍蝦AI代理人（Gemini + Telegram + WSL） · Ivon的部落格](https://ivonblog.com/posts/openclaw-windows-wsl/)
++ [OpenClaw 保姆級部署安裝教程 | 幣安廣場上的 0xMay](https://www.binance.com/zh-TC/square/post/36008200678113)
+
 ## NotebookLM
 
 + Key words
