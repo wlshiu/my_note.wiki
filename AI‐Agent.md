@@ -1,8 +1,4 @@
-## [Hung-yi Lee - YouTube](https://www.youtube.com/@HungyiLeeNTU)
-+ [解剖小龍蝦 — 以 OpenClaw 為例介紹 AI Agent 的運作原理 - YouTube](https://www.youtube.com/watch?v=2rcJdFuNbZQ)
 
-## OpenClaw
-+ [Fix PowerShell - Running Scripts Is Disabled On This System - YouTube](https://www.youtube.com/watch?v=6MD0jifRtDs)
 
 ## LLM Module
 > 量化版本(Quantization): 建議選擇名為 q4_k_m 或簡稱 q4 的版本,這是效能與體積的最佳平衡
@@ -38,9 +34,14 @@
     - DeepSeek V3.2-Exp: 高階推理能力、思考模式、數學問題解決能力、程式碼分析能力
 
 ## OpenClaw 
++ [Hung-yi Lee - YouTube](https://www.youtube.com/@HungyiLeeNTU)
+    - [解剖小龍蝦 — 以 OpenClaw 為例介紹 AI Agent 的運作原理 - YouTube](https://www.youtube.com/watch?v=2rcJdFuNbZQ)
 + [OpenClaw 安裝教學：5 分鐘讓 AI 助理跑起來 | 好事發生數位](https://ohya.co/blog/openclaw-installation-guide)
 + [如何在Windows安裝 OpenClaw 龍蝦AI代理人（Gemini + Telegram + WSL） · Ivon的部落格](https://ivonblog.com/posts/openclaw-windows-wsl/)
 + [OpenClaw 保姆級部署安裝教程 | 幣安廣場上的 0xMay](https://www.binance.com/zh-TC/square/post/36008200678113)
++ troubleshooting
+    - [OpenClaw Windows 安裝教學](https://www.cg.com.tw/OpenClaw-Install-Windows/)
+    - [Fix PowerShell - Running Scripts Is Disabled On This System - YouTube](https://www.youtube.com/watch?v=6MD0jifRtDs)
 
 ## NotebookLM
 
