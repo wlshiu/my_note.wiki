@@ -42,6 +42,7 @@
 + [*Openclaw 本地安装 Windows 快速部署深度详细全程演示 超强爆火个人 AI 助理（原 clowdbot moltbot） - YouTube](https://www.youtube.com/watch?v=8DJfvK4QK5M)
 + [如何在Windows安裝 OpenClaw 龍蝦AI代理人（Gemini + Telegram + WSL） · Ivon的部落格](https://ivonblog.com/posts/openclaw-windows-wsl/)
 + [OpenClaw 保姆級部署安裝教程 | 幣安廣場上的 0xMay](https://www.binance.com/zh-TC/square/post/36008200678113)
++ [别再用 Ollama 了！OpenClaw 秒级响应方案（vLLM + 本地模型）完全免费！| 零度解说 - YouTube](https://www.youtube.com/watch?v=rHmdJjOytRk)
 + troubleshooting
     - [OpenClaw Windows 安裝教學](https://www.cg.com.tw/OpenClaw-Install-Windows/)
     - [Fix PowerShell - Running Scripts Is Disabled On This System - YouTube](https://www.youtube.com/watch?v=6MD0jifRtDs)
@@ -49,6 +50,7 @@
 ## VM Linux
 + [Get Kali | Kali Linux](https://www.kali.org/get-kali/#kali-virtual-machines)
     - [Import Pre-Made Kali VirtualBox VM | Kali Linux Documentation](https://www.kali.org/docs/virtualization/import-premade-virtualbox/)
+
 
 ## NotebookLM
 
