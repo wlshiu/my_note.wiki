@@ -46,6 +46,10 @@
     - [OpenClaw Windows 安裝教學](https://www.cg.com.tw/OpenClaw-Install-Windows/)
     - [Fix PowerShell - Running Scripts Is Disabled On This System - YouTube](https://www.youtube.com/watch?v=6MD0jifRtDs)
 
+## VM Linux
++ [Get Kali | Kali Linux](https://www.kali.org/get-kali/#kali-virtual-machines)
+    - [Import Pre-Made Kali VirtualBox VM | Kali Linux Documentation](https://www.kali.org/docs/virtualization/import-premade-virtualbox/)
+
 ## NotebookLM
 
 + Key words
