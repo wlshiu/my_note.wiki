@@ -43,6 +43,8 @@
 + [如何在Windows安裝 OpenClaw 龍蝦AI代理人（Gemini + Telegram + WSL） · Ivon的部落格](https://ivonblog.com/posts/openclaw-windows-wsl/)
 + [OpenClaw 保姆級部署安裝教程 | 幣安廣場上的 0xMay](https://www.binance.com/zh-TC/square/post/36008200678113)
 + [别再用 Ollama 了！OpenClaw 秒级响应方案（vLLM + 本地模型）完全免费！| 零度解说 - YouTube](https://www.youtube.com/watch?v=rHmdJjOytRk)
++ Skills
+    - [OpenClaw Browser Agent 瀏覽器自動化完全指南：從網頁操作到資料擷取 | 超智諮詢](https://www.meta-intelligence.tech/insight-openclaw-browser-agent)
 + troubleshooting
     - [OpenClaw Windows 安裝教學](https://www.cg.com.tw/OpenClaw-Install-Windows/)
     - [Fix PowerShell - Running Scripts Is Disabled On This System - YouTube](https://www.youtube.com/watch?v=6MD0jifRtDs)
