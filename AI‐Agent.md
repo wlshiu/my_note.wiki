@@ -45,6 +45,7 @@
 + [别再用 Ollama 了！OpenClaw 秒级响应方案（vLLM + 本地模型）完全免费！| 零度解说 - YouTube](https://www.youtube.com/watch?v=rHmdJjOytRk)
 + Skills
     - [OpenClaw Browser Agent 瀏覽器自動化完全指南：從網頁操作到資料擷取 | 超智諮詢](https://www.meta-intelligence.tech/insight-openclaw-browser-agent)
+    - [【保姆级】OpenClaw 全网最细教学：安装→Skills实战→多Agent协作，1 小时全精通！ - YouTube](https://www.youtube.com/watch?v=2ZZCyHzo9as)
 + troubleshooting
     - [OpenClaw Windows 安裝教學](https://www.cg.com.tw/OpenClaw-Install-Windows/)
     - [Fix PowerShell - Running Scripts Is Disabled On This System - YouTube](https://www.youtube.com/watch?v=6MD0jifRtDs)
