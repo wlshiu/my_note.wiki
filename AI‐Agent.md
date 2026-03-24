@@ -46,6 +46,8 @@
 + Skills
     - [OpenClaw Browser Agent 瀏覽器自動化完全指南：從網頁操作到資料擷取 | 超智諮詢](https://www.meta-intelligence.tech/insight-openclaw-browser-agent)
     - [【保姆级】OpenClaw 全网最细教学：安装→Skills实战→多Agent协作，1 小时全精通！ - YouTube](https://www.youtube.com/watch?v=2ZZCyHzo9as)
+    - [讓 AI 助理看懂網頁：Firecrawl、Playwright、WebFetch 三大抓取工具完整比較](https://raymondhouch.com/lifehacker/digital-workflow/ai-agent-web-scraping-tools-comparison/)
+
 + troubleshooting
     - [OpenClaw Windows 安裝教學](https://www.cg.com.tw/OpenClaw-Install-Windows/)
     - [Fix PowerShell - Running Scripts Is Disabled On This System - YouTube](https://www.youtube.com/watch?v=6MD0jifRtDs)
