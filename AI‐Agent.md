@@ -43,6 +43,14 @@
 + [如何在Windows安裝 OpenClaw 龍蝦AI代理人（Gemini + Telegram + WSL） · Ivon的部落格](https://ivonblog.com/posts/openclaw-windows-wsl/)
 + [OpenClaw 保姆級部署安裝教程 | 幣安廣場上的 0xMay](https://www.binance.com/zh-TC/square/post/36008200678113)
 + [别再用 Ollama 了！OpenClaw 秒级响应方案（vLLM + 本地模型）完全免费！| 零度解说 - YouTube](https://www.youtube.com/watch?v=rHmdJjOytRk)
+
++ Tools
+    - [OpenClaw Exec 工具详解：在工作区运行 Shell 命令的完整指南-加搜TideFlow](https://www.aigcmkt.com/zh/ZBnmQmGO.html)
+    - [OpenClaw 权限设置教程（2026）：exec、shell、危险操作限制](https://tbbbk.com/openclaw-permissions-exec-shell-dangerous-ops-guide-2026/)
+    - [指令執行工具與審批完全指南：安全機制、配置與故障排除 | Clawdbot 教程 | OpenCodeDocs](https://lzw.me/docs/opencodedocs/zh-tw/moltbot/moltbot/advanced/tools-exec/)
+    - [Exec Tool - OpenClaw](https://docs.openclaw.ai/tools/exec)
+
+
 + Skills
     - [OpenClaw Browser Agent 瀏覽器自動化完全指南：從網頁操作到資料擷取 | 超智諮詢](https://www.meta-intelligence.tech/insight-openclaw-browser-agent)
     - [【保姆级】OpenClaw 全网最细教学：安装→Skills实战→多Agent协作，1 小时全精通！ - YouTube](https://www.youtube.com/watch?v=2ZZCyHzo9as)
