@@ -49,7 +49,7 @@
     - [OpenClaw 权限设置教程（2026）：exec、shell、危险操作限制](https://tbbbk.com/openclaw-permissions-exec-shell-dangerous-ops-guide-2026/)
     - [指令執行工具與審批完全指南：安全機制、配置與故障排除 | Clawdbot 教程 | OpenCodeDocs](https://lzw.me/docs/opencodedocs/zh-tw/moltbot/moltbot/advanced/tools-exec/)
     - [Exec Tool - OpenClaw](https://docs.openclaw.ai/tools/exec)
-
+    - [使用 Exec Tool 在工作區執行 Shell 指令 | OpenClaw](https://open-claw.bot/docs/zh-tw/tools/exec/)
 
 + Skills
     - [OpenClaw Browser Agent 瀏覽器自動化完全指南：從網頁操作到資料擷取 | 超智諮詢](https://www.meta-intelligence.tech/insight-openclaw-browser-agent)
