@@ -1,6 +1,7 @@
 
 ## huggingface 
 + https://huggingface.co/bartowski/gemma-2-2b-it-GGUF
++ unsloth/Qwen3.5-0.8B-GGUF
 
 ## LLM Module
 > 量化版本(Quantization): 建議選擇名為 q4_k_m 或簡稱 q4 的版本,這是效能與體積的最佳平衡
