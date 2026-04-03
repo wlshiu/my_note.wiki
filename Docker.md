@@ -9,9 +9,19 @@
 
 + Run image with docker
 
-    ```
-    PS > docker run -d --name dosgame -p 262:262 oldiy/dosgame-web-docker:latest
-    ````
+    - execute docker server
+
+        ```
+        PS > docker run -d --name dosgame -p 262:262 oldiy/dosgame-web-docker:latest
+        ```
+        1. `-p 262:262` port mapping
+            > `host-port`:`docker-port`
+
+    - Link to docker on host-side
+
+        ```
+        http://localhost:262/
+        ```
 
 
 # [Docker Hub](https://hub.docker.com/)
