@@ -1,4 +1,19 @@
 
+
+# Docker commands
+
++ pull from docker-hub
+    ```
+    PS > docker pull oldiy/dosgame-web-docker
+    ```
+
++ Run image with docker
+
+    ```
+    PS > docker run -d --name dosgame -p 262:262 oldiy/dosgame-web-docker:latest
+    ````
+
+
 # [Docker Hub](https://hub.docker.com/)
 + [dos-game-web-docker - Docker Image](https://hub.docker.com/r/oldiy/dosgame-web-docker)
 
