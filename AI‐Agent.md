@@ -40,6 +40,7 @@
 ## OpenClaw 
 + [Hung-yi Lee - YouTube](https://www.youtube.com/@HungyiLeeNTU)
     - [解剖小龍蝦 — 以 OpenClaw 為例介紹 AI Agent 的運作原理 - YouTube](https://www.youtube.com/watch?v=2rcJdFuNbZQ)
++ [【Clawdbot/Openclaw】超详细Windows下安全（基于WSL）安装指南 - YouTube](https://www.youtube.com/watch?v=H6EmdzUCMkk)
 + [*OpenClaw + LM Studio Tutorial: Free Local AI Setup (No OpenAI/Gemini/Claude) - YouTube](https://www.youtube.com/watch?v=Bn_hkXCwO-U)
 + [How to Install OpenClaw: Complete Setup Guide for macOS, Linux & Windows (2026) | AnotherWrapper](https://anotherwrapper.com/blog/how-to-install-openclaw)
 + [OpenClaw 安裝教學：5 分鐘讓 AI 助理跑起來 | 好事發生數位](https://ohya.co/blog/openclaw-installation-guide)
