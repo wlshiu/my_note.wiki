@@ -38,6 +38,9 @@
     - DeepSeek V3.2-Exp: 高階推理能力、思考模式、數學問題解決能力、程式碼分析能力
 
 ## OpenClaw 
++ SoC
+    - [GitHub - tnm/zclaw: Your personal AI assistant at all-in 888KiB (\~35KB in app code). Running on an ESP32. GPIO, cron, custom tools, memory, and more. · GitHub](https://github.com/tnm/zclaw)
+    - [GitHub - memovai/mimiclaw: MimiClaw: Run OpenClaw on a $5 chip. No OS(Linux). No Node.js. No Mac mini. No Raspberry Pi. No VPS. Hardware agents OS. · GitHub](https://github.com/memovai/mimiclaw)
 + [Hung-yi Lee - YouTube](https://www.youtube.com/@HungyiLeeNTU)
     - [解剖小龍蝦 — 以 OpenClaw 為例介紹 AI Agent 的運作原理 - YouTube](https://www.youtube.com/watch?v=2rcJdFuNbZQ)
 + [【Clawdbot/Openclaw】超详细Windows下安全（基于WSL）安装指南 - YouTube](https://www.youtube.com/watch?v=H6EmdzUCMkk)
