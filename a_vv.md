@@ -1,8 +1,3 @@
-+ Trim-Values do not be saved in the SysInfo sector of NVR
-    > DE Changes register address after FPGA verification
-+ Bandgap value do not be saved to CBR-area of eflash
-    > It MUST configure the registers with a specific order
-
 + M33 mps2-an505
     - [ajblane/armv8m-hello: Say "hello world" to mps2-an505 with cortex-m33 in QEMU](https://github.com/ajblane/armv8m-hello)
     - [Introduction-To-System-On-Chip/QEMU\_an505: C code on QEMU AN505 to experiment on Arm TrustZone for Cortex M.](https://github.com/Introduction-To-System-On-Chip/QEMU_an505/tree/master)
