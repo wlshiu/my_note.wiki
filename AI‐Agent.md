@@ -40,6 +40,19 @@
 ## OpenClaw 
 + SoC
     - [GitHub - tnm/zclaw: Your personal AI assistant at all-in 888KiB (\~35KB in app code). Running on an ESP32. GPIO, cron, custom tools, memory, and more. · GitHub](https://github.com/tnm/zclaw)
+        ```
+        #!/bin/bash
+        #
+        # push this script to root dir of zclaw
+        #
+
+        ESP_IDF_DIR="$HOME/working/test/esp32/esp-idf"
+        SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
+
+        # source $ESP_IDF_DIR/export.sh
+
+        idf.py build
+        ```
     - [GitHub - memovai/mimiclaw: MimiClaw: Run OpenClaw on a $5 chip. No OS(Linux). No Node.js. No Mac mini. No Raspberry Pi. No VPS. Hardware agents OS. · GitHub](https://github.com/memovai/mimiclaw)
     - [GitHub - Seeed-Projects/espclaw · GitHub](https://github.com/Seeed-Projects/espclaw/tree/main)
 + [Hung-yi Lee - YouTube](https://www.youtube.com/@HungyiLeeNTU)
