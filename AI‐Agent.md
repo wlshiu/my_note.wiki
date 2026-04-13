@@ -1,3 +1,15 @@
+## Google courses
+
++ [學習必要技能以因應瞬息萬變的環境。 - Grow with Google APAC](https://grow.google/intl/zh-TW_tw/learn-skills/)
++ [Prompt Design in Vertex AI | Google Skills](https://www.skills.google/paths/118/course_templates/976?fbclid=IwY2xjawNcl-xleHRuA2FlbQIxMABicmlkETFkeXExTElscmptT1pUWm5mAR5W_hf3J69DaNfe5AeNdJM60MCSFCuVUyHDyqqTgsiBkN-g5J-mKHMEJ9KEsQ_aem_0ZoNXknp2dYw7bD5TXUbcw)
++ [Beginner: Introduction to Generative AI | Google Skills](https://www.skills.google/paths/118?catalog_rank=%7B%22rank%22%3A2%2C%22num_filters%22%3A0%2C%22has_search%22%3Atrue%7D&search_id=80399770)
++ [Introduction to Large Language Models | Google Skills](https://www.skills.google/paths/118/course_templates/539?fbclid=IwY2xjawNcmCVleHRuA2FlbQIxMABicmlkETFkeXExTElscmptT1pUWm5mAR5frXZHsX9h2H2yMIwohz2k--D8_Zaz_FRBHLeqIRl7O9i9I1fdOnvstBNZ5g_aem_5JW_AKN7oPmQ_5HxgPRC-Q)
++ [Responsible AI: Applying AI Principles with Google Cloud | Google Skills](https://www.skills.google/course_templates/388?fbclid=IwY2xjawNcmCxleHRuA2FlbQIxMABicmlkETFkeXExTElscmptT1pUWm5mAR5W_hf3J69DaNfe5AeNdJM60MCSFCuVUyHDyqqTgsiBkN-g5J-mKHMEJ9KEsQ_aem_0ZoNXknp2dYw7bD5TXUbcw)
++ [Understand the basics of code : Google](https://skillshop.exceedlms.com/student/collection/648915-basics-code?fbclid=IwY2xjawNcmFZleHRuA2FlbQIxMABicmlkETFkeXExTElscmptT1pUWm5mAR4xSL75mL9S040Wliz9EQNn4EI7gEgkOiiQ_224p1-bFB0zrEd5i5HD3lYR-Q_aem_63971NhHc7x0cr8MyNCXLA)
++ [Google Cloud Computing Foundations: Data, ML, and AI in Google Cloud | Google Skills](https://www.skills.google/course_templates/156?fbclid=IwY2xjawNcmG1leHRuA2FlbQIxMABicmlkETFkeXExTElscmptT1pUWm5mAR6XkfF_Od4yLNG6N8TadfAWEkrBD3Bm25BG0yRRfYki1wzNBCkXFJtucinHYA_aem_WYvzcmClZC0qO400bfreSA)
++ [Introduction to Responsible AI | Google Skills](https://www.skills.google/paths/118/course_templates/554?fbclid=IwY2xjawNcmIJleHRuA2FlbQIxMABicmlkETFkeXExTElscmptT1pUWm5mAR6XkfF_Od4yLNG6N8TadfAWEkrBD3Bm25BG0yRRfYki1wzNBCkXFJtucinHYA_aem_WYvzcmClZC0qO400bfreSA)
+
+
 
 ## huggingface 
 + https://huggingface.co/bartowski/gemma-2-2b-it-GGUF
