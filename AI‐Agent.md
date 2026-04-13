@@ -2,6 +2,8 @@
 + [* Google AI Essentials | Coursera](https://www.coursera.org/specializations/ai-essentials-google)
 + [* Google Prompting Essentials | Coursera](https://www.coursera.org/specializations/prompting-essentials-google)
 
++ [Google Edu Certification](https://educertifications.google/)
+
 + [學習必要技能以因應瞬息萬變的環境。 - Grow with Google APAC](https://grow.google/intl/zh-TW_tw/learn-skills/)
 + [Prompt Design in Vertex AI | Google Skills](https://www.skills.google/paths/118/course_templates/976?fbclid=IwY2xjawNcl-xleHRuA2FlbQIxMABicmlkETFkeXExTElscmptT1pUWm5mAR5W_hf3J69DaNfe5AeNdJM60MCSFCuVUyHDyqqTgsiBkN-g5J-mKHMEJ9KEsQ_aem_0ZoNXknp2dYw7bD5TXUbcw)
 + [Beginner: Introduction to Generative AI | Google Skills](https://www.skills.google/paths/118?catalog_rank=%7B%22rank%22%3A2%2C%22num_filters%22%3A0%2C%22has_search%22%3Atrue%7D&search_id=80399770)
