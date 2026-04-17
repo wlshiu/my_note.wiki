@@ -21,7 +21,7 @@ AnythingLLM 是一套由 Mintplex Labs 開發的 AI 開源平台, 定位是一�
 + [AnythingLLM 教學](https://www.cg.com.tw/AnythingLLM/)
 + [使用 LM Studio + AnythingLLM 建立本地端大型語言模型平台 - 麥特資料探險](https://mattdataadventures.com/%E4%BD%BF%E7%94%A8-lm-studio-anythingllm-%E5%BB%BA%E7%AB%8B%E6%9C%AC%E5%9C%B0%E7%AB%AF%E5%A4%A7%E5%9E%8B%E8%AA%9E%E8%A8%80%E6%A8%A1%E5%9E%8B%E5%B9%B3%E5%8F%B0/)
 + [手把手教學AnythingLLM - HackMD](https://hackmd.io/@chrish0729/Hkgggr9WC)
-
++ [《筆記》以開源 LLM（AnythingLLM & Ollama）實作 RAG - 資料科學 / 自然語言處理 - StudyCamp 線上學習論壇](https://vip.studycamp.tw/t/%E3%80%8A%E7%AD%86%E8%A8%98%E3%80%8B%E4%BB%A5%E9%96%8B%E6%BA%90-llm%EF%BC%88anythingllm-ollama%EF%BC%89%E5%AF%A6%E4%BD%9C-rag/8501)
 
 
 ## huggingface 
