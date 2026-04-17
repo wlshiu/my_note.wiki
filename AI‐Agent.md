@@ -19,6 +19,7 @@
 AnythingLLM 是一套由 Mintplex Labs 開發的 AI 開源平台, 定位是一個整合型的桌面與伺服器端應用程式, Anything LLM 系統讓您連接 OpenAI、Anthropic、Gemini 等雲端服務, 或是本機的 Ollama、LM Studio、LocalAI 等伺服器
 
 + [AnythingLLM 教學](https://www.cg.com.tw/AnythingLLM/)
++ [使用 LM Studio + AnythingLLM 建立本地端大型語言模型平台 - 麥特資料探險](https://mattdataadventures.com/%E4%BD%BF%E7%94%A8-lm-studio-anythingllm-%E5%BB%BA%E7%AB%8B%E6%9C%AC%E5%9C%B0%E7%AB%AF%E5%A4%A7%E5%9E%8B%E8%AA%9E%E8%A8%80%E6%A8%A1%E5%9E%8B%E5%B9%B3%E5%8F%B0/)
 
 ## huggingface 
 + https://huggingface.co/bartowski/gemma-2-2b-it-GGUF
