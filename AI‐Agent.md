@@ -2,6 +2,7 @@
 + [* Google AI Essentials | Coursera](https://www.coursera.org/specializations/ai-essentials-google)
 + [* Google Prompting Essentials | Coursera](https://www.coursera.org/specializations/prompting-essentials-google)
 + [* 快搶！比大學文憑還好用的 Google AI 認證證書，免費！！](https://vocus.cc/article/699eb6f3fd89780001d7d826)
++ [Google｜104證照中心](https://nabi.104.com.tw/certify/unit/141cc2fe-394a-4820-8aed-4e8af84d0c3a)
 + [Google Edu Certification](https://educertifications.google/)
 
 + [學習必要技能以因應瞬息萬變的環境。 - Grow with Google APAC](https://grow.google/intl/zh-TW_tw/learn-skills/)
