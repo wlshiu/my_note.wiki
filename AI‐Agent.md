@@ -14,6 +14,10 @@
 + [Google Cloud Computing Foundations: Data, ML, and AI in Google Cloud | Google Skills](https://www.skills.google/course_templates/156?fbclid=IwY2xjawNcmG1leHRuA2FlbQIxMABicmlkETFkeXExTElscmptT1pUWm5mAR6XkfF_Od4yLNG6N8TadfAWEkrBD3Bm25BG0yRRfYki1wzNBCkXFJtucinHYA_aem_WYvzcmClZC0qO400bfreSA)
 + [Introduction to Responsible AI | Google Skills](https://www.skills.google/paths/118/course_templates/554?fbclid=IwY2xjawNcmIJleHRuA2FlbQIxMABicmlkETFkeXExTElscmptT1pUWm5mAR6XkfF_Od4yLNG6N8TadfAWEkrBD3Bm25BG0yRRfYki1wzNBCkXFJtucinHYA_aem_WYvzcmClZC0qO400bfreSA)
 
+## NVidia
++ [尋找訓練 | NVIDIA Deep Learning Institute](https://www.nvidia.com/zh-tw/training/find-training/?Free+Courses=Free)
+
+
 ## AnythingLLM 
 
 AnythingLLM 是一套由 Mintplex Labs 開發的 AI 開源平台, 定位是一個整合型的桌面與伺服器端應用程式, Anything LLM 系統讓您連接 OpenAI、Anthropic、Gemini 等雲端服務, 或是本機的 Ollama、LM Studio、LocalAI 等伺服器
