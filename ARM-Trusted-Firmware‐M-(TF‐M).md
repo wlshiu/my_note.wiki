@@ -7,6 +7,7 @@
 
 + [Build and Configuration Systems — Zephyr Project Documentation](https://docs.zephyrproject.org/latest/build/index.html)
 + [TF-M Build System — Zephyr Project Documentation](https://docs.zephyrproject.org/latest/services/tfm/build.html)
++ [TF-M PSA crypto (mps2/an521) — Zephyr Project Documentation](https://docs.zephyrproject.org/latest/samples/tfm_integration/psa_crypto/README.html#tfm_psa_crypto)
 
 
 
