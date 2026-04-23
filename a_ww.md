@@ -1,4 +1,4 @@
-
++ [Windows Terminal - 在 Windows 上免費下載並安裝 | Microsoft Store](https://apps.microsoft.com/detail/9n0dx20hk701?hl=zh-tw&gl=TW)
 ```
 {signal: [
   {name: 'clk', wave: 'n................................'},
