@@ -2,6 +2,8 @@
 
 [100個gdb小技巧](https://wizardforcel.gitbooks.io/100-gdb-tips/content/index.html)
 
+# CGDB
++ [leeyiw/cgdb-manual-in-chinese: 《CGDB中文手册》](https://github.com/leeyiw/cgdb-manual-in-chinese/tree/master)
 
 # fast get the line of source code of `Disassemble <main+65>`
 
