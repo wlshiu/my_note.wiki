@@ -25,8 +25,14 @@
 + 使用 update-alternatives 設定 python default
 
     ```
+    $ sudo apt install python3.10 python3.10-venv python3.10-dev
+    $ sudo apt install python3.12 python3.12-venv python3.12-dev
+    ```
+
+    ```
     $ sudo update-alternatives --install /usr/bin/python python /usr/bin/python2.7 1
     $ sudo update-alternatives --install /usr/bin/python python /usr/bin/python3.7 2
+    $ sudo update-alternatives --install /usr/bin/python python /usr/bin/python3.12 3
     ```
 + 列出目前所有的 python version
 
