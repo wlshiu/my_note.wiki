@@ -25,6 +25,7 @@
 + Add the PPA
     ```
     $ sudo add-apt-repository ppa:deadsnakes/ppa
+    $ sudo apt update
     ```
 
 + 使用 update-alternatives 設定 python default
