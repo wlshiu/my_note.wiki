@@ -1,3 +1,9 @@
+## Zephyr Offical
++ [Getting Started Guide — Zephyr Project Documentation](https://docs.zephyrproject.org/latest/develop/getting_started/index.html)
+
+
+
+## HPMicro
 + Zephyr SDK Glue
     - [Zephyr SDK Glue v0.5.0 发布](https://mp.weixin.qq.com/s/W37gnn0O5ozHszxdTs-KPw)
     - [hpmicro/zephyr\_sdk\_glue: This repository is the adhesive for HPM\_SDK and Zephyr](https://github.com/hpmicro/zephyr_sdk_glue)
