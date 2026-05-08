@@ -1,3 +1,5 @@
++ [WenyuChiou/awesome-agentic-ai-zh: AI Agent 中文學習地圖 — 從零開始的結構化學習路徑，每階段有必做練習跟必修閱讀。三語對照（繁中／简中／English）。歡迎社群一起貢獻、優化內容。](https://github.com/WenyuChiou/awesome-agentic-ai-zh)
+
 ## Google courses
 + Coursera
     - [* Google AI Essentials | Coursera](https://www.coursera.org/specializations/ai-essentials-google)
