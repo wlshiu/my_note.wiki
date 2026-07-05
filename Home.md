@@ -241,6 +241,7 @@ Welcome to the my_note wiki!
 ## ESP
 + Wokwi Simulator
     - [Wokwi - World's most advanced ESP32 Simulator](https://wokwi.com/)
+    - [Wokwi - ESP32 - — ESP-IDF 编程指南 latest 文档](https://docs.espressif.com/projects/esp-idf/zh_CN/latest/esp32/third-party-tools/wokwi.html)
 
 + [ESP32系列芯片](https://www.espressif.com/sites/default/files/documentation/esp32_datasheet_cn.pdf)
 + [ESP-IDF 編程指南](https://docs.espressif.com/projects/esp-idf/zh_CN/latest/esp32/index.html)
