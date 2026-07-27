@@ -1261,6 +1261,10 @@ typedef struct state_node {
     - [Hisilicon hi35xx](https://openwrt.org/docs/techref/hardware/soc/soc.hisilicon.hi35xx)
 
 # RTL
++ [FreeCores · GitHub](https://github.com/freecores)
+
+## 8051
++ [GitHub - freecores/8051: 8051 core · GitHub](https://github.com/freecores/8051)
 
 ## DSP
 + [DSP-RTL-Lib](https://github.com/ahmedshahein/DSP-RTL-Lib/tree/master)
