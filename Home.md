@@ -45,6 +45,10 @@ Welcome to the my_note wiki!
 + [源碼分析：靜態分析 C 程序函數調用關系圖](http://tinylab.org/callgraph-draw-the-calltree-of-c-functions/)
 + [繪製函式呼叫圖（call graph）（2）：cflow graphviz](https://codertw.com/%E7%A8%8B%E5%BC%8F%E8%AA%9E%E8%A8%80/435508/)
 
+# IEC/UL-60730
++ [实战经验 | 基于STM32CubeIDE移植ClassB 4.0 - STM32团队 ST意法半导体中文论坛](https://shequ.stmicroelectronics.cn/thread-643120-1-1.html)
++ [意法半導體STM32功能安全套件重大升級：U5系列專屬版本落地，重塑家電安規認證路徑 — BigGo 財經](https://finance.biggo.com.tw/news/6NmIYp4BpwxG186NNPRY)
+
 # CPU
 ----
 
