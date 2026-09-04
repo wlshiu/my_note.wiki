@@ -46,8 +46,15 @@ Welcome to the my_note wiki!
 + [繪製函式呼叫圖（call graph）（2）：cflow graphviz](https://codertw.com/%E7%A8%8B%E5%BC%8F%E8%AA%9E%E8%A8%80/435508/)
 
 # IEC/UL-60730
-+ [实战经验 | 基于STM32CubeIDE移植ClassB 4.0 - STM32团队 ST意法半导体中文论坛](https://shequ.stmicroelectronics.cn/thread-643120-1-1.html)
-+ [意法半導體STM32功能安全套件重大升級：U5系列專屬版本落地，重塑家電安規認證路徑 — BigGo 財經](https://finance.biggo.com.tw/news/6NmIYp4BpwxG186NNPRY)
+
++ STM
+    - [实战经验 | 基于STM32CubeIDE移植ClassB 4.0 - STM32团队 ST意法半导体中文论坛](https://shequ.stmicroelectronics.cn/thread-643120-1-1.html)
+    - [意法半導體STM32功能安全套件重大升級：U5系列專屬版本落地，重塑家電安規認證路徑 — BigGo 財經](https://finance.biggo.com.tw/news/6NmIYp4BpwxG186NNPRY)
+
++ HolTek
+    - [HT32 Development Resource Download](https://mcu.holtek.com/ht32/resource/)
+    - [HT32 UL / IEC 60730-1 Class B 安全測試庫 使用指南 - Holtek](https://www.holtek.com.tw/page/applicationNotes/AN0554)
+    - [HT32 Application Firmware - HT32 Safety Test Library IEC 60730-1 ClassB](https://mcu.holtek.com.tw/ht32/app.fw/SafetyTest_IEC60730_ClassB/)
 
 # CPU
 ----
