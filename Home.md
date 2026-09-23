@@ -56,6 +56,9 @@ Welcome to the my_note wiki!
     - [HT32 UL / IEC 60730-1 Class B 安全測試庫 使用指南 - Holtek](https://www.holtek.com.tw/page/applicationNotes/AN0554)
     - [HT32 Application Firmware - HT32 Safety Test Library IEC 60730-1 ClassB](https://mcu.holtek.com.tw/ht32/app.fw/SafetyTest_IEC60730_ClassB/)
 
++ Microchip
+    - [GitHub - MicrochipTech/classb\_mcu32: Microchip IEC/UL 60730 Class B Functional Safety Libraries - PIC32 · GitHub](https://github.com/MicrochipTech/classb_mcu32/tree/master)
+
 # CPU
 ----
 
