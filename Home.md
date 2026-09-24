@@ -59,6 +59,18 @@ Welcome to the my_note wiki!
 + Microchip
     - [GitHub - MicrochipTech/classb\_mcu32: Microchip IEC/UL 60730 Class B Functional Safety Libraries - PIC32 · GitHub](https://github.com/MicrochipTech/classb_mcu32/tree/master)
 
++ MindMotion
+    - [GitHub - mm32/mm32\_classb\_cm0 · GitHub](https://github.com/mm32/mm32_classb_cm0)
+    - MM32F013x——IEC60730-1 B类认证软件设计指南
+        1. [MM32F013x——IEC60730-1 B类认证软件设计指南（一） | MCU加油站](https://mcu.eetrend.com/content/2021/100113645.html)
+        1. [MM32F013x——IEC60730-1 B类认证软件设计指南（二） | MCU加油站](https://mcu.eetrend.com/content/2021/100113773.html)
+        1. [MM32F013x——IEC60730-1 B类认证软件设计指南（三） | MCU加油站](https://mcu.eetrend.com/content/2021/100113929.html)
+        1. [MM32F013x——IEC60730-1 B类认证软件设计指南（四） | MCU加油站](https://mcu.eetrend.com/content/2021/100114083.html)
+        1. [MM32F013x——IEC60730-1 B类认证软件设计指南（五） | MCU加油站](https://mcu.eetrend.com/content/2021/100114150.html)
+        1. [MM32F013x——IEC60730-1 B类认证软件设计指南（六） | MCU加油站](https://mcu.eetrend.com/content/2021/100114299.html)
+        1. [MM32F013x——IEC60730-1 B类认证软件设计指南（七） | MCU加油站](https://mcu.eetrend.com/content/2021/100114418.html)
+
+
 # CPU
 ----
 
