@@ -123,6 +123,8 @@ Welcome to the my_note wiki!
 + [OS 和 trap: RISC-V 視角](https://zhuanlan.zhihu.com/p/150571417)
 + [RV32I基礎整數指令集](https://www.cnblogs.com/mikewolf2002/p/11196680.html)
 + [wuhanstudio/litex-picorv32-rtthread: RT-Thread on LiteX SoC (icesugar + picorv32).](https://github.com/wuhanstudio/litex-picorv32-rtthread/tree/main)
++ [Picorv32 启动流程 + 中断 (RV32IM) - CodiMD](https://doc.wuhanstudio.cc/posts/picorv32_boot.html)
+
 
 ## RISC misc
 
