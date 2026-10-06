@@ -125,7 +125,7 @@ Welcome to the my_note wiki!
 + PicoRV32
     - [Picorv32 中断 + 定时器 指令 (RISC-V) - CodiMD](https://doc.wuhanstudio.cc/posts/picorv32_int.html)
     - [Picorv32 启动流程 + 中断 (RV32IM) - CodiMD](https://doc.wuhanstudio.cc/posts/picorv32_boot.html)
-    - [wuhanstudio/litex-picorv32-rtthread: RT-Thread on LiteX SoC (icesugar + picorv32).]https://github.com/wuhanstudio/litex-picorv32-rtthread/tree/main)
+    - [wuhanstudio/litex-picorv32-rtthread: RT-Thread on LiteX SoC (icesugar + picorv32).](https://github.com/wuhanstudio/litex-picorv32-rtthread)
 + [olofk/serv: SERV - The SErial RISC-V CPU](https://github.com/olofk/serv/tree/main)
 
 ## RISC misc
