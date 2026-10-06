@@ -122,6 +122,7 @@ Welcome to the my_note wiki!
 + [2018 iT 邦幫忙鐵人賽-系統架構秘辛：瞭解RISC-V 架構底層除錯器的秘密](https://ithelp.ithome.com.tw/users/20107327/ironman/1359)
 + [OS 和 trap: RISC-V 視角](https://zhuanlan.zhihu.com/p/150571417)
 + [RV32I基礎整數指令集](https://www.cnblogs.com/mikewolf2002/p/11196680.html)
++ [wuhanstudio/litex-picorv32-rtthread: RT-Thread on LiteX SoC (icesugar + picorv32).](https://github.com/wuhanstudio/litex-picorv32-rtthread/tree/main)
 
 ## RISC misc
 
