@@ -127,6 +127,11 @@ Welcome to the my_note wiki!
     - [Picorv32 启动流程 + 中断 (RV32IM) - CodiMD](https://doc.wuhanstudio.cc/posts/picorv32_boot.html)
     - [wuhanstudio/litex-picorv32-rtthread: RT-Thread on LiteX SoC (icesugar + picorv32).](https://github.com/wuhanstudio/litex-picorv32-rtthread)
 + [olofk/serv: SERV - The SErial RISC-V CPU](https://github.com/olofk/serv/tree/main)
++ [lowRISC](https://github.com/lowRISC)
+    - [IBEX Simulation \*\*Ubuntu\*\* Docker Environment Setup｜HackMD](https://hackmd.io/community/@enochliang/BJRedtxUi?utm_source=preview-mode&utm_medium=rec)
+    - [How to use IBEX? - HackMD](https://hackmd.io/@enochliang/H1VoLUzf2)
+
+
 
 ## RISC misc
 
