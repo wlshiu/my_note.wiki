@@ -22,6 +22,11 @@
 ## NVidia
 + [尋找訓練 | NVIDIA Deep Learning Institute](https://www.nvidia.com/zh-tw/training/find-training/?Free+Courses=Free)
 
+## Skales
+> + Skales 是一款跨平台的桌面與行動裝置 AI 代理（AI Agent）與任務執行軟體，主打不需要設定複雜的 Docker、終端機或命令列，直接下載安裝就能使用
+> + 資料預設保存在使用者裝置中(~/skales-data), 內建輕量化推論伺服器(基於 llama.cpp), 可離線執行多種本地大模型與工具(如圖像生成、語音轉文字 Whisper、文字轉語音 Piper 等)
+
++ [Skales 🦎 · GitHub](https://github.com/skalesapp)
 
 ## AnythingLLM 
 
