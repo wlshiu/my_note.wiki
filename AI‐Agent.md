@@ -4,6 +4,8 @@
 
 ## Anthropic 
 + [所有資源 · Claude Academy](https://academy.claude.com/zh-TW/all)
++ [skills/skills at main · anthropics/skills](https://github.com/anthropics/skills/tree/main/skills)
+
 
 ## Google courses
 + Coursera
