@@ -2,6 +2,8 @@
 
 + [【2026】Claude Skills 怎麼選？精選 60 個工作流程與 GitHub 開源專案清單 - Grenade 手榴彈](https://grenade.tw/blog/claude-skills-github-2026/)
 
+## Anthropic 
++ [所有資源 · Claude Academy](https://academy.claude.com/zh-TW/all)
 
 ## Google courses
 + Coursera
