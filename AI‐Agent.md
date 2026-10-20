@@ -8,7 +8,7 @@
 + [ClawHub](https://clawhub.ai/)
     - [GitHub - openclaw/clawhub: Skill + Plugin Registry for OpenClaw · GitHub](https://github.com/openclaw/clawhub)
 
-+ 
++ [GitHub - addyosmani/agent-skills: Production-grade engineering skills for AI coding agents. · GitHub](https://github.com/addyosmani/agent-skills)
 
 ## Anthropic 
 + [所有資源 · Claude Academy](https://academy.claude.com/zh-TW/all)
