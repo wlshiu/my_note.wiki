@@ -2,6 +2,11 @@
 
 + [【2026】Claude Skills 怎麼選？精選 60 個工作流程與 GitHub 開源專案清單 - Grenade 手榴彈](https://grenade.tw/blog/claude-skills-github-2026/)
 
+## Skill
++ [GitHub - anthropics/skills: Public repository for Agent Skills · GitHub](https://github.com/anthropics/skills/tree/main)
++ [GitHub - openclaw/openclaw: The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 · GitHub](https://github.com/openclaw/openclaw/tree/main)
+
+
 ## Anthropic 
 + [所有資源 · Claude Academy](https://academy.claude.com/zh-TW/all)
 + [skills/skills at main · anthropics/skills](https://github.com/anthropics/skills/tree/main/skills)
