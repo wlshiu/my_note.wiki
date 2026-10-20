@@ -5,7 +5,10 @@
 ## Skill
 + [GitHub - anthropics/skills: Public repository for Agent Skills · GitHub](https://github.com/anthropics/skills/tree/main)
 + [GitHub - openclaw/openclaw: The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 · GitHub](https://github.com/openclaw/openclaw/tree/main)
++ [ClawHub](https://clawhub.ai/)
+    - [GitHub - openclaw/clawhub: Skill + Plugin Registry for OpenClaw · GitHub](https://github.com/openclaw/clawhub)
 
++ 
 
 ## Anthropic 
 + [所有資源 · Claude Academy](https://academy.claude.com/zh-TW/all)
