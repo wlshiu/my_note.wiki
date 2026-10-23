@@ -9,9 +9,15 @@
     - [GitHub - openclaw/clawhub: Skill + Plugin Registry for OpenClaw · GitHub](https://github.com/openclaw/clawhub)
 
 + [GitHub - addyosmani/agent-skills: Production-grade engineering skills for AI coding agents. · GitHub](https://github.com/addyosmani/agent-skills)
-+ [deanpeters/Product-Manager-Skills: Product Management skills framework built on battle-tested methods for Claude Code, Cowork, Codex, and AI agents.](https://github.com/deanpeters/Product-Manager-Skills)
 
 
++ Product-Manager
+    - [deanpeters/Product-Manager-Skills: Product Management skills framework built on battle-tested methods for Claude Code, Cowork, Codex, and AI agents.](https://github.com/deanpeters/Product-Manager-Skills)
+
++ Career
+    - [career-ops-hq/career-ops: Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and a job application tracker. It helps you fill in each application; you press Submit. Runs locally in your AI coding CLI (Claude Code, Codex, OpenCode and more).](https://github.com/career-ops-hq/career-ops)
+    - [ai-job-search-dev/ai-job-search: The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, prep interviews. Fork it and own it.](https://github.com/ai-job-search-dev/ai-job-search)
+        1. [GitHub 最熱門求職工具：ai-job-search 幫你挑職缺、改履歷、練面試 | 動區動趨-最具影響力的區塊鏈新聞媒體](https://www.blocktempo.com/github-ai-job-search-claude-code-trending-prompt-injection-security/)
 
 
 ## Anthropic 
