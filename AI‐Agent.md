@@ -9,6 +9,10 @@
     - [GitHub - openclaw/clawhub: Skill + Plugin Registry for OpenClaw · GitHub](https://github.com/openclaw/clawhub)
 
 + [GitHub - addyosmani/agent-skills: Production-grade engineering skills for AI coding agents. · GitHub](https://github.com/addyosmani/agent-skills)
++ [deanpeters/Product-Manager-Skills: Product Management skills framework built on battle-tested methods for Claude Code, Cowork, Codex, and AI agents.](https://github.com/deanpeters/Product-Manager-Skills)
+
+
+
 
 ## Anthropic 
 + [所有資源 · Claude Academy](https://academy.claude.com/zh-TW/all)
