@@ -5,6 +5,7 @@
 ## Skill
 + [GitHub - anthropics/skills: Public repository for Agent Skills · GitHub](https://github.com/anthropics/skills/tree/main)
 + [mattpocock/skills: Skills for Real Engineers. Straight from my .agents directory.](https://github.com/mattpocock/skills)
++ [shanepadgett/crumbs: Extensions, tools, prompts, and skills for Pi coding agent](https://github.com/shanepadgett/crumbs)
 + [morapelker/hive: Project/Worktree manager, deeply integrated with AI agents to increase productivity and multitask efficiently](https://github.com/morapelker/hive/tree/main)
 
 + [GitHub - openclaw/openclaw: The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 · GitHub](https://github.com/openclaw/openclaw/tree/main)
