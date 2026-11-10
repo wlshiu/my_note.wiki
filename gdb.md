@@ -22,6 +22,8 @@ $ gdb test.o
 # GDB stub
 + [mborgerson/gdbstub: Simple, single-file, dependency-free GDB stub that can be easily dropped in to your project.](https://github.com/mborgerson/gdbstub)
 + [AlexanderEichner/libgdbstub: A simple freestanding GDB stub library for parsing the GDB serial remote protocol.](https://github.com/AlexanderEichner/libgdbstub/tree/master)
++ [RinHizakura/mini-gdbstub: An implementation of the GDB Remote Serial Protocol to help you adding debug mode on emulator](https://github.com/RinHizakura/mini-gdbstub/tree/main)
++ [bluespec/RISCV\_gdbstub: A gdbstub for connecting GDB to a RISC-V Debug Module](https://github.com/bluespec/RISCV_gdbstub/tree/master)
 
 
 # MISC
