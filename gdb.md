@@ -19,6 +19,11 @@ $ gdb test.o
     gdb) list *(main+65)
 ```
 
+# GDB stub
++ [mborgerson/gdbstub: Simple, single-file, dependency-free GDB stub that can be easily dropped in to your project.](https://github.com/mborgerson/gdbstub)
++ [AlexanderEichner/libgdbstub: A simple freestanding GDB stub library for parsing the GDB serial remote protocol.](https://github.com/AlexanderEichner/libgdbstub/tree/master)
+
+
 # MISC
 ```shell
 #!/bin/bash
