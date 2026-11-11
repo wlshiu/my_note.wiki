@@ -2,6 +2,7 @@ Welcome to the my_note wiki!
 
 + [HandBrake/HandBrake: 開源免費轉檔軟體](https://github.com/HandBrake/HandBrake)
 + [Download | sbt](https://www.scala-sbt.org/download/)
++ [Java Downloads | Oracle](https://www.oracle.com/java/technologies/downloads/#java17)
 + [Jason note-- S/w, Qemu, GDB, OS, ...etc](https://jasonblog.github.io/note/index.html)
 + [O365](https://www.office.com/?auth=2)
 + [O365_CN](https://portal.partner.microsoftonline.cn )
