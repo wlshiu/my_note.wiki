@@ -2,8 +2,10 @@ Welcome to the my_note wiki!
 
 + [HandBrake/HandBrake: 開源免費轉檔軟體](https://github.com/HandBrake/HandBrake)
 + [Download | sbt](https://www.scala-sbt.org/download/)
-+ [Java Downloads | Oracle](https://www.oracle.com/java/technologies/downloads/#java17)
-+ [Jason note-- S/w, Qemu, GDB, OS, ...etc](https://jasonblog.github.io/note/index.html)
++ Java
+    - [Java Downloads | Oracle](https://www.oracle.com/java/technologies/downloads/#java17)
+    - [Jason note-- S/w, Qemu, GDB, OS, ...etc](https://jasonblog.github.io/note/index.html)
+    - [Install OpenJDK 17 on Ubuntu 22.04: Free JDK - OrcaCore](https://orcacore.com/install-openjdk-17-ubuntu-22-04/)
 + [O365](https://www.office.com/?auth=2)
 + [O365_CN](https://portal.partner.microsoftonline.cn )
 + [Deep learning 深度學習必讀 - Keras 大神帶你用 Python 實作 (Deep Learning with Python)](https://www.tenlong.com.tw/products/9789863125501)
