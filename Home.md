@@ -9,6 +9,7 @@ Welcome to the my_note wiki!
 + Scala
     - [Scala 入門教學](https://docs.scala-lang.org/zh-tw/tutorials/scala-for-java-programmers.html#%E4%BB%8B%E7%B4%B9)
     - [Scala 基础语法 | 菜鸟教程](https://www.runoob.com/scala/scala-basic-syntax.html)
+    - [derekwyatt/vim-scala: My work on integration of Scala into Vim - not a ton here, but useful for me.](https://github.com/derekwyatt/vim-scala/tree/master)
 
 + [Deep learning 深度學習必讀 - Keras 大神帶你用 Python 實作 (Deep Learning with Python)](https://www.tenlong.com.tw/products/9789863125501)
 + [Raspbian Mirrors yzu](ftp.yzu.edu.tw/Linux/raspbian/raspbian/pool/main/)
