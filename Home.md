@@ -6,8 +6,10 @@ Welcome to the my_note wiki!
     - [Java Downloads | Oracle](https://www.oracle.com/java/technologies/downloads/#java17)
     - [Jason note-- S/w, Qemu, GDB, OS, ...etc](https://jasonblog.github.io/note/index.html)
     - [Install OpenJDK 17 on Ubuntu 22.04: Free JDK - OrcaCore](https://orcacore.com/install-openjdk-17-ubuntu-22-04/)
-+ [O365](https://www.office.com/?auth=2)
-+ [O365_CN](https://portal.partner.microsoftonline.cn )
++ Scala
+    - [(No Title)](https://docs.scala-lang.org/zh-tw/tutorials/scala-for-java-programmers.html#%E4%BB%8B%E7%B4%B9)
+    - [Scala 基础语法 | 菜鸟教程](https://www.runoob.com/scala/scala-basic-syntax.html)
+
 + [Deep learning 深度學習必讀 - Keras 大神帶你用 Python 實作 (Deep Learning with Python)](https://www.tenlong.com.tw/products/9789863125501)
 + [Raspbian Mirrors yzu](ftp.yzu.edu.tw/Linux/raspbian/raspbian/pool/main/)
 + [Raspbian Mirrors](http://www.raspbian.org/RaspbianMirrors)
