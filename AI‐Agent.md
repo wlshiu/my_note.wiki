@@ -3,6 +3,7 @@
 + [【2026】Claude Skills 怎麼選？精選 60 個工作流程與 GitHub 開源專案清單 - Grenade 手榴彈](https://grenade.tw/blog/claude-skills-github-2026/)
 
 ## Skill
++ [*poteto/plugins: Cursor plugin specification and official plugins](https://github.com/poteto/plugins/tree/main)
 + [GitHub - anthropics/skills: Public repository for Agent Skills · GitHub](https://github.com/anthropics/skills/tree/main)
 + [mattpocock/skills: Skills for Real Engineers. Straight from my .agents directory.](https://github.com/mattpocock/skills)
 + [shanepadgett/crumbs: Extensions, tools, prompts, and skills for Pi coding agent](https://github.com/shanepadgett/crumbs)
